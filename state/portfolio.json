@@ -7989,6 +7989,15 @@
     "DAX": 96.56,
     "BTC": 80.16
    }
+  },
+  {
+   "t": "2026-11-29T08:30:31.129771+00:00",
+   "v": 88.3,
+   "b": {
+    "S&P 500": 95.86,
+    "DAX": 96.56,
+    "BTC": 79.52
+   }
   }
  ],
  "fees_paid": 4.416440587816661,
@@ -8027,6 +8036,6 @@
   "INJ: confidence 36% below 50%",
   "NEAR: confidence 38% below 50%",
   "RENDER: confidence 38% below 50%",
-  "XTZ: confidence 34% below 50%"
+  "XTZ: confidence 42% below 50%"
  ]
 }
