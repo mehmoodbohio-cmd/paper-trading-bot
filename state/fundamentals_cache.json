@@ -35,7 +35,7 @@
   "insider_net_shares": 0.0,
   "upgrades_90d": 0,
   "downgrades_90d": 1,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "ELF": {
   "shortName": "e.l.f. Beauty, Inc.",
@@ -44,7 +44,7 @@
   "marketCap": 6682500096,
   "trailingPE": 79.563385,
   "forwardPE": 26.941954,
-  "pegRatio": 2.29,
+  "pegRatio": 2.32,
   "priceToSalesTrailing12Months": 3.446389,
   "revenueGrowth": 0.514,
   "earningsGrowth": 9.0,
@@ -73,7 +73,7 @@
   "insider_net_shares": 232069.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "NXPI": {
   "shortName": "NXP Semiconductors N.V.",
@@ -82,7 +82,7 @@
   "marketCap": 63817297920,
   "trailingPE": 19.920536,
   "forwardPE": 13.805179,
-  "pegRatio": 1.15,
+  "pegRatio": 1.09,
   "priceToSalesTrailing12Months": 4.6251125,
   "revenueGrowth": 0.193,
   "earningsGrowth": 0.403,
@@ -111,7 +111,7 @@
   "insider_net_shares": 16772.0,
   "upgrades_90d": 0,
   "downgrades_90d": 1,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "HNR1.DE": {
   "shortName": "HANNOVER RUECK SE NA O.N.",
@@ -147,7 +147,7 @@
    6409900000.0
   ],
   "insider_net_shares": 0.0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "MUV2.DE": {
   "shortName": "MUENCHENER RUECKVERS.-GES. AG N",
@@ -183,7 +183,7 @@
    17865000000.0
   ],
   "insider_net_shares": 0.0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "ABNB": {
   "shortName": "Airbnb, Inc.",
@@ -192,7 +192,7 @@
   "marketCap": 106912333824,
   "trailingPE": 32.281082,
   "forwardPE": 28.1738,
-  "pegRatio": 3.76,
+  "pegRatio": 3.72,
   "priceToSalesTrailing12Months": 7.673318,
   "revenueGrowth": 0.189,
   "earningsGrowth": 0.427,
@@ -221,7 +221,7 @@
   "insider_net_shares": 9659368.0,
   "upgrades_90d": 3,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "DV": {
   "shortName": "DoubleVerify Holdings, Inc.",
@@ -259,7 +259,7 @@
   "insider_net_shares": 0.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "PAYO": {
   "shortName": "Payoneer Global Inc.",
@@ -268,7 +268,7 @@
   "marketCap": 2451207424,
   "trailingPE": 51.357143,
   "forwardPE": 18.39392,
-  "pegRatio": 1.0,
+  "pegRatio": 0.99,
   "priceToSalesTrailing12Months": 2.2540169,
   "revenueGrowth": 0.022,
   "earningsGrowth": 0.043,
@@ -297,7 +297,7 @@
   "insider_net_shares": 788086.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "MRNA": {
   "shortName": "Moderna, Inc.",
@@ -335,7 +335,7 @@
   "insider_net_shares": 870774.0,
   "upgrades_90d": 0,
   "downgrades_90d": 3,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "ZAL.DE": {
   "shortName": "Zalando SE                    I",
@@ -371,7 +371,7 @@
    3174700000.0
   ],
   "insider_net_shares": 0.0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "ADI": {
   "shortName": "Analog Devices, Inc.",
@@ -416,7 +416,7 @@
   "sector": "Financial Services",
   "industry": "Insurance - Diversified",
   "marketCap": 173308936192,
-  "trailingPE": 15.050341,
+  "trailingPE": 15.183486,
   "forwardPE": 13.759227,
   "pegRatio": 1.91,
   "priceToSalesTrailing12Months": 1.4492896,
@@ -445,7 +445,7 @@
    34966000000.0
   ],
   "insider_net_shares": 0.0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "SRT3.DE": {
   "shortName": "SARTORIUS AG                  V",
@@ -481,7 +481,7 @@
    926300000.0
   ],
   "insider_net_shares": 0.0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "DOCS": {
   "shortName": "Doximity, Inc.",
@@ -566,7 +566,7 @@
   "marketCap": 801473101824,
   "trailingPE": 34.866882,
   "forwardPE": 25.061258,
-  "pegRatio": 1.96,
+  "pegRatio": 2.03,
   "priceToSalesTrailing12Months": 17.460146,
   "revenueGrowth": 0.132,
   "earningsGrowth": 0.219,
@@ -595,7 +595,7 @@
   "insider_net_shares": 27008.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "SAP.DE": {
   "shortName": "SAP SE                        I",
@@ -640,7 +640,7 @@
   "marketCap": 581039620096,
   "trailingPE": 34.9011,
   "forwardPE": 28.796747,
-  "pegRatio": 1.78,
+  "pegRatio": 1.85,
   "priceToSalesTrailing12Months": 16.011894,
   "revenueGrowth": 0.14,
   "earningsGrowth": 0.217,
@@ -669,7 +669,7 @@
   "insider_net_shares": -23925.0,
   "upgrades_90d": 0,
   "downgrades_90d": 1,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "TEM": {
   "shortName": "Tempus AI, Inc.",
@@ -781,7 +781,7 @@
   "insider_net_shares": 0.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "U": {
   "shortName": "Unity Software Inc.",
@@ -819,16 +819,16 @@
   "insider_net_shares": -333613.0,
   "upgrades_90d": 1,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "AAPL": {
   "shortName": "Apple Inc.",
   "sector": "Technology",
   "industry": "Consumer Electronics",
   "marketCap": 5210368901120,
-  "trailingPE": 39.926506,
+  "trailingPE": 39.61768,
   "forwardPE": 33.91177,
-  "pegRatio": 3.94,
+  "pegRatio": 4.01,
   "priceToSalesTrailing12Months": 10.881368,
   "revenueGrowth": 0.117,
   "earningsGrowth": 0.141,
@@ -857,7 +857,7 @@
   "insider_net_shares": 454424.0,
   "upgrades_90d": 1,
   "downgrades_90d": 1,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "BEI.DE": {
   "shortName": "BEIERSDORF AG                 I",
@@ -888,7 +888,7 @@
   "insider_net_shares": 0.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "SG": {
   "shortName": "Sweetgreen, Inc.",
@@ -926,7 +926,7 @@
   "insider_net_shares": 103609.0,
   "upgrades_90d": 2,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "AI": {
   "shortName": "C3.ai, Inc.",
@@ -973,7 +973,7 @@
   "marketCap": 11941600256,
   "trailingPE": 13.554377,
   "forwardPE": 12.490437,
-  "pegRatio": 0.22,
+  "pegRatio": 0.23,
   "priceToSalesTrailing12Months": 3.512813,
   "revenueGrowth": 0.197,
   "earningsGrowth": 0.236,
@@ -1002,14 +1002,14 @@
   "insider_net_shares": 0.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "AIR.DE": {
   "shortName": "Airbus SE                     A",
   "sector": "Industrials",
   "industry": "Aerospace & Defense",
   "marketCap": 154498056192,
-  "trailingPE": 24.876747,
+  "trailingPE": 25.099998,
   "forwardPE": 40.87265,
   "pegRatio": 3.14,
   "priceToSalesTrailing12Months": 2.0161827,
@@ -1038,7 +1038,7 @@
    17469000000.0
   ],
   "insider_net_shares": 0.0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "DHL.DE": {
   "shortName": "DHL AG                        N",
@@ -1083,7 +1083,7 @@
   "marketCap": 127503884288,
   "trailingPE": 37.576015,
   "forwardPE": 36.245785,
-  "pegRatio": 0.32,
+  "pegRatio": 0.34,
   "priceToSalesTrailing12Months": 6.7785163,
   "revenueGrowth": 0.163,
   "earningsGrowth": -0.245,
@@ -1112,7 +1112,7 @@
   "insider_net_shares": 7716.0,
   "upgrades_90d": 0,
   "downgrades_90d": 1,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "VRTX": {
   "shortName": "Vertex Pharmaceuticals Incorpor",
@@ -1121,7 +1121,7 @@
   "marketCap": 135533641728,
   "trailingPE": 34.399616,
   "forwardPE": 26.83967,
-  "pegRatio": 2.61,
+  "pegRatio": 2.74,
   "priceToSalesTrailing12Months": 10.464625,
   "revenueGrowth": 0.118,
   "earningsGrowth": -0.39,
@@ -1150,7 +1150,7 @@
   "insider_net_shares": -5538.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "WMT": {
   "shortName": "Walmart Inc.",
@@ -1159,7 +1159,7 @@
   "marketCap": 1059459104768,
   "trailingPE": 48.235508,
   "forwardPE": 41.238422,
-  "pegRatio": 2.21,
+  "pegRatio": 2.25,
   "priceToSalesTrailing12Months": 1.4217511,
   "revenueGrowth": 0.052,
   "earningsGrowth": -0.195,
@@ -1188,7 +1188,7 @@
   "insider_net_shares": -6960278.0,
   "upgrades_90d": 1,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "TDG": {
   "shortName": "Transdigm Group Incorporated",
@@ -1197,7 +1197,7 @@
   "marketCap": 64160522240,
   "trailingPE": 33.09828,
   "forwardPE": 20.971514,
-  "pegRatio": 1.15,
+  "pegRatio": 1.17,
   "priceToSalesTrailing12Months": 6.0775337,
   "revenueGrowth": 0.226,
   "earningsGrowth": 0.336,
@@ -1226,7 +1226,7 @@
   "insider_net_shares": 426.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "PYPL": {
   "shortName": "PayPal Holdings, Inc.",
@@ -1235,7 +1235,7 @@
   "marketCap": 49125130240,
   "trailingPE": 11.28626,
   "forwardPE": 10.01765,
-  "pegRatio": 2.23,
+  "pegRatio": 2.34,
   "priceToSalesTrailing12Months": 1.4324284,
   "revenueGrowth": 0.02,
   "earningsGrowth": -0.038,
@@ -1264,7 +1264,7 @@
   "insider_net_shares": 99160.0,
   "upgrades_90d": 0,
   "downgrades_90d": 1,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "RBLX": {
   "shortName": "Roblox Corporation",
@@ -1302,7 +1302,7 @@
   "insider_net_shares": -168108.0,
   "upgrades_90d": 0,
   "downgrades_90d": 1,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "TLN": {
   "shortName": "Talen Energy Corporation",
@@ -1340,7 +1340,7 @@
   "insider_net_shares": -51413.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "LNG": {
   "shortName": "Cheniere Energy, Inc.",
@@ -1349,7 +1349,7 @@
   "marketCap": 62290366464,
   "trailingPE": 21.711033,
   "forwardPE": 13.259415,
-  "pegRatio": 0.61,
+  "pegRatio": 0.62,
   "priceToSalesTrailing12Months": 2.747458,
   "revenueGrowth": 0.399,
   "earningsGrowth": 0.189,
@@ -1378,7 +1378,7 @@
   "insider_net_shares": 0.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "TOST": {
   "shortName": "Toast, Inc.",
@@ -1387,7 +1387,7 @@
   "marketCap": 20143269888,
   "trailingPE": 38.0989,
   "forwardPE": 19.570541,
-  "pegRatio": 0.33,
+  "pegRatio": 0.35,
   "priceToSalesTrailing12Months": 2.8164527,
   "revenueGrowth": 0.213,
   "earningsGrowth": 0.802,
@@ -1416,7 +1416,7 @@
   "insider_net_shares": -237717.0,
   "upgrades_90d": 0,
   "downgrades_90d": 2,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "HD": {
   "shortName": "Home Depot, Inc. (The)",
@@ -1425,7 +1425,7 @@
   "marketCap": 361372188672,
   "trailingPE": 25.149305,
   "forwardPE": 22.999403,
-  "pegRatio": 244.48,
+  "pegRatio": 255.21,
   "priceToSalesTrailing12Months": 2.1105475,
   "revenueGrowth": 0.049,
   "earningsGrowth": 0.028,
@@ -1454,7 +1454,7 @@
   "insider_net_shares": -2456.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "BOSS.DE": {
   "shortName": "HUGO BOSS AG                  N",
@@ -1573,7 +1573,7 @@
   "marketCap": 1240255561728,
   "trailingPE": 45.19247,
   "forwardPE": 27.260105,
-  "pegRatio": 1.22,
+  "pegRatio": 1.24,
   "priceToSalesTrailing12Months": 14.344517,
   "revenueGrowth": 0.386,
   "earningsGrowth": 0.163,
@@ -1602,7 +1602,7 @@
   "insider_net_shares": -257529.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "ISRG": {
   "shortName": "Intuitive Surgical, Inc.",
@@ -1611,7 +1611,7 @@
   "marketCap": 149119188992,
   "trailingPE": 52.016926,
   "forwardPE": 34.498493,
-  "pegRatio": 4.11,
+  "pegRatio": 4.22,
   "priceToSalesTrailing12Months": 12.879529,
   "revenueGrowth": 0.217,
   "earningsGrowth": -0.236,
@@ -1640,7 +1640,7 @@
   "insider_net_shares": -35590.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "URI": {
   "shortName": "United Rentals, Inc.",
@@ -1687,7 +1687,7 @@
   "marketCap": 3340705024,
   "trailingPE": 26.207085,
   "forwardPE": 38.70672,
-  "pegRatio": 0.53,
+  "pegRatio": 0.54,
   "priceToSalesTrailing12Months": 4.591088,
   "revenueGrowth": 0.411,
   "earningsGrowth": -0.298,
@@ -1716,7 +1716,7 @@
   "insider_net_shares": 103580.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "TXN": {
   "shortName": "Texas Instruments Incorporated",
@@ -1801,7 +1801,7 @@
   "marketCap": 139961090048,
   "trailingPE": 21.28135,
   "forwardPE": 18.17608,
-  "pegRatio": 3.79,
+  "pegRatio": 3.98,
   "priceToSalesTrailing12Months": 1.7690617,
   "revenueGrowth": 0.113,
   "earningsGrowth": 0.147,
@@ -1830,7 +1830,7 @@
   "insider_net_shares": -7719.0,
   "upgrades_90d": 2,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "SHAK": {
   "shortName": "Shake Shack, Inc.",
@@ -1839,7 +1839,7 @@
   "marketCap": 3351916288,
   "trailingPE": 73.801895,
   "forwardPE": 53.912685,
-  "pegRatio": 0.63,
+  "pegRatio": 0.66,
   "priceToSalesTrailing12Months": 2.0843189,
   "revenueGrowth": 0.152,
   "earningsGrowth": 0.3,
@@ -1851,7 +1851,7 @@
   "totalDebt": 973075008,
   "debtToEquity": 163.593,
   "returnOnEquity": 0.083809994,
-  "recommendationMean": null,
+  "recommendationMean": 2.10714,
   "numberOfAnalystOpinions": 24,
   "targetMeanPrice": 81.875,
   "currentPrice": 78.23,
@@ -1868,7 +1868,7 @@
   "insider_net_shares": 0.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "G1A.DE": {
   "shortName": "GEA Group AG                  I",
@@ -1904,7 +1904,7 @@
    1461231000.0
   ],
   "insider_net_shares": 0.0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "NDX1.DE": {
   "shortName": "Nordex SE                     I",
@@ -1969,7 +1969,7 @@
   "shortPercentOfFloat": null,
   "longBusinessSummary": "Symrise AG operates as a supplier of fragrances, flavorings, cosmetic base materials and active ingredients, and functional ingredients and solutions in Europe, Africa, the Middle East, North America, the Asia Pacific, and Latin America. It operates in two segments, Taste, Nutrition & Health; and Scent & Care. The Taste, Nutrition & Health segment provides functional ingredients and product solutions used in the production of food and beverages; savory flavors; sweets, chocolate, chewing gum, baked goods, cereals, ice cream, milk, yogurt and milk alternatives; natural and sustainable ingredients for food and beverage manufacturers, baby food, and dietary supplements; product solutions and services for pet food manufacturers; sustainable ingredients and services for fish feed manufacturers to develop solutions for fish and shrimp farms; and probiotics for food supplements and functional foods. The Scent & Care segment develops, produces, and sells fragrance ingredients and compositions, aroma molecules, cosmetic ingredients, and mint flavors, as well as specific application processes for such substances. This segment's products are used by manufacturers of perfumes, personal care and cosmetic products, cleaning products, detergents, air fresheners, and oral care products. The company was founded in 1874 and is headquartered in Holzminden, Germany.",
   "insider_net_shares": 0.0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "TSLA": {
   "shortName": "Tesla, Inc.",
@@ -1978,7 +1978,7 @@
   "marketCap": 1581103185920,
   "trailingPE": 439.56042,
   "forwardPE": 185.25209,
-  "pegRatio": 38.0,
+  "pegRatio": 37.47,
   "priceToSalesTrailing12Months": 15.266035,
   "revenueGrowth": -0.002,
   "earningsGrowth": -0.436,
@@ -1990,7 +1990,7 @@
   "totalDebt": 16444999680,
   "debtToEquity": 18.295,
   "returnOnEquity": 0.03844,
-  "recommendationMean": 2.2,
+  "recommendationMean": 2.22222,
   "numberOfAnalystOpinions": 41,
   "targetMeanPrice": 419.05,
   "currentPrice": 400.0,
@@ -2007,7 +2007,7 @@
   "insider_net_shares": 303966646.0,
   "upgrades_90d": 3,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "CARG": {
   "shortName": "CarGurus, Inc.",
@@ -2016,7 +2016,7 @@
   "marketCap": 2953643520,
   "trailingPE": 16.038836,
   "forwardPE": 10.868994,
-  "pegRatio": 0.88,
+  "pegRatio": 0.89,
   "priceToSalesTrailing12Months": 2.9715142,
   "revenueGrowth": 0.115,
   "earningsGrowth": 0.318,
@@ -2045,7 +2045,7 @@
   "insider_net_shares": 583528.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "S": {
   "shortName": "SentinelOne, Inc.",
@@ -2130,7 +2130,7 @@
   "marketCap": 102634758144,
   "trailingPE": 21.930592,
   "forwardPE": 13.742847,
-  "pegRatio": 6.73,
+  "pegRatio": 7.02,
   "priceToSalesTrailing12Months": 6.0744286,
   "revenueGrowth": 0.363,
   "earningsGrowth": 0.355,
@@ -2159,7 +2159,7 @@
   "insider_net_shares": 52677.0,
   "upgrades_90d": 2,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "LYFT": {
   "shortName": "Lyft, Inc.",
@@ -2197,7 +2197,7 @@
   "insider_net_shares": 434383.0,
   "upgrades_90d": 0,
   "downgrades_90d": 1,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "AMD": {
   "shortName": "Advanced Micro Devices, Inc.",
@@ -2244,7 +2244,7 @@
   "marketCap": 11786656768,
   "trailingPE": 19.741047,
   "forwardPE": 17.360085,
-  "pegRatio": 2.94,
+  "pegRatio": 2.99,
   "priceToSalesTrailing12Months": 2.326455,
   "revenueGrowth": 0.034,
   "earningsGrowth": 0.127,
@@ -2273,7 +2273,7 @@
   "insider_net_shares": -1796.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "INTU": {
   "shortName": "Intuit Inc.",
@@ -2358,7 +2358,7 @@
   "marketCap": 486471860224,
   "trailingPE": 52.881023,
   "forwardPE": 43.836197,
-  "pegRatio": 4.07,
+  "pegRatio": 4.03,
   "priceToSalesTrailing12Months": 1.6047021,
   "revenueGrowth": 0.111,
   "earningsGrowth": 0.15,
@@ -2387,7 +2387,7 @@
   "insider_net_shares": 62466.0,
   "upgrades_90d": 1,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "ADS.DE": {
   "shortName": "adidas AG                     N",
@@ -2423,7 +2423,7 @@
    7252000000.0
   ],
   "insider_net_shares": 0.0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "CPNG": {
   "shortName": "Coupang, Inc.",
@@ -2461,7 +2461,7 @@
   "insider_net_shares": -89671.0,
   "upgrades_90d": 1,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "SHLS": {
   "shortName": "Shoals Technologies Group, Inc.",
@@ -2542,9 +2542,9 @@
   "sector": "Communication Services",
   "industry": "Entertainment",
   "marketCap": 217329696768,
-  "trailingPE": 22.600355,
+  "trailingPE": 22.322807,
   "forwardPE": 14.877695,
-  "pegRatio": 0.56,
+  "pegRatio": 0.58,
   "priceToSalesTrailing12Months": 2.1235216,
   "revenueGrowth": 0.155,
   "earningsGrowth": 1.073,
@@ -2573,7 +2573,7 @@
   "insider_net_shares": 30653.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "BILL": {
   "shortName": "BILL Holdings, Inc.",
@@ -2611,7 +2611,7 @@
   "insider_net_shares": -86223.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "AR": {
   "shortName": "Antero Resources Corporation",
@@ -2620,7 +2620,7 @@
   "marketCap": 11489957888,
   "trailingPE": 8.387893,
   "forwardPE": 8.376361,
-  "pegRatio": 0.42,
+  "pegRatio": 0.45,
   "priceToSalesTrailing12Months": 1.9210135,
   "revenueGrowth": 0.171,
   "earningsGrowth": 3.958,
@@ -2649,7 +2649,7 @@
   "insider_net_shares": -10110.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "CELH": {
   "shortName": "Celsius Holdings, Inc.",
@@ -2687,7 +2687,7 @@
   "insider_net_shares": 0.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "PODD": {
   "shortName": "Insulet Corporation",
@@ -2734,7 +2734,7 @@
   "marketCap": 4240578560,
   "trailingPE": 34.833332,
   "forwardPE": 31.280434,
-  "pegRatio": 0.99,
+  "pegRatio": 1.01,
   "priceToSalesTrailing12Months": 5.808105,
   "revenueGrowth": 0.053,
   "earningsGrowth": 0.049,
@@ -2763,7 +2763,7 @@
   "insider_net_shares": 12965.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "GD": {
   "shortName": "General Dynamics Corporation",
@@ -2772,7 +2772,7 @@
   "marketCap": 98188484608,
   "trailingPE": 21.386698,
   "forwardPE": 19.15504,
-  "pegRatio": 2.61,
+  "pegRatio": 2.7,
   "priceToSalesTrailing12Months": 1.7372344,
   "revenueGrowth": 0.129,
   "earningsGrowth": 0.157,
@@ -2801,7 +2801,7 @@
   "insider_net_shares": 181715.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "DE": {
   "shortName": "Deere & Company",
@@ -2960,7 +2960,7 @@
   "marketCap": 3451918080,
   "trailingPE": 55.49398,
   "forwardPE": 8.1612835,
-  "pegRatio": 0.79,
+  "pegRatio": 0.85,
   "priceToSalesTrailing12Months": 0.7010394,
   "revenueGrowth": 0.121,
   "earningsGrowth": 1.097,
@@ -2989,7 +2989,7 @@
   "insider_net_shares": 38639.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "TTD": {
   "shortName": "The Trade Desk, Inc.",
@@ -2998,7 +2998,7 @@
   "marketCap": 6828499968,
   "trailingPE": 20.62857,
   "forwardPE": 12.272128,
-  "pegRatio": 5.22,
+  "pegRatio": 5.23,
   "priceToSalesTrailing12Months": 2.2863255,
   "revenueGrowth": -0.005,
   "earningsGrowth": -0.652,
@@ -3027,7 +3027,7 @@
   "insider_net_shares": 2050373.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "TDOC": {
   "shortName": "Teladoc Health, Inc.",
@@ -3065,7 +3065,7 @@
   "insider_net_shares": 111974.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "LOW": {
   "shortName": "Lowe's Companies, Inc.",
@@ -3074,7 +3074,7 @@
   "marketCap": 132665401344,
   "trailingPE": 19.770903,
   "forwardPE": 18.57041,
-  "pegRatio": 29.99,
+  "pegRatio": 31.25,
   "priceToSalesTrailing12Months": 1.4361613,
   "revenueGrowth": 0.093,
   "earningsGrowth": 0.034,
@@ -3103,7 +3103,7 @@
   "insider_net_shares": -1721.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "CVX": {
   "shortName": "Chevron Corporation",
@@ -3217,7 +3217,7 @@
   "insider_net_shares": 339134.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "HEI": {
   "shortName": "Heico Corporation",
@@ -3255,7 +3255,7 @@
   "insider_net_shares": 0.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "PUBM": {
   "shortName": "PubMatic, Inc.",
@@ -3293,7 +3293,7 @@
   "insider_net_shares": 42293.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "HEN3.DE": {
   "shortName": "Henkel AG & Co. KGaA          I",
@@ -3322,7 +3322,7 @@
   "shortPercentOfFloat": null,
   "longBusinessSummary": "Henkel AG & Co. KGaA, together with its subsidiaries, engages in the adhesive technologies and consumer brands businesses in Europe, India, the Middle East, Africa, North America, Latin America, the Asia Pacific. It offers adhesives, sealants, and functional coatings for various business areas, including packaging and consumer goods; mobility and electronics; and craftsmen, construction, and professional industries. The company also provides hair styling, hair colorants, and hair care products; and body care products, as well as distributes its products through brick-and-mortar stores, hair salons, and digital channels. In addition, it offers laundry and home care products, such as heavy-duty and specialty detergents, fabric softeners and laundry additives, and other fabric cleaning and fabric care products; dishwashing products; and hard surface and toilet cleaners. Further, the company provides household cleaners products. The company was founded in 1876 and is headquartered in D\u00fcsseldorf, Germany.",
   "insider_net_shares": 0.0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "NOC": {
   "shortName": "Northrop Grumman Corporation",
@@ -3331,7 +3331,7 @@
   "marketCap": 79764946944,
   "trailingPE": 17.723167,
   "forwardPE": 18.75269,
-  "pegRatio": 8.08,
+  "pegRatio": 8.29,
   "priceToSalesTrailing12Months": 1.829849,
   "revenueGrowth": 0.067,
   "earningsGrowth": 0.029,
@@ -3360,7 +3360,7 @@
   "insider_net_shares": 781.0,
   "upgrades_90d": 1,
   "downgrades_90d": 1,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "ANET": {
   "shortName": "Arista Networks, Inc.",
@@ -3436,7 +3436,7 @@
   "insider_net_shares": 0.0,
   "upgrades_90d": 1,
   "downgrades_90d": 1,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "WDAY": {
   "shortName": "Workday, Inc.",
@@ -3483,7 +3483,7 @@
   "marketCap": 7328670720,
   "trailingPE": 50.764706,
   "forwardPE": 20.14982,
-  "pegRatio": 0.2,
+  "pegRatio": 0.21,
   "priceToSalesTrailing12Months": 6.1986766,
   "revenueGrowth": 0.137,
   "earningsGrowth": -0.909,
@@ -3512,7 +3512,7 @@
   "insider_net_shares": 91837.0,
   "upgrades_90d": 2,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "TGT": {
   "shortName": "Target Corporation",
@@ -3521,7 +3521,7 @@
   "marketCap": 77858070528,
   "trailingPE": 15.982342,
   "forwardPE": 17.590033,
-  "pegRatio": 8.61,
+  "pegRatio": 8.81,
   "priceToSalesTrailing12Months": 0.71101964,
   "revenueGrowth": 0.071,
   "earningsGrowth": 0.755,
@@ -3550,7 +3550,7 @@
   "insider_net_shares": -105411.0,
   "upgrades_90d": 1,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "MGNI": {
   "shortName": "Magnite, Inc.",
@@ -3559,7 +3559,7 @@
   "marketCap": 3887590400,
   "trailingPE": 22.566666,
   "forwardPE": 19.832289,
-  "pegRatio": 0.33,
+  "pegRatio": 0.34,
   "priceToSalesTrailing12Months": 5.0702457,
   "revenueGrowth": 0.138,
   "earningsGrowth": 0.769,
@@ -3588,7 +3588,7 @@
   "insider_net_shares": -402361.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "BAYN.DE": {
   "shortName": "Bayer AG                      N",
@@ -3624,7 +3624,7 @@
    10053000000.0
   ],
   "insider_net_shares": 0.0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "ROKU": {
   "shortName": "Roku, Inc.",
@@ -5221,7 +5221,7 @@
   "marketCap": 28992581632,
   "trailingPE": 11.907408,
   "forwardPE": 9.539805,
-  "pegRatio": 4.84,
+  "pegRatio": 5.22,
   "priceToSalesTrailing12Months": 0.47900245,
   "revenueGrowth": 0.093,
   "earningsGrowth": 0.011,
@@ -5250,7 +5250,7 @@
   "insider_net_shares": 376070.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "VRT": {
   "shortName": "Vertiv Holdings, LLC",
@@ -5592,7 +5592,7 @@
   "insider_net_shares": -19114.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "PANW": {
   "shortName": "Palo Alto Networks, Inc.",
@@ -6466,7 +6466,7 @@
   "insider_net_shares": 653318.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "IAS": {
   "shortName": "Integral Ad Science Holding Cor",
@@ -8596,7 +8596,7 @@
   "marketCap": 180964474880,
   "trailingPE": 10.371212,
   "forwardPE": 11.692723,
-  "pegRatio": 0.48,
+  "pegRatio": 0.5,
   "priceToSalesTrailing12Months": 0.5423782,
   "revenueGrowth": 0.056,
   "earningsGrowth": -0.158,
@@ -8610,7 +8610,7 @@
   "returnOnEquity": 0.58384,
   "recommendationMean": 2.84615,
   "numberOfAnalystOpinions": 12,
-  "targetMeanPrice": 45.55372,
+  "targetMeanPrice": 45.559185,
   "currentPrice": 41.07,
   "heldPercentInsiders": 3.0000001e-05,
   "shortPercentOfFloat": 0.0128,
@@ -8625,7 +8625,7 @@
   "insider_net_shares": 0.0,
   "upgrades_90d": 0,
   "downgrades_90d": 1,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "DXCM": {
   "shortName": "DexCom, Inc.",
@@ -8777,7 +8777,7 @@
   "insider_net_shares": -7457.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "AXSM": {
   "shortName": "Axsome Therapeutics, Inc.",
@@ -9432,7 +9432,7 @@
   "marketCap": 11604750336,
   "trailingPE": 11.335072,
   "forwardPE": 10.607109,
-  "pegRatio": 0.45,
+  "pegRatio": 0.47,
   "priceToSalesTrailing12Months": 2.080822,
   "revenueGrowth": 0.035,
   "earningsGrowth": 0.27,
@@ -9444,7 +9444,7 @@
   "totalDebt": 539520000,
   "debtToEquity": 23.24,
   "returnOnEquity": 0.44274,
-  "recommendationMean": 2.51724,
+  "recommendationMean": null,
   "numberOfAnalystOpinions": 23,
   "targetMeanPrice": 96.98261,
   "currentPrice": 86.94,
@@ -9461,7 +9461,7 @@
   "insider_net_shares": 0.0,
   "upgrades_90d": 0,
   "downgrades_90d": 1,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "CROX": {
   "shortName": "Crocs, Inc.",
@@ -9470,7 +9470,7 @@
   "marketCap": 7408371200,
   "trailingPE": 12.274243,
   "forwardPE": 10.119312,
-  "pegRatio": 4.17,
+  "pegRatio": 4.23,
   "priceToSalesTrailing12Months": 1.806414,
   "revenueGrowth": 0.046,
   "earningsGrowth": 0.674,
@@ -9499,7 +9499,7 @@
   "insider_net_shares": 125688.0,
   "upgrades_90d": 1,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "LULU": {
   "shortName": "lululemon athletica inc.",
@@ -9544,9 +9544,9 @@
   "sector": "Consumer Cyclical",
   "industry": "Footwear & Accessories",
   "marketCap": 5995732992,
-  "trailingPE": 17.046947,
-  "forwardPE": 13.228671,
-  "pegRatio": 1.39,
+  "trailingPE": 16.73272,
+  "forwardPE": 13.201654,
+  "pegRatio": 1.44,
   "priceToSalesTrailing12Months": 2.645839,
   "revenueGrowth": 0.133,
   "earningsGrowth": -0.13,
@@ -9575,7 +9575,7 @@
   "insider_net_shares": 0.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "CAVA": {
   "shortName": "CAVA Group, Inc.",
@@ -9660,7 +9660,7 @@
   "marketCap": 47208865792,
   "trailingPE": 34.23853,
   "forwardPE": 28.200943,
-  "pegRatio": 2.05,
+  "pegRatio": 2.12,
   "priceToSalesTrailing12Months": 3.713293,
   "revenueGrowth": 0.096,
   "earningsGrowth": -0.062,
@@ -9689,7 +9689,7 @@
   "insider_net_shares": 140235.0,
   "upgrades_90d": 0,
   "downgrades_90d": 1,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "UBER": {
   "shortName": "Uber Technologies, Inc.",
@@ -10054,7 +10054,7 @@
   "returnOnEquity": -0.062179998,
   "recommendationMean": 2.4,
   "numberOfAnalystOpinions": 25,
-  "targetMeanPrice": 14.923126,
+  "targetMeanPrice": 14.922434,
   "currentPrice": 12.42,
   "heldPercentInsiders": 0.00059,
   "shortPercentOfFloat": 0.054,
@@ -10069,7 +10069,7 @@
   "insider_net_shares": 0.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "JPM": {
   "shortName": "JP Morgan Chase & Co.",
@@ -10344,7 +10344,7 @@
   "marketCap": 212162641920,
   "trailingPE": 17.825352,
   "forwardPE": 15.650574,
-  "pegRatio": 1.32,
+  "pegRatio": 1.34,
   "priceToSalesTrailing12Months": 2.912242,
   "revenueGrowth": 0.113,
   "earningsGrowth": 0.309,
@@ -10373,7 +10373,7 @@
   "insider_net_shares": -15844.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "OXY": {
   "shortName": "Occidental Petroleum Corporatio",
@@ -10762,7 +10762,7 @@
   "marketCap": 267836948480,
   "trailingPE": 32.27317,
   "forwardPE": 24.52905,
-  "pegRatio": 1.41,
+  "pegRatio": 1.42,
   "priceToSalesTrailing12Months": 2.7903461,
   "revenueGrowth": 0.111,
   "earningsGrowth": 0.34,
@@ -10791,7 +10791,7 @@
   "insider_net_shares": 10308.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "BA": {
   "shortName": "Boeing Company (The)",
@@ -11290,7 +11290,7 @@
   "sector": "Communication Services",
   "industry": "Telecom Services",
   "marketCap": 130660917248,
-  "trailingPE": 14.609626,
+  "trailingPE": 14.688171,
   "forwardPE": 10.65905,
   "pegRatio": 0.37,
   "priceToSalesTrailing12Months": 1.065211,
@@ -11319,7 +11319,7 @@
    30907000000.0
   ],
   "insider_net_shares": 0.0,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "IFX.DE": {
   "shortName": "INFINEON TECHNOLOGIES AG      N",
@@ -11750,7 +11750,7 @@
   "insider_net_shares": 0.0,
   "upgrades_90d": 1,
   "downgrades_90d": 2,
-  "_date": "2026-11-29"
+  "_date": "2026-11-30"
  },
  "R3NK.DE": {
   "shortName": "RENK Group AG                 I",
