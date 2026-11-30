@@ -1,12 +1,12 @@
 {
- "cash": -1.7763568394002505e-15,
+ "cash": 4.26249039530504,
  "positions": {
   "REGN": {
    "units": 0.03388625344226112,
    "entry_price": 938.5,
    "cost_eur": 29.015583699333593,
    "peak": 998.6900024414062,
-   "last_price": 998.6900024414062,
+   "last_price": 982.0,
    "opened": "2026-11-20T14:30:31.758108+00:00",
    "reasons": [
     "daily scan score 0.83 (charts 0.78, company health 0.90)",
@@ -28,7 +28,7 @@
    "entry_price": 125.62000274658203,
    "cost_eur": 27.835863034685445,
    "peak": 127.48999786376953,
-   "last_price": 127.48999786376953,
+   "last_price": 127.0,
    "opened": "2026-11-26T15:00:31.267570+00:00",
    "reasons": [
     "daily scan score 0.79 (charts 0.74, company health 0.86)",
@@ -45,34 +45,12 @@
     "size 27.77 EUR = 31% of portfolio (confidence x0.78, volatility x1.00)"
    ]
   },
-  "CARG": {
-   "units": 0.6845415479218151,
-   "entry_price": 32.90999984741211,
-   "cost_eur": 20.6219833837163,
-   "peak": 33.27000045776367,
-   "last_price": 33.060001373291016,
-   "opened": "2026-11-27T15:00:31.601509+00:00",
-   "reasons": [
-    "daily scan score 0.78 (charts 0.71, company health 0.88)",
-    "uptrend (price above 50-day average, 20-day above 50-day)",
-    "momentum stronger than 74% of the scan (3-month -7%)",
-    "RSI 46",
-    "sales growing +12% a year",
-    "profits growing +32%",
-    "keeps 19% of sales as profit",
-    "short-term: above its 10-hour average and up +1.2% in 2h",
-    "good news: \"All You Need to Know About CarGurus (CARG) Rating Upgrade to Buy\" ('upgrade to buy' (+3))",
-    "risks: 20% of shares sold short: many investors bet against it",
-    "market mood: S&P 500 below its 50-day average",
-    "size 20.57 EUR = 23% of portfolio (confidence x0.83, volatility x1.00)"
-   ]
-  },
   "PUBM": {
    "units": 0.4853153423404534,
    "entry_price": 20.25,
    "cost_eur": 8.999989629093733,
    "peak": 20.395000457763672,
-   "last_price": 20.1299991607666,
+   "last_price": 20.2450008392334,
    "opened": "2026-11-27T15:30:31.058258+00:00",
    "reasons": [
     "daily scan score 0.76 (charts 0.76, company health 0.75)",
@@ -87,6 +65,27 @@
     "risks: loses money (margin -0%)",
     "market mood: S&P 500 below its 50-day average",
     "size 8.98 EUR = 10% of portfolio (confidence x0.82, volatility x0.92)"
+   ]
+  },
+  "APP": {
+   "units": 0.04353591677773625,
+   "entry_price": 402.9100036621094,
+   "cost_eur": 16.149980951548248,
+   "peak": 402.9100036621094,
+   "last_price": 402.9100036621094,
+   "opened": "2026-11-30T15:00:31.322909+00:00",
+   "reasons": [
+    "daily scan score 0.81 (charts 0.74, company health 0.92)",
+    "uptrend (price above 50-day average, 20-day above 50-day)",
+    "momentum stronger than 82% of the scan (3-month +25%)",
+    "RSI 62",
+    "sales growing +56% a year",
+    "profits growing +76%",
+    "keeps 66% of sales as profit",
+    "short-term: above its 10-hour average and up +2.3% in 2h",
+    "good news: \"AppLovin vs. Magnite: Which Technology Stock Is a Better Buy for 2027?\" (better)",
+    "market mood: S&P 500 below its 50-day average",
+    "size 16.11 EUR = 18% of portfolio (confidence x0.80, volatility x0.57)"
    ]
   }
  },
@@ -110,7 +109,7 @@
   "INJ-USD": "2026-11-23T01:30:30.718260+00:00",
   "RENDER-USD": "2026-11-26T07:00:31.361953+00:00",
   "NDX1.DE": "2026-11-17T16:00:31.733475+00:00",
-  "CARG": "2026-11-25T14:30:31.590183+00:00",
+  "CARG": "2026-11-30T15:00:31.322909+00:00",
   "REGN": "2026-11-19T18:00:31.515025+00:00",
   "CVNA": "2026-11-19T18:00:31.515025+00:00",
   "ADS.DE": "2026-11-27T08:30:31.366052+00:00",
@@ -8592,22 +8591,31 @@
     "DAX": 96.78,
     "BTC": 79.89
    }
+  },
+  {
+   "t": "2026-11-30T15:00:31.322909+00:00",
+   "v": 88.27,
+   "b": {
+    "S&P 500": 96.2,
+    "DAX": 96.76,
+    "BTC": 79.74
+   }
   }
  ],
- "fees_paid": 4.416440587816661,
+ "fees_paid": 4.507873930586028,
  "benchmarks_start": {
   "SPY": 759.8099975585938,
   "^GDAXI": 26347.44921875,
   "BTC-USD": 73947.7578125
  },
- "trades_today": 0,
+ "trades_today": 2,
  "live_prices": {
-  "REGN": 998.6900024414062,
-  "DIS": 127.48999786376953,
-  "CARG": 33.060001373291016,
-  "PUBM": 20.1299991607666
+  "REGN": 982.0,
+  "DIS": 127.0,
+  "PUBM": 20.2450008392334,
+  "APP": 402.9100036621094
  },
- "fx": 1.0889687538146973,
+ "fx": 1.0888501405715942,
  "mood": {
   "stocks": [
    "cautious",
@@ -8619,7 +8627,7 @@
   ],
   "crypto": [
    "risk-off",
-   "BTC below 50-day average and down -1.5% today"
+   "BTC below 50-day average and down -1.7% today"
   ]
  },
  "last_skipped": [
@@ -8631,12 +8639,12 @@
   "SEI: market mood risk-off",
   "RENDER: market mood risk-off",
   "ICP: market mood risk-off",
-  "APP: good setup, but no cash left (fully invested)",
   "DV: good setup, but no cash left (fully invested)",
   "MGNI: good setup, but no cash left (fully invested)",
   "U: good setup, but no cash left (fully invested)",
+  "ELF: good setup, but no cash left (fully invested)",
   "ABNB: good setup, but no cash left (fully invested)",
-  "LLY: good setup, but no cash left (fully invested)",
-  "ELF: good setup, but no cash left (fully invested)"
+  "V: good setup, but no cash left (fully invested)",
+  "LLY: good setup, but no cash left (fully invested)"
  ]
 }
