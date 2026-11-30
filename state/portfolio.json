@@ -8484,6 +8484,15 @@
     "DAX": 96.78,
     "BTC": 80.39
    }
+  },
+  {
+   "t": "2026-11-30T09:30:31.634562+00:00",
+   "v": 88.7,
+   "b": {
+    "S&P 500": 95.86,
+    "DAX": 96.74,
+    "BTC": 80.12
+   }
   }
  ],
  "fees_paid": 4.416440587816661,
@@ -8499,7 +8508,7 @@
   "CARG": 33.060001373291016,
   "PUBM": 20.190000534057617
  },
- "fx": 1.0920606851577759,
+ "fx": 1.0922993421554565,
  "mood": {
   "stocks": [
    "cautious",
@@ -8510,18 +8519,18 @@
    "DAX below its 50-day average"
   ],
   "crypto": [
-   "cautious",
-   "BTC below its 50-day average"
+   "risk-off",
+   "BTC below 50-day average and down -1.2% today"
   ]
  },
  "last_skipped": [
-  "JUP: confidence 48% below 50%",
-  "STX: confidence 37% below 50%",
-  "PEPE: confidence 37% below 50%",
-  "INJ: confidence 36% below 50%",
-  "NEAR: negative news (-0.79)",
-  "SEI: confidence 35% below 50%",
-  "RENDER: confidence 38% below 50%",
-  "ICP: negative news (-0.32)"
+  "JUP: market mood risk-off",
+  "STX: market mood risk-off",
+  "PEPE: market mood risk-off",
+  "INJ: market mood risk-off",
+  "NEAR: market mood risk-off",
+  "SEI: market mood risk-off",
+  "RENDER: market mood risk-off",
+  "ICP: market mood risk-off"
  ]
 }
