@@ -9671,6 +9671,15 @@
     "DAX": 97.93,
     "BTC": 80.33
    }
+  },
+  {
+   "t": "2026-12-02T22:00:31.795121+00:00",
+   "v": 91.13,
+   "b": {
+    "S&P 500": 97.24,
+    "DAX": 97.93,
+    "BTC": 79.94
+   }
   }
  ],
  "fees_paid": 4.507873930586028,
@@ -9709,6 +9718,6 @@
   "WIF: confidence 39% below 50%",
   "QNT: confidence 36% below 50%",
   "STX: confidence 37% below 50%",
-  "INJ: good setup, but no cash left (fully invested)"
+  "INJ: confidence 48% below 50%"
  ]
 }
