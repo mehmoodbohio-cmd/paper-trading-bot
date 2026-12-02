@@ -9302,6 +9302,15 @@
     "DAX": 97.01,
     "BTC": 80.73
    }
+  },
+  {
+   "t": "2026-12-02T03:30:31.511047+00:00",
+   "v": 90.48,
+   "b": {
+    "S&P 500": 97.27,
+    "DAX": 97.01,
+    "BTC": 80.64
+   }
   }
  ],
  "fees_paid": 4.507873930586028,
@@ -9317,7 +9326,7 @@
   "PUBM": 20.610000610351562,
   "APP": 427.8599853515625
  },
- "fx": 1.0857763290405273,
+ "fx": 1.0854227542877197,
  "mood": {
   "stocks": [
    "cautious",
@@ -9336,10 +9345,10 @@
   "NEAR: negative news (-0.35)",
   "PEPE: confidence 42% below 50%",
   "JUP: confidence 47% below 50%",
-  "XTZ: confidence 48% below 50%",
+  "XTZ: confidence 41% below 50%",
   "WIF: confidence 39% below 50%",
-  "QNT: confidence 36% below 50%",
-  "STX: confidence 44% below 50%",
+  "QNT: confidence 44% below 50%",
+  "STX: confidence 37% below 50%",
   "INJ: confidence 35% below 50%"
  ]
 }
