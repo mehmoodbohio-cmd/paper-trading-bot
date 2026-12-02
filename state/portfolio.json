@@ -9410,6 +9410,15 @@
     "DAX": 97.18,
     "BTC": 81.55
    }
+  },
+  {
+   "t": "2026-12-02T09:00:31.511706+00:00",
+   "v": 90.4,
+   "b": {
+    "S&P 500": 97.27,
+    "DAX": 97.21,
+    "BTC": 81.12
+   }
   }
  ],
  "fees_paid": 4.507873930586028,
@@ -9442,12 +9451,12 @@
  },
  "last_skipped": [
   "NEAR: negative news (-0.35)",
+  "PEPE: confidence 42% below 50%",
+  "WIF: confidence 39% below 50%",
+  "STX: confidence 44% below 50%",
+  "INJ: confidence 43% below 50%",
   "JUP: good setup, but no cash left (fully invested)",
   "XTZ: good setup, but no cash left (fully invested)",
-  "STX: good setup, but no cash left (fully invested)",
-  "QNT: good setup, but no cash left (fully invested)",
-  "INJ: good setup, but no cash left (fully invested)",
-  "PEPE: good setup, but no cash left (fully invested)",
-  "WIF: good setup, but no cash left (fully invested)"
+  "QNT: good setup, but no cash left (fully invested)"
  ]
 }
