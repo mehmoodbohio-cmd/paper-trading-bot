@@ -6,7 +6,7 @@
    "entry_price": 938.5,
    "cost_eur": 29.015583699333593,
    "peak": 1009.14501953125,
-   "last_price": 998.8200073242188,
+   "last_price": 1000.614990234375,
    "opened": "2026-11-20T14:30:31.758108+00:00",
    "reasons": [
     "daily scan score 0.83 (charts 0.78, company health 0.90)",
@@ -28,7 +28,7 @@
    "entry_price": 125.62000274658203,
    "cost_eur": 27.835863034685445,
    "peak": 131.41000366210938,
-   "last_price": 130.19000244140625,
+   "last_price": 130.61500549316406,
    "opened": "2026-11-26T15:00:31.267570+00:00",
    "reasons": [
     "daily scan score 0.79 (charts 0.74, company health 0.86)",
@@ -50,7 +50,7 @@
    "entry_price": 20.25,
    "cost_eur": 8.999989629093733,
    "peak": 20.90999984741211,
-   "last_price": 20.809999465942383,
+   "last_price": 20.864999771118164,
    "opened": "2026-11-27T15:30:31.058258+00:00",
    "reasons": [
     "daily scan score 0.76 (charts 0.76, company health 0.75)",
@@ -72,7 +72,7 @@
    "entry_price": 402.9100036621094,
    "cost_eur": 16.149980951548248,
    "peak": 436.4200134277344,
-   "last_price": 420.4599914550781,
+   "last_price": 419.75,
    "opened": "2026-11-30T15:00:31.322909+00:00",
    "reasons": [
     "daily scan score 0.81 (charts 0.74, company health 0.92)",
@@ -9554,6 +9554,15 @@
     "DAX": 97.87,
     "BTC": 80.43
    }
+  },
+  {
+   "t": "2026-12-02T16:00:30.758772+00:00",
+   "v": 90.86,
+   "b": {
+    "S&P 500": 97.19,
+    "DAX": 97.87,
+    "BTC": 80.62
+   }
   }
  ],
  "fees_paid": 4.507873930586028,
@@ -9564,12 +9573,12 @@
  },
  "trades_today": 0,
  "live_prices": {
-  "REGN": 998.8200073242188,
-  "DIS": 130.19000244140625,
-  "PUBM": 20.809999465942383,
-  "APP": 420.4599914550781
+  "REGN": 1000.614990234375,
+  "DIS": 130.61500549316406,
+  "PUBM": 20.864999771118164,
+  "APP": 419.75
  },
- "fx": 1.0857763290405273,
+ "fx": 1.0856584310531616,
  "mood": {
   "stocks": [
    "cautious",
@@ -9590,14 +9599,14 @@
   "PEPE: confidence 42% below 50%",
   "JUP: confidence 47% below 50%",
   "XTZ: confidence 41% below 50%",
-  "QNT: confidence 36% below 50%",
+  "QNT: confidence 49% below 50%",
   "STX: confidence 37% below 50%",
-  "INJ: confidence 48% below 50%",
-  "ABNB: good setup, but no cash left (fully invested)",
   "COST: good setup, but no cash left (fully invested)",
   "MGNI: good setup, but no cash left (fully invested)",
   "ELF: good setup, but no cash left (fully invested)",
   "LLY: good setup, but no cash left (fully invested)",
+  "ABNB: good setup, but no cash left (fully invested)",
+  "INJ: good setup, but no cash left (fully invested)",
   "U: good setup, but no cash left (fully invested)",
   "MPWR: good setup, but no cash left (fully invested)"
  ]
