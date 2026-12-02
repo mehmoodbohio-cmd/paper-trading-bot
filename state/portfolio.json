@@ -90,8 +90,8 @@
   }
  },
  "started": "2026-11-12T00:54:13.766037+00:00",
- "day": "2026-12-02",
- "day_start_value": 90.44281414495245,
+ "day": "2026-12-03",
+ "day_start_value": 91.11574073474233,
  "last_scan": null,
  "last_summary": "2026-12-02",
  "last_gems": "2026-W49",
@@ -9689,6 +9689,15 @@
     "DAX": 97.93,
     "BTC": 80.09
    }
+  },
+  {
+   "t": "2026-12-02T23:00:31.525166+00:00",
+   "v": 91.12,
+   "b": {
+    "S&P 500": 97.24,
+    "DAX": 97.01,
+    "BTC": 79.84
+   }
   }
  ],
  "fees_paid": 4.507873930586028,
@@ -9704,15 +9713,15 @@
   "PUBM": 20.700000762939453,
   "APP": 422.1700134277344
  },
- "fx": 1.0843634605407715,
+ "fx": 1.0842459201812744,
  "mood": {
   "stocks": [
    "cautious",
    "S&P 500 below its 50-day average"
   ],
   "eu_stocks": [
-   "ok",
-   "DAX healthy (+0.9% today)"
+   "cautious",
+   "DAX below its 50-day average"
   ],
   "crypto": [
    "cautious",
@@ -9723,10 +9732,10 @@
   "NEAR: negative news (-0.35)",
   "PEPE: confidence 42% below 50%",
   "JUP: confidence 47% below 50%",
-  "XTZ: confidence 41% below 50%",
+  "XTZ: confidence 40% below 50%",
   "WIF: confidence 39% below 50%",
   "QNT: confidence 36% below 50%",
-  "STX: confidence 37% below 50%",
+  "STX: confidence 44% below 50%",
   "INJ: confidence 48% below 50%"
  ]
 }
