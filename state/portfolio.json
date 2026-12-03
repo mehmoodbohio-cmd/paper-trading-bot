@@ -91,8 +91,8 @@
   }
  },
  "started": "2026-11-12T00:54:13.766037+00:00",
- "day": "2026-12-03",
- "day_start_value": 91.11574073474233,
+ "day": "2026-12-04",
+ "day_start_value": 89.65023843853814,
  "last_scan": null,
  "last_summary": "2026-12-03",
  "last_gems": "2026-W49",
@@ -10158,6 +10158,15 @@
     "DAX": 97.97,
     "BTC": 73.31
    }
+  },
+  {
+   "t": "2026-12-03T23:00:31.105302+00:00",
+   "v": 89.65,
+   "b": {
+    "S&P 500": 97.28,
+    "DAX": 97.93,
+    "BTC": 72.36
+   }
   }
  ],
  "fees_paid": 4.597260080107675,
@@ -10166,14 +10175,14 @@
   "^GDAXI": 26347.44921875,
   "BTC-USD": 73947.7578125
  },
- "trades_today": 2,
+ "trades_today": 0,
  "live_prices": {
   "REGN": 1001.2899780273438,
   "DIS": 129.91000366210938,
   "PUBM": 20.065000534057617,
   "ELF": 125.2699966430664
  },
- "fx": 1.0817828178405762,
+ "fx": 1.0821340084075928,
  "mood": {
   "stocks": [
    "cautious",
@@ -10181,21 +10190,21 @@
   ],
   "eu_stocks": [
    "ok",
-   "DAX healthy (+0.0% today)"
+   "DAX healthy (+0.9% today)"
   ],
   "crypto": [
    "risk-off",
-   "BTC below 50-day average and down -7.9% today"
+   "BTC below 50-day average and down -9.1% today"
   ]
  },
  "last_skipped": [
+  "ALGO: market mood risk-off",
   "NEAR: market mood risk-off",
   "PEPE: market mood risk-off",
   "JUP: market mood risk-off",
-  "XTZ: market mood risk-off",
   "WIF: market mood risk-off",
   "QNT: market mood risk-off",
-  "STX: market mood risk-off",
-  "INJ: market mood risk-off"
+  "INJ: market mood risk-off",
+  "STX: market mood risk-off"
  ]
 }
