@@ -9770,6 +9770,15 @@
     "DAX": 97.01,
     "BTC": 80.21
    }
+  },
+  {
+   "t": "2026-12-03T03:00:30.827839+00:00",
+   "v": 91.21,
+   "b": {
+    "S&P 500": 97.24,
+    "DAX": 97.93,
+    "BTC": 80.12
+   }
   }
  ],
  "fees_paid": 4.507873930586028,
@@ -9792,8 +9801,8 @@
    "S&P 500 below its 50-day average"
   ],
   "eu_stocks": [
-   "cautious",
-   "DAX below its 50-day average"
+   "ok",
+   "DAX healthy (+0.9% today)"
   ],
   "crypto": [
    "cautious",
@@ -9803,11 +9812,11 @@
  "last_skipped": [
   "NEAR: negative news (-0.35)",
   "PEPE: confidence 49% below 50%",
-  "XTZ: confidence 40% below 50%",
+  "WIF: confidence 47% below 50%",
   "QNT: confidence 44% below 50%",
-  "STX: confidence 44% below 50%",
-  "INJ: confidence 36% below 50%",
-  "WIF: good setup, but no cash left (fully invested)",
-  "JUP: good setup, but no cash left (fully invested)"
+  "STX: confidence 37% below 50%",
+  "INJ: good setup, but no cash left (fully invested)",
+  "JUP: good setup, but no cash left (fully invested)",
+  "XTZ: good setup, but no cash left (fully invested)"
  ]
 }
