@@ -2185,5 +2185,44 @@
    "move": 0.06507679763500329,
    "right": true
   }
+ },
+ {
+  "id": 95,
+  "time": "2026-12-03T15:30:31.150086+00:00",
+  "ticker": "APP",
+  "side": "SELL",
+  "price": 392.4949951171875,
+  "eur": 15.79,
+  "fee": 0.039,
+  "confidence": null,
+  "reasons": [
+   "trend broke: short-term: falling (-7.5% in 2h), below 10-hour average, and below its 20-day average"
+  ],
+  "check": null
+ },
+ {
+  "id": 96,
+  "time": "2026-12-03T15:30:31.150086+00:00",
+  "ticker": "ELF",
+  "side": "BUY",
+  "price": 124.09249877929688,
+  "eur": 19.96,
+  "fee": 0.05,
+  "confidence": 0.7782358961627318,
+  "reasons": [
+   "daily scan score 0.78 (charts 0.78, company health 0.77)",
+   "uptrend (price above 50-day average, 20-day above 50-day)",
+   "momentum stronger than 94% of the scan (3-month +15%)",
+   "RSI 61",
+   "sales growing +51% a year",
+   "profits growing +900%",
+   "generates cash",
+   "short-term: above its 10-hour average and up +2.4% in 2h",
+   "good news: \"e.l.f. Beauty (ELF) Stock Looks Priced At A Premium As 281% Gain Stretches Earnings\" (gain)",
+   "risks: expensive for its growth (PEG 2.5); trades above analyst targets (+9%)",
+   "market mood: S&P 500 below its 50-day average",
+   "size 19.96 EUR = 22% of portfolio (confidence x0.78, volatility x1.00)"
+  ],
+  "check": null
  }
 ]
