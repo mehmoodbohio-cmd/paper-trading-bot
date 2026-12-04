@@ -2234,5 +2234,19 @@
    "move": 0.025364136554866246,
    "right": true
   }
+ },
+ {
+  "id": 97,
+  "time": "2026-12-04T20:00:31.656048+00:00",
+  "ticker": "ELF",
+  "side": "SELL",
+  "price": 123.5999984741211,
+  "eur": 19.86,
+  "fee": 0.05,
+  "confidence": null,
+  "reasons": [
+   "market mood risk-off (S&P 500 below 50-day average and down -1.5% today) and position losing"
+  ],
+  "check": null
  }
 ]
