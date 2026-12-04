@@ -10392,6 +10392,15 @@
     "DAX": 98.24,
     "BTC": 69.55
    }
+  },
+  {
+   "t": "2026-12-04T10:30:55.929437+00:00",
+   "v": 89.77,
+   "b": {
+    "S&P 500": 97.28,
+    "DAX": 98.26,
+    "BTC": 69.53
+   }
   }
  ],
  "fees_paid": 4.597260080107675,
@@ -10419,7 +10428,7 @@
   ],
   "crypto": [
    "risk-off",
-   "BTC below 50-day average and down -2.5% today"
+   "BTC below 50-day average and down -2.6% today"
   ]
  },
  "last_skipped": [
