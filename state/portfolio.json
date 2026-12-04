@@ -28,7 +28,7 @@
    "entry_price": 125.62000274658203,
    "cost_eur": 27.835863034685445,
    "peak": 131.41000366210938,
-   "last_price": 129.98500061035156,
+   "last_price": 130.0,
    "opened": "2026-11-26T15:00:31.267570+00:00",
    "reasons": [
     "daily scan score 0.79 (charts 0.74, company health 0.86)",
@@ -10577,6 +10577,15 @@
     "DAX": 98.37,
     "BTC": 65.91
    }
+  },
+  {
+   "t": "2026-12-04T21:30:31.657696+00:00",
+   "v": 90.45,
+   "b": {
+    "S&P 500": 95.82,
+    "DAX": 98.37,
+    "BTC": 64.87
+   }
   }
  ],
  "fees_paid": 4.646917658370715,
@@ -10588,10 +10597,10 @@
  "trades_today": 1,
  "live_prices": {
   "REGN": 1018.8800048828125,
-  "DIS": 129.98500061035156,
+  "DIS": 130.0,
   "PUBM": 21.4950008392334
  },
- "fx": 1.0833063125610352,
+ "fx": 1.0831888914108276,
  "mood": {
   "stocks": [
    "risk-off",
@@ -10603,7 +10612,7 @@
   ],
   "crypto": [
    "risk-off",
-   "BTC below 50-day average and down -7.6% today"
+   "BTC below 50-day average and down -9.1% today"
   ]
  },
  "last_skipped": [
