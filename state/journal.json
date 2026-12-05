@@ -2248,5 +2248,26 @@
    "market mood risk-off (S&P 500 below 50-day average and down -1.5% today) and position losing"
   ],
   "check": null
+ },
+ {
+  "id": 98,
+  "time": "2026-12-05T07:30:30.753993+00:00",
+  "ticker": "ALGO-USD",
+  "side": "BUY",
+  "price": 0.10813000053167343,
+  "eur": 19.76,
+  "fee": 0.049,
+  "confidence": 0.799733167725898,
+  "reasons": [
+   "daily scan score 0.85 (charts 0.85)",
+   "momentum stronger than 98% of the scan (3-month -27%)",
+   "RSI 61",
+   "unusual buying volume (2.4x normal)",
+   "short-term: above its 10-hour average and up +3.3% in 2h",
+   "bad news: \"Why bitcoin investors shouldn't panic over NSA warnings\" (panic, warnings)",
+   "market mood: BTC below its 50-day average",
+   "size 19.76 EUR = 22% of portfolio (confidence x0.80, volatility x1.00)"
+  ],
+  "check": null
  }
 ]

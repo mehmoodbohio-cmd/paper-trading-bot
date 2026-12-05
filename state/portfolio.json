@@ -1,5 +1,5 @@
 {
- "cash": 19.813373726953017,
+ "cash": 0.0,
  "positions": {
   "REGN": {
    "units": 0.03388625344226112,
@@ -65,6 +65,24 @@
     "risks: loses money (margin -0%)",
     "market mood: S&P 500 below its 50-day average",
     "size 8.98 EUR = 10% of portfolio (confidence x0.82, volatility x0.92)"
+   ]
+  },
+  "ALGO-USD": {
+   "units": 197.64236452677443,
+   "entry_price": 0.10813000053167343,
+   "cost_eur": 19.813373726953017,
+   "peak": 0.10813000053167343,
+   "last_price": 0.10813000053167343,
+   "opened": "2026-12-05T07:30:30.753993+00:00",
+   "reasons": [
+    "daily scan score 0.85 (charts 0.85)",
+    "momentum stronger than 98% of the scan (3-month -27%)",
+    "RSI 61",
+    "unusual buying volume (2.4x normal)",
+    "short-term: above its 10-hour average and up +3.3% in 2h",
+    "bad news: \"Why bitcoin investors shouldn't panic over NSA warnings\" (panic, warnings)",
+    "market mood: BTC below its 50-day average",
+    "size 19.76 EUR = 22% of portfolio (confidence x0.80, volatility x1.00)"
    ]
   }
  },
@@ -10775,19 +10793,29 @@
     "DAX": 98.37,
     "BTC": 60.64
    }
+  },
+  {
+   "t": "2026-12-05T07:30:30.753993+00:00",
+   "v": 90.53,
+   "b": {
+    "S&P 500": 95.82,
+    "DAX": 98.37,
+    "BTC": 60.97
+   }
   }
  ],
- "fees_paid": 4.646917658370715,
+ "fees_paid": 4.696327567914238,
  "benchmarks_start": {
   "SPY": 759.8099975585938,
   "^GDAXI": 26347.44921875,
   "BTC-USD": 73947.7578125
  },
- "trades_today": 0,
+ "trades_today": 1,
  "live_prices": {
   "REGN": 1018.8800048828125,
   "DIS": 130.0,
-  "PUBM": 21.4950008392334
+  "PUBM": 21.4950008392334,
+  "ALGO-USD": 0.10813000053167343
  },
  "fx": 1.0813149213790894,
  "mood": {
@@ -10800,18 +10828,17 @@
    "DAX healthy (+0.4% today)"
   ],
   "crypto": [
-   "risk-off",
-   "BTC below 50-day average and down -15.0% today"
+   "cautious",
+   "BTC below its 50-day average"
   ]
  },
  "last_skipped": [
-  "ALGO: market mood risk-off",
-  "NEAR: market mood risk-off",
-  "PEPE: market mood risk-off",
-  "JUP: market mood risk-off",
-  "QNT: market mood risk-off",
-  "INJ: market mood risk-off",
-  "STX: market mood risk-off",
-  "ARB: market mood risk-off"
+  "PEPE: confidence 44% below 50%",
+  "JUP: confidence 49% below 50%",
+  "QNT: confidence 37% below 50%",
+  "INJ: confidence 38% below 50%",
+  "STX: confidence 37% below 50%",
+  "ARB: negative news (-0.32)",
+  "NEAR: good setup, but no cash left (fully invested)"
  ]
 }
