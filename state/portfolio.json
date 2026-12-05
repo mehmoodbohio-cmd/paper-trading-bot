@@ -72,7 +72,7 @@
    "entry_price": 0.10813000053167343,
    "cost_eur": 19.813373726953017,
    "peak": 0.10813000053167343,
-   "last_price": 0.10435999929904938,
+   "last_price": 0.1004600003361702,
    "opened": "2026-12-05T07:30:30.753993+00:00",
    "reasons": [
     "daily scan score 0.85 (charts 0.85)",
@@ -10838,6 +10838,15 @@
     "DAX": 98.37,
     "BTC": 61.01
    }
+  },
+  {
+   "t": "2026-12-05T09:30:31.179024+00:00",
+   "v": 89.12,
+   "b": {
+    "S&P 500": 95.82,
+    "DAX": 98.37,
+    "BTC": 60.06
+   }
   }
  ],
  "fees_paid": 4.696327567914238,
@@ -10851,7 +10860,7 @@
   "REGN": 1018.8800048828125,
   "DIS": 130.0,
   "PUBM": 21.4950008392334,
-  "ALGO-USD": 0.10435999929904938
+  "ALGO-USD": 0.1004600003361702
  },
  "fx": 1.0813149213790894,
  "mood": {
@@ -10864,17 +10873,17 @@
    "DAX healthy (+0.4% today)"
   ],
   "crypto": [
-   "cautious",
-   "BTC below its 50-day average"
+   "risk-off",
+   "BTC below 50-day average and down -2.1% today"
   ]
  },
  "last_skipped": [
-  "NEAR: confidence 40% below 50%",
-  "PEPE: confidence 36% below 50%",
-  "JUP: confidence 41% below 50%",
-  "QNT: confidence 30% below 50%",
-  "INJ: confidence 30% below 50%",
-  "STX: confidence 29% below 50%",
-  "ARB: negative news (-0.32)"
+  "NEAR: market mood risk-off",
+  "PEPE: market mood risk-off",
+  "JUP: market mood risk-off",
+  "QNT: market mood risk-off",
+  "INJ: market mood risk-off",
+  "STX: market mood risk-off",
+  "ARB: market mood risk-off"
  ]
 }
