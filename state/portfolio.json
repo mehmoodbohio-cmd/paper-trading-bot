@@ -72,7 +72,7 @@
  "day": "2026-12-05",
  "day_start_value": 90.46917285540694,
  "last_scan": null,
- "last_summary": "2026-12-04",
+ "last_summary": "2026-12-05",
  "last_gems": "2026-W49",
  "recent_sells": {
   "ADI": "2026-11-13T15:00:31.277926+00:00",
@@ -11028,6 +11028,15 @@
     "DAX": 98.37,
     "BTC": 58.47
    }
+  },
+  {
+   "t": "2026-12-05T20:00:31.584561+00:00",
+   "v": 89.23,
+   "b": {
+    "S&P 500": 95.82,
+    "DAX": 98.37,
+    "BTC": 58.38
+   }
   }
  ],
  "fees_paid": 4.742621084075562,
@@ -11054,7 +11063,7 @@
   ],
   "crypto": [
    "risk-off",
-   "BTC below 50-day average and down -4.7% today"
+   "BTC below 50-day average and down -4.8% today"
   ]
  },
  "last_skipped": [
