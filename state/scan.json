@@ -1,6 +1,7 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "shortlist": [
+  "ROKU",
   "LSCC",
   "DIS",
   "CELH",
@@ -12,20 +13,43 @@
   "LNG",
   "LLY",
   "U",
-  "REGN",
   "ALGO-USD",
   "PEPE24478-USD",
+  "KAS-USD",
   "NEAR-USD",
-  "HBAR-USD",
-  "STX4847-USD",
   "INJ-USD",
-  "QNT-USD",
-  "JUP29210-USD"
+  "JUP29210-USD",
+  "ARB11841-USD",
+  "BCH-USD"
  ],
  "scores": {
+  "ROKU": {
+   "score": 0.8279460745397944,
+   "tech": 0.8910212353441018,
+   "fund": 0.7333333333333333,
+   "reasons": [
+    "uptrend (price above 50-day average, 20-day above 50-day)",
+    "momentum stronger than 79% of the scan (3-month +4%)",
+    "RSI 61",
+    "unusual buying volume (2.2x normal)"
+   ],
+   "good": [
+    "sales growing +24% a year",
+    "profits growing +650%",
+    "generates cash",
+    "low debt",
+    "growth speeding up (+8% -> +11% quarter on quarter)",
+    "insiders buying their own shares"
+   ],
+   "risks": [
+    "expensive for its growth (PEG 4.3)",
+    "more downgrades (1) than upgrades (0)"
+   ],
+   "vol": 0.010888246574467993
+  },
   "LSCC": {
-   "score": 0.8033122060496591,
-   "tech": 0.8721870100827654,
+   "score": 0.8026455393829925,
+   "tech": 0.8710758989716544,
    "fund": 0.7,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
@@ -92,8 +116,8 @@
    "vol": 0.04351140263738761
   },
   "APP": {
-   "score": 0.7893333333333332,
-   "tech": 0.7022222222222221,
+   "score": 0.7886666666666666,
+   "tech": 0.701111111111111,
    "fund": 0.9199999999999999,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
@@ -114,12 +138,12 @@
    "vol": 0.04617230665412792
   },
   "ABNB": {
-   "score": 0.7872023256910639,
-   "tech": 0.7362463003941974,
+   "score": 0.7865356590243973,
+   "tech": 0.7351351892830863,
    "fund": 0.8636363636363636,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
-    "momentum stronger than 78% of the scan (3-month +8%)",
+    "momentum stronger than 77% of the scan (3-month +8%)",
     "RSI 53"
    ],
    "good": [
@@ -272,57 +296,44 @@
    ],
    "vol": 0.03485992933084058
   },
-  "REGN": {
-   "score": 0.757570661545615,
-   "tech": 0.7050420116669343,
-   "fund": 0.8363636363636363,
-   "reasons": [
-    "uptrend (price above 50-day average, 20-day above 50-day)",
-    "momentum stronger than 99% of the scan (3-month +29%)",
-    "RSI 70"
-   ],
-   "good": [
-    "sales growing +36% a year",
-    "profits growing +36%",
-    "keeps 29% of sales as profit",
-    "generates cash",
-    "low debt",
-    "analysts rate it a buy",
-    "growth speeding up (+19% -> +19% quarter on quarter)",
-    "insiders buying their own shares",
-    "2 analyst upgrades vs 0 downgrades (90 days)"
-   ],
-   "risks": [
-    "expensive for its growth (PEG 7.2)",
-    "trades above analyst targets (-2%)"
-   ],
-   "vol": 0.019090630346376265
-  },
   "ALGO-USD": {
    "score": 0.675,
    "tech": 0.675,
    "fund": null,
    "reasons": [
-    "momentum stronger than 100% of the scan (3-month +4%)",
-    "RSI 81 = overbought, may be late to the party",
-    "unusual buying volume (3.4x normal)"
+    "momentum stronger than 100% of the scan (3-month +8%)",
+    "RSI 78 = overbought, may be late to the party",
+    "unusual buying volume (3.7x normal)"
    ],
    "good": [],
    "risks": [],
-   "vol": 0.07146010026413155
+   "vol": 0.07564058365221214
   },
   "PEPE24478-USD": {
-   "score": 0.44285714285714284,
-   "tech": 0.44285714285714284,
+   "score": 0.5659415763063529,
+   "tech": 0.5659415763063529,
    "fund": null,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 98% of the scan (3-month -26%)",
-    "RSI 41"
+    "momentum stronger than 98% of the scan (3-month -12%)",
+    "RSI 50"
    ],
    "good": [],
    "risks": [],
-   "vol": 0.14679607548791226
+   "vol": 0.1516839962581683
+  },
+  "KAS-USD": {
+   "score": 0.4928571428571429,
+   "tech": 0.4928571428571429,
+   "fund": null,
+   "reasons": [
+    "downtrend (below its moving averages)",
+    "momentum stronger than 84% of the scan (3-month -37%)",
+    "RSI 45"
+   ],
+   "good": [],
+   "risks": [],
+   "vol": 0.04779872035081999
   },
   "NEAR-USD": {
    "score": 0.4357142857142857,
@@ -330,80 +341,68 @@
    "fund": null,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 96% of the scan (3-month -45%)",
-    "RSI 38"
+    "momentum stronger than 96% of the scan (3-month -46%)",
+    "RSI 41"
    ],
    "good": [],
    "risks": [],
-   "vol": 0.0601372939172439
+   "vol": 0.059783901296628625
   },
-  "HBAR-USD": {
+  "INJ-USD": {
+   "score": 0.4285714285714286,
+   "tech": 0.4285714285714286,
+   "fund": null,
+   "reasons": [
+    "downtrend (below its moving averages)",
+    "momentum stronger than 94% of the scan (3-month -29%)",
+    "RSI 37"
+   ],
+   "good": [],
+   "risks": [],
+   "vol": 0.06389115142799925
+  },
+  "JUP29210-USD": {
+   "score": 0.40714285714285714,
+   "tech": 0.40714285714285714,
+   "fund": null,
+   "reasons": [
+    "downtrend (below its moving averages)",
+    "momentum stronger than 88% of the scan (3-month -42%)",
+    "RSI 42"
+   ],
+   "good": [],
+   "risks": [],
+   "vol": 0.0662639479339227
+  },
+  "ARB11841-USD": {
    "score": 0.4,
    "tech": 0.4,
    "fund": null,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 86% of the scan (3-month -49%)",
-    "RSI 42"
+    "momentum stronger than 86% of the scan (3-month -41%)",
+    "RSI 39"
    ],
    "good": [],
    "risks": [],
-   "vol": 0.05323682618055912
+   "vol": 0.04547111418011155
   },
-  "STX4847-USD": {
-   "score": 0.32857142857142857,
-   "tech": 0.32857142857142857,
+  "BCH-USD": {
+   "score": 0.3857142857142857,
+   "tech": 0.3857142857142857,
    "fund": null,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 94% of the scan (3-month -51%)",
-    "RSI 23"
+    "momentum stronger than 82% of the scan (3-month -41%)",
+    "RSI 35"
    ],
    "good": [],
    "risks": [],
-   "vol": 0.057133793320819526
-  },
-  "INJ-USD": {
-   "score": 0.3214285714285714,
-   "tech": 0.3214285714285714,
-   "fund": null,
-   "reasons": [
-    "downtrend (below its moving averages)",
-    "momentum stronger than 92% of the scan (3-month -40%)",
-    "RSI 30"
-   ],
-   "good": [],
-   "risks": [],
-   "vol": 0.05931535582262983
-  },
-  "QNT-USD": {
-   "score": 0.3142857142857143,
-   "tech": 0.3142857142857143,
-   "fund": null,
-   "reasons": [
-    "downtrend (below its moving averages)",
-    "momentum stronger than 90% of the scan (3-month -58%)",
-    "RSI 27"
-   ],
-   "good": [],
-   "risks": [],
-   "vol": 0.045267704257219016
-  },
-  "JUP29210-USD": {
-   "score": 0.3071428571428571,
-   "tech": 0.3071428571428571,
-   "fund": null,
-   "reasons": [
-    "downtrend (below its moving averages)",
-    "momentum stronger than 88% of the scan (3-month -47%)",
-    "RSI 34"
-   ],
-   "good": [],
-   "risks": [],
-   "vol": 0.06558310050961813
+   "vol": 0.05726408378949905
   }
  },
  "all_scores": {
+  "ROKU": 0.828,
   "LSCC": 0.803,
   "ALV.DE": 0.627,
   "CELH": 0.791,
@@ -446,93 +445,92 @@
   "TOST": 0.717,
   "AAPL": 0.72,
   "WING": 0.698,
-  "VRTX": 0.711,
   "GD": 0.718,
-  "ABNB": 0.787,
+  "VRTX": 0.71,
   "PYPL": 0.594,
+  "ABNB": 0.787,
   "RTX": 0.745,
-  "URI": 0.713,
+  "URI": 0.712,
   "ZS": 0.659,
-  "NXPI": 0.732,
-  "TLN": 0.672,
+  "NXPI": 0.731,
+  "TLN": 0.671,
   "TMDX": 0.715,
-  "VKTX": 0.686,
-  "TDOC": 0.606,
-  "DUOL": 0.703,
+  "VKTX": 0.685,
+  "TDOC": 0.605,
+  "DUOL": 0.677,
   "COST": 0.717,
-  "TSLA": 0.64,
-  "HAG.DE": 0.659,
+  "TSLA": 0.639,
+  "HAG.DE": 0.643,
   "DTE.DE": 0.714,
   "LYFT": 0.665,
   "TDG": 0.757,
   "REGN": 0.758,
   "BILL": 0.613,
-  "APP": 0.789,
   "OKTA": 0.687,
+  "APP": 0.789,
   "QIA.DE": 0.6,
   "GKOS": 0.669,
-  "CPNG": 0.672,
-  "CVNA": 0.74,
-  "TTD": 0.606,
-  "MPWR": 0.754,
+  "CPNG": 0.671,
+  "CVNA": 0.739,
+  "TTD": 0.605,
+  "MPWR": 0.753,
   "AIR.DE": 0.588,
-  "FOUR": 0.705,
-  "FFIV": 0.654,
-  "VNA.DE": 0.616,
+  "FOUR": 0.704,
+  "FFIV": 0.653,
+  "VNA.DE": 0.615,
   "S": 0.62,
   "CRWD": 0.714,
   "LOW": 0.636,
   "HEI": 0.667,
-  "CARG": 0.747,
-  "BTC-USD": 0.057,
-  "ETH-USD": 0.036,
-  "SOL-USD": 0.157,
+  "BTC-USD": 0.071,
+  "ETH-USD": 0.093,
+  "SOL-USD": 0.164,
   "BNB-USD": 0.193,
   "XRP-USD": 0.064,
-  "ADA-USD": 0.014,
-  "DOGE-USD": 0.129,
-  "AVAX-USD": 0.05,
-  "LINK-USD": 0.143,
-  "DOT-USD": 0.164,
-  "TRX-USD": 0.021,
-  "LTC-USD": 0.121,
-  "BCH-USD": 0.221,
-  "XLM-USD": 0.2,
-  "ATOM-USD": 0.236,
+  "ADA-USD": 0.021,
+  "DOGE-USD": 0.171,
+  "AVAX-USD": 0.057,
+  "LINK-USD": 0.107,
+  "DOT-USD": 0.1,
+  "TRX-USD": 0.029,
+  "LTC-USD": 0.136,
+  "BCH-USD": 0.386,
+  "XLM-USD": 0.329,
+  "ATOM-USD": 0.207,
   "NEAR-USD": 0.436,
-  "ETC-USD": 0.114,
-  "FIL-USD": 0.1,
-  "HBAR-USD": 0.4,
+  "ETC-USD": 0.143,
+  "FIL-USD": 0.043,
+  "HBAR-USD": 0.371,
   "ALGO-USD": 0.675,
-  "VET-USD": 0.179,
-  "ICP-USD": 0.279,
-  "AAVE-USD": 0.136,
-  "UNI7083-USD": 0.271,
-  "INJ-USD": 0.321,
-  "SAND-USD": 0.171,
-  "MANA-USD": 0.043,
-  "AXS-USD": 0.071,
-  "GRT6719-USD": 0.25,
-  "XTZ-USD": 0.257,
-  "THETA-USD": 0.207,
+  "VET-USD": 0.186,
+  "ICP-USD": 0.15,
+  "AAVE-USD": 0.321,
+  "UNI7083-USD": 0.25,
+  "INJ-USD": 0.429,
+  "SAND-USD": 0.079,
+  "MANA-USD": 0.086,
+  "AXS-USD": 0.036,
+  "GRT6719-USD": 0.343,
+  "XTZ-USD": 0.357,
+  "THETA-USD": 0.336,
   "CRO-USD": 0.007,
-  "QNT-USD": 0.314,
-  "KAS-USD": 0.093,
+  "QNT-USD": 0.321,
+  "KAS-USD": 0.493,
   "SHIB-USD": 0.264,
-  "PEPE24478-USD": 0.443,
-  "APT21794-USD": 0.079,
-  "ARB11841-USD": 0.286,
-  "OP-USD": 0.107,
-  "SUI20947-USD": 0.15,
-  "STX4847-USD": 0.329,
-  "RENDER-USD": 0.229,
-  "FET-USD": 0.214,
-  "IMX10603-USD": 0.086,
-  "TAO22974-USD": 0.186,
-  "SEI-USD": 0.243,
-  "ONDO-USD": 0.029,
-  "JUP29210-USD": 0.307,
-  "WIF-USD": 0.293
+  "PEPE24478-USD": 0.566,
+  "APT21794-USD": 0.257,
+  "ARB11841-USD": 0.4,
+  "OP-USD": 0.121,
+  "SUI20947-USD": 0.129,
+  "STX4847-USD": 0.314,
+  "RENDER-USD": 0.179,
+  "FET-USD": 0.114,
+  "IMX10603-USD": 0.05,
+  "TAO22974-USD": 0.2,
+  "SEI-USD": 0.214,
+  "ONDO-USD": 0.014,
+  "JUP29210-USD": 0.407,
+  "WIF-USD": 0.379
  },
  "tech_all": {
   "AAPL": {
@@ -544,7 +542,7 @@
    ],
    "vol": 0.01183779550042188,
    "price": 345.8699951171875,
-   "rsi": 46.94942791316688,
+   "rsi": 46.94942789193286,
    "r60": 0.05990383731442517,
    "vol_ratio": 0.9182079397407505,
    "off_high": -0.03533779529697012,
@@ -564,7 +562,7 @@
    ],
    "vol": 0.016435262214850675,
    "price": 450.0,
-   "rsi": 27.151188377026372,
+   "rsi": 27.151188336467726,
    "r60": -0.08441783544817272,
    "vol_ratio": 1.1401254171758382,
    "off_high": -0.1887921995187415,
@@ -584,7 +582,7 @@
    ],
    "vol": 0.08646385379911804,
    "price": 138.80999755859375,
-   "rsi": 34.6243129578972,
+   "rsi": 34.624313006072924,
    "r60": -0.36329062848532,
    "vol_ratio": 1.2088351318681811,
    "off_high": -0.4188603493052875,
@@ -596,7 +594,7 @@
    }
   },
   "AMZN": {
-   "score": 0.5565017181662875,
+   "score": 0.5553906070551763,
    "reasons": [
     "momentum stronger than 64% of the scan (3-month +1%)",
     "RSI 48"
@@ -608,7 +606,7 @@
    "vol_ratio": 1.0445962195804888,
    "off_high": -0.10386587522820756,
    "parts": {
-    "momentum": 0.6444444444444445,
+    "momentum": 0.6412698412698413,
     "trend": 0.5,
     "rsi": 1.0,
     "volume": 0.029730813053659173
@@ -635,30 +633,30 @@
    }
   },
   "META": {
-   "score": 0.42666666666666664,
+   "score": 0.4255555555555556,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 65% of the scan (3-month -3%)",
+    "momentum stronger than 64% of the scan (3-month -3%)",
     "RSI 49"
    ],
    "vol": 0.030131753966721565,
    "price": 625.7000122070312,
-   "rsi": 48.76543557349658,
+   "rsi": 48.76543557369811,
    "r60": -0.02822281165097207,
    "vol_ratio": 0.7221453113455897,
    "off_high": -0.19533431423069092,
    "parts": {
-    "momentum": 0.6476190476190476,
+    "momentum": 0.6444444444444445,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.0
    }
   },
   "TSLA": {
-   "score": 0.7144444444444444,
+   "score": 0.7133333333333334,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
-    "momentum stronger than 76% of the scan (3-month +13%)",
+    "momentum stronger than 75% of the scan (3-month +13%)",
     "RSI 57"
    ],
    "vol": 0.040169043781638984,
@@ -668,14 +666,14 @@
    "vol_ratio": 0.9069958768487678,
    "off_high": -0.16173350656612584,
    "parts": {
-    "momentum": 0.7555555555555555,
+    "momentum": 0.7523809523809524,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.0
    }
   },
   "AVGO": {
-   "score": 0.39,
+   "score": 0.38888888888888884,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 54% of the scan (3-month -12%)",
@@ -683,12 +681,12 @@
    ],
    "vol": 0.05076941687794273,
    "price": 317.17999267578125,
-   "rsi": 45.88709644399577,
+   "rsi": 45.88709644399338,
    "r60": -0.11937042849519575,
    "vol_ratio": 0.953316666273672,
    "off_high": -0.3391189769785584,
    "parts": {
-    "momentum": 0.5428571428571428,
+    "momentum": 0.5396825396825397,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.0
@@ -703,7 +701,7 @@
    ],
    "vol": 0.051684500938936485,
    "price": 97.5199966430664,
-   "rsi": 35.22591122916475,
+   "rsi": 35.225911228119884,
    "r60": -0.3600060463790721,
    "vol_ratio": 0.978508779039429,
    "off_high": -0.6041861727671447,
@@ -723,10 +721,10 @@
    ],
    "vol": 0.03037664862307019,
    "price": 180.22999572753906,
-   "rsi": 29.578356247331328,
+   "rsi": 29.578356246896107,
    "r60": -0.25700792840033015,
    "vol_ratio": 1.7134472597894101,
-   "off_high": -0.31838716174144477,
+   "off_high": -0.3183872404095094,
    "parts": {
     "momentum": 0.13968253968253969,
     "trend": 0.0,
@@ -755,7 +753,7 @@
    }
   },
   "AMD": {
-   "score": 0.4044444444444445,
+   "score": 0.4033333333333333,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 58% of the scan (3-month -10%)",
@@ -768,7 +766,7 @@
    "vol_ratio": 0.9184145238556539,
    "off_high": -0.3053185511372688,
    "parts": {
-    "momentum": 0.5841269841269842,
+    "momentum": 0.580952380952381,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.0
@@ -795,7 +793,7 @@
    }
   },
   "QCOM": {
-   "score": 0.37666666666666665,
+   "score": 0.37555555555555553,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 50% of the scan (3-month -8%)",
@@ -803,31 +801,31 @@
    ],
    "vol": 0.042016174560831475,
    "price": 161.97000122070312,
-   "rsi": 45.4210931990504,
+   "rsi": 45.42109318186773,
    "r60": -0.07920969778352616,
    "vol_ratio": 0.972122515372161,
-   "off_high": -0.3452288726931826,
+   "off_high": -0.34522895347143756,
    "parts": {
-    "momentum": 0.5047619047619047,
+    "momentum": 0.5015873015873016,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.0
    }
   },
   "TXN": {
-   "score": 0.5594444444444444,
+   "score": 0.5583333333333333,
    "reasons": [
     "momentum stronger than 67% of the scan (3-month +10%)",
     "RSI 48"
    ],
    "vol": 0.04973842145549768,
    "price": 282.19000244140625,
-   "rsi": 48.049559115272324,
+   "rsi": 48.04955911587837,
    "r60": 0.09561602024687721,
    "vol_ratio": 0.9374090450629854,
-   "off_high": -0.14223180904838195,
+   "off_high": -0.14223172947856555,
    "parts": {
-    "momentum": 0.6698412698412698,
+    "momentum": 0.6666666666666666,
     "trend": 0.5,
     "rsi": 1.0,
     "volume": 0.0
@@ -842,7 +840,7 @@
    ],
    "vol": 0.07813957905652315,
    "price": 727.0800170898438,
-   "rsi": 47.8554899995426,
+   "rsi": 47.85548999954262,
    "r60": -0.2559985360398692,
    "vol_ratio": 1.1523981154006664,
    "off_high": -0.4006837223449953,
@@ -862,7 +860,7 @@
    ],
    "vol": 0.06278002377021966,
    "price": 321.6000061035156,
-   "rsi": 41.86674944331034,
+   "rsi": 41.86674944325789,
    "r60": -0.2905783042971348,
    "vol_ratio": 0.9820448840801179,
    "off_high": -0.5540401553019476,
@@ -882,7 +880,7 @@
    ],
    "vol": 0.06508998649501543,
    "price": 196.5,
-   "rsi": 42.66468259898791,
+   "rsi": 42.66468259898817,
    "r60": -0.33887247826817746,
    "vol_ratio": 1.0562429698162723,
    "off_high": -0.5453289056138207,
@@ -902,7 +900,7 @@
    ],
    "vol": 0.06188118006157552,
    "price": 145.64999389648438,
-   "rsi": 47.69557083959436,
+   "rsi": 47.69557083957648,
    "r60": -0.1767115011167284,
    "vol_ratio": 0.9951769242071071,
    "off_high": -0.5159751773768909,
@@ -923,7 +921,7 @@
    ],
    "vol": 0.07344621935335478,
    "price": 151.91000366210938,
-   "rsi": 44.89147265872845,
+   "rsi": 44.891472656915916,
    "r60": -0.3305287771298414,
    "vol_ratio": 1.4511905987594111,
    "off_high": -0.5197020326987107,
@@ -955,7 +953,7 @@
    }
   },
   "NXPI": {
-   "score": 0.7289531206333495,
+   "score": 0.7278420095222384,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
     "momentum stronger than 73% of the scan (3-month +19%)",
@@ -963,12 +961,12 @@
    ],
    "vol": 0.0444290507465166,
    "price": 268.6000061035156,
-   "rsi": 55.20641581296352,
+   "rsi": 55.20641581291275,
    "r60": 0.1913660836048987,
    "vol_ratio": 1.1754817380834552,
    "off_high": -0.18620884460228504,
    "parts": {
-    "momentum": 0.7301587301587301,
+    "momentum": 0.726984126984127,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.11698782538897017
@@ -983,7 +981,7 @@
    ],
    "vol": 0.05455600200979181,
    "price": 62.5,
-   "rsi": 47.8058597169439,
+   "rsi": 47.8058597168705,
    "r60": -0.11962578937605839,
    "vol_ratio": 1.066874171222917,
    "off_high": -0.38276376865515893,
@@ -995,7 +993,7 @@
    }
   },
   "ADI": {
-   "score": 0.32872301328690046,
+   "score": 0.3276119021757894,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 57% of the scan (3-month -3%)",
@@ -1003,39 +1001,39 @@
    ],
    "vol": 0.061444983442800055,
    "price": 350.0899963378906,
-   "rsi": 44.50441026229718,
+   "rsi": 44.504410262298876,
    "r60": -0.030892743701340875,
    "vol_ratio": 1.223755932985087,
    "off_high": -0.21173424390831153,
    "parts": {
-    "momentum": 0.5682539682539682,
+    "momentum": 0.5650793650793651,
     "trend": 0.0,
     "rsi": 0.5,
     "volume": 0.14917062199005793
    }
   },
   "MPWR": {
-   "score": 0.69,
+   "score": 0.6888888888888889,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
-    "momentum stronger than 69% of the scan (3-month +13%)",
+    "momentum stronger than 68% of the scan (3-month +13%)",
     "RSI 52"
    ],
    "vol": 0.07923837614072603,
    "price": 1339.739990234375,
-   "rsi": 51.50820446798796,
+   "rsi": 51.508204468012465,
    "r60": 0.13122132302951672,
    "vol_ratio": 0.8295256733233142,
    "off_high": -0.20482033858468363,
    "parts": {
-    "momentum": 0.6857142857142857,
+    "momentum": 0.6825396825396826,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.0
    }
   },
   "SWKS": {
-   "score": 0.42222222222222217,
+   "score": 0.4211111111111111,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 63% of the scan (3-month -3%)",
@@ -1048,7 +1046,7 @@
    "vol_ratio": 1.0270905536384716,
    "off_high": -0.10672492982541915,
    "parts": {
-    "momentum": 0.6349206349206349,
+    "momentum": 0.6317460317460317,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.0
@@ -1123,7 +1121,7 @@
    ],
    "vol": 0.05199224729565905,
    "price": 358.4100036621094,
-   "rsi": 44.19643460387231,
+   "rsi": 44.19643460387353,
    "r60": -0.1604057888667424,
    "vol_ratio": 0.8825505918289424,
    "off_high": -0.26222722793716624,
@@ -1143,10 +1141,10 @@
    ],
    "vol": 0.04003892420008204,
    "price": 1323.3499755859375,
-   "rsi": 40.782034637429945,
+   "rsi": 40.78203464369608,
    "r60": -0.21472552220302255,
    "vol_ratio": 1.0599802178406648,
-   "off_high": -0.3330738233910471,
+   "off_high": -0.3330738644200387,
    "parts": {
     "momentum": 0.2253968253968254,
     "trend": 0.0,
@@ -1155,7 +1153,7 @@
    }
   },
   "LSCC": {
-   "score": 0.8721870100827654,
+   "score": 0.8710758989716544,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
     "momentum stronger than 77% of the scan (3-month +26%)",
@@ -1169,34 +1167,14 @@
    "vol_ratio": 2.141402575620741,
    "off_high": -0.07239006365608514,
    "parts": {
-    "momentum": 0.7714285714285715,
+    "momentum": 0.7682539682539683,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.7609350504138274
    }
   },
-  "SITM": {
-   "score": 0.3848697796919033,
-   "reasons": [
-    "downtrend (below its moving averages)",
-    "momentum stronger than 50% of the scan (3-month -30%)",
-    "RSI 47"
-   ],
-   "vol": 0.0889772020617367,
-   "price": 424.30999755859375,
-   "rsi": 46.81043436451234,
-   "r60": -0.2954821196498598,
-   "vol_ratio": 1.0865233476892746,
-   "off_high": -0.5293184466082521,
-   "parts": {
-    "momentum": 0.49523809523809526,
-    "trend": 0.0,
-    "rsi": 1.0,
-    "volume": 0.05768223179284974
-   }
-  },
   "ALGM": {
-   "score": 0.39171529514715786,
+   "score": 0.39060418403604674,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 52% of the scan (3-month -13%)",
@@ -1209,7 +1187,7 @@
    "vol_ratio": 1.0711980469370173,
    "off_high": -0.5596093272358087,
    "parts": {
-    "momentum": 0.5206349206349207,
+    "momentum": 0.5174603174603175,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.04746536462467817
@@ -1236,7 +1214,7 @@
    }
   },
   "ACLS": {
-   "score": 0.4345164995445254,
+   "score": 0.43340538843341436,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 55% of the scan (3-month -7%)",
@@ -1249,7 +1227,7 @@
    "vol_ratio": 1.3088737465839408,
    "off_high": -0.448747393622113,
    "parts": {
-    "momentum": 0.5523809523809524,
+    "momentum": 0.5492063492063493,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.20591583105596056
@@ -1296,10 +1274,10 @@
    }
   },
   "NVMI": {
-   "score": 0.3903916651740402,
+   "score": 0.3892805540629291,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 52% of the scan (3-month -11%)",
+    "momentum stronger than 51% of the scan (3-month -11%)",
     "RSI 52"
    ],
    "vol": 0.05483299733854961,
@@ -1309,14 +1287,14 @@
    "vol_ratio": 1.0696041554719684,
    "off_high": -0.4613886265906276,
    "parts": {
-    "momentum": 0.5174603174603175,
+    "momentum": 0.5142857142857142,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.046402770314645604
    }
   },
   "COHR": {
-   "score": 0.41564305907369287,
+   "score": 0.4145319479625818,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 60% of the scan (3-month -17%)",
@@ -1329,7 +1307,7 @@
    "vol_ratio": 1.0339896097193635,
    "off_high": -0.4277214395540512,
    "parts": {
-    "momentum": 0.6031746031746031,
+    "momentum": 0.6,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.022659739812908992
@@ -1356,7 +1334,7 @@
    }
   },
   "CIEN": {
-   "score": 0.38555555555555554,
+   "score": 0.3844444444444445,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 53% of the scan (3-month -17%)",
@@ -1369,16 +1347,16 @@
    "vol_ratio": 0.914285153810693,
    "off_high": -0.5566028552382376,
    "parts": {
-    "momentum": 0.5301587301587302,
+    "momentum": 0.526984126984127,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.0
    }
   },
   "ANET": {
-   "score": 0.6035160208377934,
+   "score": 0.6024049097266824,
    "reasons": [
-    "momentum stronger than 73% of the scan (3-month +4%)",
+    "momentum stronger than 72% of the scan (3-month +4%)",
     "RSI 55"
    ],
    "vol": 0.055230249113821725,
@@ -1388,35 +1366,35 @@
    "vol_ratio": 1.1805368229501176,
    "off_high": -0.09546000699930224,
    "parts": {
-    "momentum": 0.726984126984127,
+    "momentum": 0.7238095238095238,
     "trend": 0.5,
     "rsi": 1.0,
     "volume": 0.12035788196674509
    }
   },
   "CSCO": {
-   "score": 0.6201311028975028,
+   "score": 0.6190199917863918,
    "reasons": [
     "momentum stronger than 69% of the scan (3-month +2%)",
     "RSI 63"
    ],
    "vol": 0.03503888602364446,
    "price": 109.45999908447266,
-   "rsi": 62.51963440128719,
+   "rsi": 62.51963439818468,
    "r60": 0.02275072259084232,
    "vol_ratio": 1.4051499383979384,
    "off_high": -0.1515737333546694,
    "parts": {
-    "momentum": 0.6888888888888889,
+    "momentum": 0.6857142857142857,
     "trend": 0.5,
     "rsi": 1.0,
     "volume": 0.270099958931959
    }
   },
   "FFIV": {
-   "score": 0.6831517722439058,
+   "score": 0.6820406611327947,
    "reasons": [
-    "momentum stronger than 71% of the scan (3-month -1%)",
+    "momentum stronger than 70% of the scan (3-month -1%)",
     "RSI 67",
     "unusual buying volume (1.8x normal)"
    ],
@@ -1427,14 +1405,14 @@
    "vol_ratio": 1.8278049584959595,
    "off_high": -0.17491610575518046,
    "parts": {
-    "momentum": 0.707936507936508,
+    "momentum": 0.7047619047619048,
     "trend": 0.5,
     "rsi": 1.0,
     "volume": 0.5518699723306396
    }
   },
   "NTAP": {
-   "score": 0.4166666666666667,
+   "score": 0.41555555555555557,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 62% of the scan (3-month -6%)",
@@ -1442,12 +1420,12 @@
    ],
    "vol": 0.0427721317472256,
    "price": 172.4199981689453,
-   "rsi": 45.63444665058627,
+   "rsi": 45.63444665131991,
    "r60": -0.05877497744751703,
    "vol_ratio": 1.4629901166664774,
    "off_high": -0.2791203133672304,
    "parts": {
-    "momentum": 0.6190476190476191,
+    "momentum": 0.6158730158730159,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.0
@@ -1462,7 +1440,7 @@
    ],
    "vol": 0.06589356854495207,
    "price": 315.6400146484375,
-   "rsi": 49.47978950453452,
+   "rsi": 49.479789504535184,
    "r60": -0.31484692468517106,
    "vol_ratio": 0.8622046427586895,
    "off_high": -0.5766600416525354,
@@ -1482,10 +1460,10 @@
    ],
    "vol": 0.06815510575570499,
    "price": 543.1199951171875,
-   "rsi": 47.006125627306055,
+   "rsi": 47.00612562752604,
    "r60": -0.3696666716015805,
    "vol_ratio": 0.8535813441412274,
-   "off_high": -0.5028125508447151,
+   "off_high": -0.502812606403729,
    "parts": {
     "momentum": 0.3396825396825397,
     "trend": 0.0,
@@ -1494,7 +1472,7 @@
    }
   },
   "DELL": {
-   "score": 0.38377784020134986,
+   "score": 0.38266672909023874,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 51% of the scan (3-month -30%)",
@@ -1502,19 +1480,19 @@
    ],
    "vol": 0.07760637341929834,
    "price": 355.1700134277344,
-   "rsi": 48.27541723644994,
+   "rsi": 48.275417237404994,
    "r60": -0.2979708601058273,
    "vol_ratio": 1.028333801510124,
    "off_high": -0.395543839676078,
    "parts": {
-    "momentum": 0.5142857142857142,
+    "momentum": 0.5111111111111111,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.018889201006749328
    }
   },
   "HPE": {
-   "score": 0.4102307792492247,
+   "score": 0.40911966813811357,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 56% of the scan (3-month -16%)",
@@ -1522,31 +1500,31 @@
    ],
    "vol": 0.06708480811746481,
    "price": 46.220001220703125,
-   "rsi": 46.467033671782914,
+   "rsi": 46.46703367168333,
    "r60": -0.16086734388936796,
    "vol_ratio": 1.1017308443691853,
    "off_high": -0.37081402400299357,
    "parts": {
-    "momentum": 0.5619047619047619,
+    "momentum": 0.5587301587301587,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.06782056291279022
    }
   },
   "HPQ": {
-   "score": 0.5738888888888889,
+   "score": 0.5727777777777778,
    "reasons": [
     "momentum stronger than 71% of the scan (3-month -4%)",
     "RSI 57"
    ],
    "vol": 0.03525459709657919,
    "price": 31.5,
-   "rsi": 56.56666753253514,
+   "rsi": 56.566667532532364,
    "r60": -0.03758018818940334,
    "vol_ratio": 1.0468649033042787,
    "off_high": -0.11217586227695497,
    "parts": {
-    "momentum": 0.7111111111111111,
+    "momentum": 0.707936507936508,
     "trend": 0.5,
     "rsi": 1.0,
     "volume": 0.0
@@ -1561,10 +1539,10 @@
    ],
    "vol": 0.059662740162408016,
    "price": 191.5399932861328,
-   "rsi": 47.16975432855876,
-   "r60": -0.2274621573687754,
+   "rsi": 47.16975431292506,
+   "r60": -0.22746220491325508,
    "vol_ratio": 0.8056695622037744,
-   "off_high": -0.4903922960715018,
+   "off_high": -0.49039233744883837,
    "parts": {
     "momentum": 0.3873015873015873,
     "trend": 0.0,
@@ -1581,7 +1559,7 @@
    ],
    "vol": 0.037438651593471706,
    "price": 342.7799987792969,
-   "rsi": 47.03387592069752,
+   "rsi": 47.03387592068988,
    "r60": -0.15964155567780625,
    "vol_ratio": 0.929580826171801,
    "off_high": -0.2524727093206057,
@@ -1593,26 +1571,26 @@
    }
   },
   "PWR": {
-   "score": 0.6019262413281142,
+   "score": 0.6008151302170031,
    "reasons": [
     "momentum stronger than 72% of the scan (3-month +6%)",
     "RSI 57"
    ],
    "vol": 0.04551144139537213,
    "price": 654.8499755859375,
-   "rsi": 56.793892522303956,
+   "rsi": 56.79389252259143,
    "r60": 0.0585588114374207,
    "vol_ratio": 1.1769468099608564,
    "off_high": -0.1657809668689676,
    "parts": {
-    "momentum": 0.7238095238095238,
+    "momentum": 0.7206349206349206,
     "trend": 0.5,
     "rsi": 1.0,
     "volume": 0.11796453997390428
    }
   },
   "PLTR": {
-   "score": 0.47333333333333333,
+   "score": 0.4722222222222222,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 78% of the scan (3-month +7%)",
@@ -1625,14 +1603,14 @@
    "vol_ratio": 0.9142079237639046,
    "off_high": -0.14891176478531387,
    "parts": {
-    "momentum": 0.780952380952381,
+    "momentum": 0.7777777777777778,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.0
    }
   },
   "SNOW": {
-   "score": 0.5936954112814227,
+   "score": 0.5925843001703116,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 66% of the scan (3-month -11%)",
@@ -1646,7 +1624,7 @@
    "vol_ratio": 2.211048917944004,
    "off_high": -0.20521025021285944,
    "parts": {
-    "momentum": 0.6634920634920635,
+    "momentum": 0.6603174603174603,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.8073659452960026
@@ -1832,10 +1810,10 @@
    }
   },
   "ESTC": {
-   "score": 0.3333333333333333,
+   "score": 0.3322222222222222,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 67% of the scan (3-month -4%)",
+    "momentum stronger than 66% of the scan (3-month -4%)",
     "RSI 41"
    ],
    "vol": 0.037790507356582494,
@@ -1845,7 +1823,7 @@
    "vol_ratio": 0.9396046046290906,
    "off_high": -0.24882720788932922,
    "parts": {
-    "momentum": 0.6666666666666666,
+    "momentum": 0.6634920634920635,
     "trend": 0.0,
     "rsi": 0.5,
     "volume": 0.0
@@ -1952,7 +1930,7 @@
    }
   },
   "WDAY": {
-   "score": 0.31999999999999995,
+   "score": 0.3188888888888889,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 63% of the scan (3-month -6%)",
@@ -1965,7 +1943,7 @@
    "vol_ratio": 1.1466763792700192,
    "off_high": -0.2270479752928476,
    "parts": {
-    "momentum": 0.6285714285714286,
+    "momentum": 0.6253968253968254,
     "trend": 0.0,
     "rsi": 0.5,
     "volume": 0.0
@@ -2000,10 +1978,10 @@
    ],
    "vol": 0.03490422981836466,
    "price": 276.6499938964844,
-   "rsi": 35.596361920153996,
+   "rsi": 35.596361920177216,
    "r60": -0.11135845518751397,
    "vol_ratio": 1.1927788674714899,
-   "off_high": -0.5853224764974199,
+   "off_high": -0.5853224385597695,
    "parts": {
     "momentum": 0.32063492063492066,
     "trend": 0.0,
@@ -2012,7 +1990,7 @@
    }
   },
   "SHOP": {
-   "score": 0.4622222222222222,
+   "score": 0.46111111111111114,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 75% of the scan (3-month +12%)",
@@ -2025,7 +2003,7 @@
    "vol_ratio": 0.9664300225742036,
    "off_high": -0.209519042495242,
    "parts": {
-    "momentum": 0.7492063492063492,
+    "momentum": 0.746031746031746,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.0
@@ -2212,7 +2190,7 @@
    }
   },
   "XYZ": {
-   "score": 0.5249999999999999,
+   "score": 0.5238888888888888,
    "reasons": [
     "momentum stronger than 57% of the scan (3-month -3%)",
     "RSI 47"
@@ -2224,7 +2202,7 @@
    "vol_ratio": 1.4082118395974457,
    "off_high": -0.13121042725299747,
    "parts": {
-    "momentum": 0.5714285714285714,
+    "momentum": 0.5682539682539682,
     "trend": 0.5,
     "rsi": 1.0,
     "volume": 0.0
@@ -2239,7 +2217,7 @@
    ],
    "vol": 0.021584535113433043,
    "price": 57.5099983215332,
-   "rsi": 49.7794476188175,
+   "rsi": 49.77944761850668,
    "r60": 0.08139331370898106,
    "vol_ratio": 0.9660181100988465,
    "off_high": -0.07236795754769543,
@@ -2271,7 +2249,7 @@
    }
   },
   "FOUR": {
-   "score": 0.6855555555555555,
+   "score": 0.6844444444444444,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
     "momentum stronger than 67% of the scan (3-month +2%)",
@@ -2284,7 +2262,7 @@
    "vol_ratio": 0.6373518964407466,
    "off_high": -0.36614000730095153,
    "parts": {
-    "momentum": 0.6730158730158731,
+    "momentum": 0.6698412698412698,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.0
@@ -2351,7 +2329,7 @@
    }
   },
   "APP": {
-   "score": 0.7022222222222221,
+   "score": 0.701111111111111,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
     "momentum stronger than 72% of the scan (3-month +23%)",
@@ -2364,7 +2342,7 @@
    "vol_ratio": 0.9765636499301922,
    "off_high": -0.47179661514453997,
    "parts": {
-    "momentum": 0.7206349206349206,
+    "momentum": 0.7174603174603175,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.0
@@ -2411,7 +2389,7 @@
    }
   },
   "TTD": {
-   "score": 0.6901431259256142,
+   "score": 0.6890320148145032,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
     "momentum stronger than 68% of the scan (3-month +7%)",
@@ -2424,7 +2402,7 @@
    "vol_ratio": 1.0177401111087732,
    "off_high": -0.6267763640181705,
    "parts": {
-    "momentum": 0.6793650793650794,
+    "momentum": 0.6761904761904762,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.011826740739182107
@@ -2468,6 +2446,27 @@
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.18424830149656315
+   }
+  },
+  "ROKU": {
+   "score": 0.8910212353441018,
+   "reasons": [
+    "uptrend (price above 50-day average, 20-day above 50-day)",
+    "momentum stronger than 79% of the scan (3-month +4%)",
+    "RSI 61",
+    "unusual buying volume (2.2x normal)"
+   ],
+   "vol": 0.010888246574467993,
+   "price": 160.52000427246094,
+   "rsi": 60.99087585779353,
+   "r60": 0.04179648471491815,
+   "vol_ratio": 2.2326592650807644,
+   "off_high": -0.013823185727965703,
+   "parts": {
+    "momentum": 0.7904761904761904,
+    "trend": 1.0,
+    "rsi": 1.0,
+    "volume": 0.8217728433871763
    }
   },
   "SPOT": {
@@ -2520,7 +2519,7 @@
    ],
    "vol": 0.016530515540113908,
    "price": 130.02999877929688,
-   "rsi": 71.1081365347153,
+   "rsi": 71.10813653471553,
    "r60": 0.22878472079278223,
    "vol_ratio": 1.4909834133814435,
    "off_high": -0.010049541399933082,
@@ -2532,7 +2531,7 @@
    }
   },
   "PINS": {
-   "score": 0.6259810861411963,
+   "score": 0.6248699750300852,
    "reasons": [
     "momentum stronger than 71% of the scan (3-month +11%)",
     "RSI 57"
@@ -2544,17 +2543,17 @@
    "vol_ratio": 1.382358146058973,
    "off_high": -0.25008997963207047,
    "parts": {
-    "momentum": 0.7142857142857143,
+    "momentum": 0.7111111111111111,
     "trend": 0.5,
     "rsi": 1.0,
     "volume": 0.25490543070598193
    }
   },
   "SNAP": {
-   "score": 0.41888888888888887,
+   "score": 0.4177777777777778,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 63% of the scan (3-month -3%)",
+    "momentum stronger than 62% of the scan (3-month -3%)",
     "RSI 49"
    ],
    "vol": 0.05355524052328964,
@@ -2564,17 +2563,17 @@
    "vol_ratio": 0.9106538792809201,
    "off_high": -0.3890785086616738,
    "parts": {
-    "momentum": 0.6253968253968254,
+    "momentum": 0.6222222222222222,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.0
    }
   },
   "DUOL": {
-   "score": 0.7177777777777776,
+   "score": 0.7166666666666666,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
-    "momentum stronger than 77% of the scan (3-month +11%)",
+    "momentum stronger than 76% of the scan (3-month +11%)",
     "RSI 57"
    ],
    "vol": 0.03689256066534155,
@@ -2584,7 +2583,7 @@
    "vol_ratio": 0.8248267077676612,
    "off_high": -0.22852495868019507,
    "parts": {
-    "momentum": 0.765079365079365,
+    "momentum": 0.7619047619047619,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.0
@@ -2610,7 +2609,7 @@
    }
   },
   "CPNG": {
-   "score": 0.6944444444444444,
+   "score": 0.6933333333333334,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
     "momentum stronger than 70% of the scan (3-month +10%)",
@@ -2623,14 +2622,14 @@
    "vol_ratio": 0.7944251120489283,
    "off_high": -0.40761066303500415,
    "parts": {
-    "momentum": 0.6984126984126984,
+    "momentum": 0.6952380952380952,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.0
    }
   },
   "IONQ": {
-   "score": 0.4922266323554124,
+   "score": 0.49111552124430125,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 55% of the scan (3-month -16%)",
@@ -2644,7 +2643,7 @@
    "vol_ratio": 1.7500330759989264,
    "off_high": -0.5700013888949171,
    "parts": {
-    "momentum": 0.5492063492063493,
+    "momentum": 0.546031746031746,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.500022050665951
@@ -2794,10 +2793,10 @@
    }
   },
   "TEM": {
-   "score": 0.4422210952058362,
+   "score": 0.4411099840947251,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 68% of the scan (3-month +7%)",
+    "momentum stronger than 67% of the scan (3-month +7%)",
     "RSI 47"
    ],
    "vol": 0.05622081526747352,
@@ -2807,14 +2806,14 @@
    "vol_ratio": 1.0416582140437716,
    "off_high": -0.25846263757883847,
    "parts": {
-    "momentum": 0.6761904761904762,
+    "momentum": 0.6730158730158731,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.027772142695847712
    }
   },
   "RXRX": {
-   "score": 0.4151955500583761,
+   "score": 0.414084438947265,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 61% of the scan (3-month +2%)",
@@ -2827,16 +2826,16 @@
    "vol_ratio": 1.0056332921044873,
    "off_high": -0.3528225779316304,
    "parts": {
-    "momentum": 0.6126984126984127,
+    "momentum": 0.6095238095238096,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.003755528069658176
    }
   },
   "SYM": {
-   "score": 0.5740236629207278,
+   "score": 0.5729125518096168,
    "reasons": [
-    "momentum stronger than 64% of the scan (3-month -4%)",
+    "momentum stronger than 63% of the scan (3-month -4%)",
     "RSI 54"
    ],
    "vol": 0.044865949964074545,
@@ -2846,7 +2845,7 @@
    "vol_ratio": 1.1926774719054587,
    "off_high": -0.46333473391354796,
    "parts": {
-    "momentum": 0.638095238095238,
+    "momentum": 0.6349206349206349,
     "trend": 0.5,
     "rsi": 1.0,
     "volume": 0.12845164793697247
@@ -2873,10 +2872,10 @@
    }
   },
   "RKLB": {
-   "score": 0.3977777777777778,
+   "score": 0.39666666666666667,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 57% of the scan (3-month -10%)",
+    "momentum stronger than 56% of the scan (3-month -10%)",
     "RSI 50"
    ],
    "vol": 0.0725272613119327,
@@ -2886,7 +2885,7 @@
    "vol_ratio": 0.6922753290038748,
    "off_high": -0.6277041742941147,
    "parts": {
-    "momentum": 0.5650793650793651,
+    "momentum": 0.5619047619047619,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.0
@@ -3112,7 +3111,7 @@
    }
   },
   "RIOT": {
-   "score": 0.6533333333333333,
+   "score": 0.6522222222222223,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
     "momentum stronger than 58% of the scan (3-month -11%)",
@@ -3125,7 +3124,7 @@
    "vol_ratio": 0.9262414069749868,
    "off_high": -0.3506448653198485,
    "parts": {
-    "momentum": 0.580952380952381,
+    "momentum": 0.5777777777777777,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.0
@@ -3333,7 +3332,7 @@
    }
   },
   "SHLS": {
-   "score": 0.3833333333333333,
+   "score": 0.38222222222222224,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 52% of the scan (3-month -1%)",
@@ -3346,7 +3345,7 @@
    "vol_ratio": 0.7808372881062905,
    "off_high": -0.4463586594969081,
    "parts": {
-    "momentum": 0.5238095238095238,
+    "momentum": 0.5206349206349207,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.0
@@ -3373,7 +3372,7 @@
    }
   },
   "BE": {
-   "score": 0.45340157913882984,
+   "score": 0.45229046802771866,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 60% of the scan (3-month -17%)",
@@ -3386,7 +3385,7 @@
    "vol_ratio": 1.3255118435412236,
    "off_high": -0.3768686115265468,
    "parts": {
-    "momentum": 0.6,
+    "momentum": 0.5968253968253968,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.2170078956941491
@@ -3474,7 +3473,7 @@
    }
   },
   "CEG": {
-   "score": 0.38666666666666666,
+   "score": 0.38555555555555554,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 53% of the scan (3-month -13%)",
@@ -3482,19 +3481,19 @@
    ],
    "vol": 0.04328070549125766,
    "price": 248.0500030517578,
-   "rsi": 45.909267534989624,
+   "rsi": 45.9092675390942,
    "r60": -0.13127746453357791,
    "vol_ratio": 0.8059079487650916,
-   "off_high": -0.340911258160864,
+   "off_high": -0.3409112047169015,
    "parts": {
-    "momentum": 0.5333333333333333,
+    "momentum": 0.5301587301587302,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.0
    }
   },
   "VST": {
-   "score": 0.39555555555555555,
+   "score": 0.3944444444444445,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 56% of the scan (3-month -12%)",
@@ -3502,38 +3501,38 @@
    ],
    "vol": 0.041735232565509726,
    "price": 129.0500030517578,
-   "rsi": 48.28068401802654,
+   "rsi": 48.28068401808488,
    "r60": -0.1209700922285859,
    "vol_ratio": 0.6198892200346643,
    "off_high": -0.2806141413825233,
    "parts": {
-    "momentum": 0.5587301587301587,
+    "momentum": 0.5555555555555556,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.0
    }
   },
   "NRG": {
-   "score": 0.5509461530615902,
+   "score": 0.549835041950479,
    "reasons": [
     "momentum stronger than 59% of the scan (3-month -11%)",
     "RSI 54"
    ],
    "vol": 0.04959195293732819,
    "price": 99.38999938964844,
-   "rsi": 53.60330446330245,
+   "rsi": 53.603304465119,
    "r60": -0.10538376162440066,
    "vol_ratio": 1.1445961479619262,
    "off_high": -0.45364651248776,
    "parts": {
-    "momentum": 0.5904761904761905,
+    "momentum": 0.5873015873015873,
     "trend": 0.5,
     "rsi": 1.0,
     "volume": 0.09639743197461748
    }
   },
   "TLN": {
-   "score": 0.7266666666666666,
+   "score": 0.7255555555555555,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
     "momentum stronger than 79% of the scan (3-month +22%)",
@@ -3546,7 +3545,7 @@
    "vol_ratio": 0.7947631377928543,
    "off_high": -0.1308773782911995,
    "parts": {
-    "momentum": 0.7904761904761904,
+    "momentum": 0.7873015873015873,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.0
@@ -3740,10 +3739,10 @@
    ],
    "vol": 0.03537492695784254,
    "price": 131.02999877929688,
-   "rsi": 58.042545715009936,
+   "rsi": 58.042545765075126,
    "r60": -0.1387587938866911,
    "vol_ratio": 1.036838391398916,
-   "off_high": -0.4475554896779279,
+   "off_high": -0.44755545413717,
    "parts": {
     "momentum": 0.4095238095238095,
     "trend": 0.5,
@@ -3760,7 +3759,7 @@
    ],
    "vol": 0.043590600396839554,
    "price": 785.1699829101562,
-   "rsi": 47.436395038461974,
+   "rsi": 47.43639503845957,
    "r60": -0.14966893589512242,
    "vol_ratio": 0.9689311775217716,
    "off_high": -0.33129956101706814,
@@ -3780,7 +3779,7 @@
    ],
    "vol": 0.018160996052381362,
    "price": 1424.0699462890625,
-   "rsi": 59.698461082537484,
+   "rsi": 59.698461147912646,
    "r60": 0.2696332847760752,
    "vol_ratio": 1.287384270882522,
    "off_high": -0.013460376661543094,
@@ -3792,7 +3791,7 @@
    }
   },
   "NVO": {
-   "score": 0.6288888888888888,
+   "score": 0.6277777777777778,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
     "momentum stronger than 51% of the scan (3-month -6%)",
@@ -3800,19 +3799,19 @@
    ],
    "vol": 0.01895918593599135,
    "price": 41.22999954223633,
-   "rsi": 54.96854348779961,
+   "rsi": 54.968543487790114,
    "r60": -0.06316743661261803,
    "vol_ratio": 0.7631222226812656,
    "off_high": -0.32340924412205274,
    "parts": {
-    "momentum": 0.5111111111111111,
+    "momentum": 0.5079365079365079,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.0
    }
   },
   "VRTX": {
-   "score": 0.7375464794036475,
+   "score": 0.7364353682925364,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
     "momentum stronger than 76% of the scan (3-month +6%)",
@@ -3825,7 +3824,7 @@
    "vol_ratio": 1.1649319288606894,
    "off_high": -0.02974538822761097,
    "parts": {
-    "momentum": 0.7587301587301587,
+    "momentum": 0.7555555555555555,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.10995461924045961
@@ -3840,7 +3839,7 @@
    ],
    "vol": 0.019090630346376265,
    "price": 1018.8400268554688,
-   "rsi": 69.82778208382075,
+   "rsi": 69.82778209825835,
    "r60": 0.285679692466023,
    "vol_ratio": 1.0711484208353403,
    "off_high": 0.0,
@@ -3852,9 +3851,9 @@
    }
   },
   "ISRG": {
-   "score": 0.5827777777777778,
+   "score": 0.5816666666666667,
    "reasons": [
-    "momentum stronger than 74% of the scan (3-month +17%)",
+    "momentum stronger than 73% of the scan (3-month +17%)",
     "RSI 47"
    ],
    "vol": 0.022311219295108337,
@@ -3864,7 +3863,7 @@
    "vol_ratio": 0.9376283613560435,
    "off_high": -0.28880826137152393,
    "parts": {
-    "momentum": 0.7365079365079366,
+    "momentum": 0.7333333333333333,
     "trend": 0.5,
     "rsi": 1.0,
     "volume": 0.0
@@ -3911,10 +3910,10 @@
    }
   },
   "TMDX": {
-   "score": 0.7255555555555555,
+   "score": 0.7244444444444444,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
-    "momentum stronger than 79% of the scan (3-month +16%)",
+    "momentum stronger than 78% of the scan (3-month +16%)",
     "RSI 65"
    ],
    "vol": 0.07054290273599309,
@@ -3924,17 +3923,17 @@
    "vol_ratio": 0.6770830134524007,
    "off_high": -0.3353378192798512,
    "parts": {
-    "momentum": 0.7873015873015873,
+    "momentum": 0.7841269841269841,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.0
    }
   },
   "INSP": {
-   "score": 0.43,
+   "score": 0.4288888888888889,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 66% of the scan (3-month -11%)",
+    "momentum stronger than 65% of the scan (3-month -11%)",
     "RSI 51"
    ],
    "vol": 0.02540851147199729,
@@ -3944,14 +3943,14 @@
    "vol_ratio": 0.8943236780315736,
    "off_high": -0.581151475293511,
    "parts": {
-    "momentum": 0.6571428571428571,
+    "momentum": 0.653968253968254,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.0
    }
   },
   "IRTC": {
-   "score": 0.3858903411017662,
+   "score": 0.3847792299906551,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 50% of the scan (3-month -11%)",
@@ -3964,7 +3963,7 @@
    "vol_ratio": 1.0775108915965799,
    "off_high": -0.4663143989431968,
    "parts": {
-    "momentum": 0.5015873015873016,
+    "momentum": 0.4984126984126984,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.05167392773105325
@@ -4051,7 +4050,7 @@
    }
   },
   "BEAM": {
-   "score": 0.5736293707441448,
+   "score": 0.5725182596330335,
    "reasons": [
     "momentum stronger than 70% of the scan (3-month +14%)",
     "RSI 61"
@@ -4063,7 +4062,7 @@
    "vol_ratio": 1.0147202805810847,
    "off_high": -0.2676687289371762,
    "parts": {
-    "momentum": 0.7047619047619048,
+    "momentum": 0.7015873015873015,
     "trend": 0.5,
     "rsi": 1.0,
     "volume": 0.00981352038738977
@@ -4090,7 +4089,7 @@
    }
   },
   "VKTX": {
-   "score": 0.7244444444444444,
+   "score": 0.7233333333333334,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
     "momentum stronger than 78% of the scan (3-month +7%)",
@@ -4103,7 +4102,7 @@
    "vol_ratio": 0.7053424057529413,
    "off_high": -0.18300504874672308,
    "parts": {
-    "momentum": 0.7841269841269841,
+    "momentum": 0.780952380952381,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.0
@@ -4150,7 +4149,7 @@
    }
   },
   "TDOC": {
-   "score": 0.721111111111111,
+   "score": 0.72,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
     "momentum stronger than 77% of the scan (3-month +29%)",
@@ -4163,7 +4162,7 @@
    "vol_ratio": 0.8269859972281023,
    "off_high": -0.19341564432030545,
    "parts": {
-    "momentum": 0.7746031746031746,
+    "momentum": 0.7714285714285715,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.0
@@ -4190,7 +4189,7 @@
    }
   },
   "BNTX": {
-   "score": 0.63592099307506,
+   "score": 0.6348098819639488,
    "reasons": [
     "momentum stronger than 75% of the scan (3-month +2%)",
     "RSI 68"
@@ -4202,14 +4201,14 @@
    "vol_ratio": 1.35690744806295,
    "off_high": -0.179654729930677,
    "parts": {
-    "momentum": 0.7523809523809524,
+    "momentum": 0.7492063492063492,
     "trend": 0.5,
     "rsi": 1.0,
     "volume": 0.23793829870863328
    }
   },
   "NTRA": {
-   "score": 0.3244444444444444,
+   "score": 0.3233333333333333,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 64% of the scan (3-month -6%)",
@@ -4222,14 +4221,14 @@
    "vol_ratio": 0.9618845501715445,
    "off_high": -0.2969495440841815,
    "parts": {
-    "momentum": 0.6412698412698413,
+    "momentum": 0.638095238095238,
     "trend": 0.0,
     "rsi": 0.5,
     "volume": 0.0
    }
   },
   "GH": {
-   "score": 0.46,
+   "score": 0.4588888888888889,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 74% of the scan (3-month +3%)",
@@ -4242,14 +4241,14 @@
    "vol_ratio": 0.9434878395952812,
    "off_high": -0.1221023419575945,
    "parts": {
-    "momentum": 0.7428571428571429,
+    "momentum": 0.7396825396825397,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.0
    }
   },
   "TWST": {
-   "score": 0.31333333333333335,
+   "score": 0.3122222222222222,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 61% of the scan (3-month -13%)",
@@ -4262,7 +4261,7 @@
    "vol_ratio": 0.5191778067132999,
    "off_high": -0.46302438131192836,
    "parts": {
-    "momentum": 0.6095238095238096,
+    "momentum": 0.6063492063492063,
     "trend": 0.0,
     "rsi": 0.5,
     "volume": 0.0
@@ -4389,9 +4388,9 @@
    }
   },
   "MDGL": {
-   "score": 0.5127777777777778,
+   "score": 0.5116666666666667,
    "reasons": [
-    "momentum stronger than 54% of the scan (3-month -15%)",
+    "momentum stronger than 53% of the scan (3-month -15%)",
     "RSI 59"
    ],
    "vol": 0.035159883353226035,
@@ -4401,7 +4400,7 @@
    "vol_ratio": 0.7611282098396803,
    "off_high": -0.24713436086930063,
    "parts": {
-    "momentum": 0.5365079365079365,
+    "momentum": 0.5333333333333333,
     "trend": 0.5,
     "rsi": 1.0,
     "volume": 0.0
@@ -4449,7 +4448,7 @@
    }
   },
   "ONON": {
-   "score": 0.30777777777777776,
+   "score": 0.30666666666666664,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 59% of the scan (3-month +15%)",
@@ -4462,7 +4461,7 @@
    "vol_ratio": 0.6328874906178658,
    "off_high": -0.3875172906442875,
    "parts": {
-    "momentum": 0.5936507936507937,
+    "momentum": 0.5904761904761905,
     "trend": 0.0,
     "rsi": 0.5,
     "volume": 0.0
@@ -4508,10 +4507,10 @@
    }
   },
   "LULU": {
-   "score": 0.6555555555555556,
+   "score": 0.6544444444444444,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
-    "momentum stronger than 59% of the scan (3-month +6%)",
+    "momentum stronger than 58% of the scan (3-month +6%)",
     "RSI 46"
    ],
    "vol": 0.028097703056377456,
@@ -4521,16 +4520,16 @@
    "vol_ratio": 0.8497581166019083,
    "off_high": -0.5249212746022169,
    "parts": {
-    "momentum": 0.5873015873015873,
+    "momentum": 0.5841269841269842,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.0
    }
   },
   "BIRK": {
-   "score": 0.4027777777777778,
+   "score": 0.4016666666666666,
    "reasons": [
-    "momentum stronger than 51% of the scan (3-month +8%)",
+    "momentum stronger than 50% of the scan (3-month +8%)",
     "RSI 43"
    ],
    "vol": 0.026990458212399128,
@@ -4540,17 +4539,17 @@
    "vol_ratio": 0.875414737720668,
    "off_high": -0.3204002869163287,
    "parts": {
-    "momentum": 0.5079365079365079,
+    "momentum": 0.5047619047619047,
     "trend": 0.5,
     "rsi": 0.5,
     "volume": 0.0
    }
   },
   "CAVA": {
-   "score": 0.6655555555555556,
+   "score": 0.6644444444444444,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
-    "momentum stronger than 62% of the scan (3-month +11%)",
+    "momentum stronger than 61% of the scan (3-month +11%)",
     "RSI 57"
    ],
    "vol": 0.037433278130157316,
@@ -4560,7 +4559,7 @@
    "vol_ratio": 0.686162874372748,
    "off_high": -0.3850498021872446,
    "parts": {
-    "momentum": 0.6158730158730159,
+    "momentum": 0.6126984126984127,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.0
@@ -4595,10 +4594,10 @@
    ],
    "vol": 0.03841487587332855,
    "price": 158.61000061035156,
-   "rsi": 54.853963988805106,
+   "rsi": 54.85396399162923,
    "r60": 0.4381048501458904,
    "vol_ratio": 0.8640792638510105,
-   "off_high": -0.4379004040974731,
+   "off_high": -0.43790034330552075,
    "parts": {
     "momentum": 0.8253968253968254,
     "trend": 1.0,
@@ -4655,10 +4654,10 @@
    ],
    "vol": 0.013278798825371425,
    "price": 357.70001220703125,
-   "rsi": 64.80381042027105,
+   "rsi": 64.80381042083516,
    "r60": 0.1342961224404675,
    "vol_ratio": 0.8035320685318657,
-   "off_high": -0.16982275204657848,
+   "off_high": -0.16982281084595652,
    "parts": {
     "momentum": 0.8920634920634921,
     "trend": 1.0,
@@ -4707,7 +4706,7 @@
    }
   },
   "LYFT": {
-   "score": 0.7088888888888889,
+   "score": 0.7077777777777778,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
     "momentum stronger than 74% of the scan (3-month +12%)",
@@ -4720,7 +4719,7 @@
    "vol_ratio": 0.9683626315668172,
    "off_high": -0.26730516208934807,
    "parts": {
-    "momentum": 0.7396825396825397,
+    "momentum": 0.7365079365079366,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.0
@@ -4747,10 +4746,10 @@
    }
   },
   "ABNB": {
-   "score": 0.7362463003941974,
+   "score": 0.7351351892830863,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
-    "momentum stronger than 78% of the scan (3-month +8%)",
+    "momentum stronger than 77% of the scan (3-month +8%)",
     "RSI 53"
    ],
    "vol": 0.03408545871691547,
@@ -4760,7 +4759,7 @@
    "vol_ratio": 1.1051805862898145,
    "off_high": -0.05270337683009352,
    "parts": {
-    "momentum": 0.7777777777777778,
+    "momentum": 0.7746031746031746,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.07012039085987636
@@ -4775,7 +4774,7 @@
    ],
    "vol": 0.01870540004281848,
    "price": 150.5,
-   "rsi": 45.05603103448601,
+   "rsi": 45.056031034484924,
    "r60": -0.13460987389542456,
    "vol_ratio": 0.9525954350620558,
    "off_high": -0.30997492851334696,
@@ -4787,27 +4786,27 @@
    }
   },
   "EXPE": {
-   "score": 0.3911111111111111,
+   "score": 0.39,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 55% of the scan (3-month -7%)",
+    "momentum stronger than 54% of the scan (3-month -7%)",
     "RSI 51"
    ],
    "vol": 0.021092445410567477,
    "price": 258.2300109863281,
-   "rsi": 50.83248189277571,
+   "rsi": 50.832481887710344,
    "r60": -0.06551297011317858,
    "vol_ratio": 0.7256268971776455,
-   "off_high": -0.2359455913518277,
+   "off_high": -0.23594566034273945,
    "parts": {
-    "momentum": 0.546031746031746,
+    "momentum": 0.5428571428571428,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.0
    }
   },
   "CVNA": {
-   "score": 0.6922222222222223,
+   "score": 0.691111111111111,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
     "momentum stronger than 69% of the scan (3-month +4%)",
@@ -4820,14 +4819,14 @@
    "vol_ratio": 0.7991489113273734,
    "off_high": -0.23523880825495846,
    "parts": {
-    "momentum": 0.692063492063492,
+    "momentum": 0.6888888888888889,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.0
    }
   },
   "CARG": {
-   "score": 0.6677777777777778,
+   "score": 0.6666666666666667,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
     "momentum stronger than 62% of the scan (3-month -2%)",
@@ -4840,7 +4839,7 @@
    "vol_ratio": 0.5649636804626044,
    "off_high": -0.16372020470156812,
    "parts": {
-    "momentum": 0.6222222222222222,
+    "momentum": 0.6190476190476191,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.0
@@ -4947,9 +4946,9 @@
    }
   },
   "LI": {
-   "score": 0.5094444444444444,
+   "score": 0.5083333333333333,
    "reasons": [
-    "momentum stronger than 53% of the scan (3-month -2%)",
+    "momentum stronger than 52% of the scan (3-month -2%)",
     "RSI 48"
    ],
    "vol": 0.03880972185803526,
@@ -4959,7 +4958,7 @@
    "vol_ratio": 1.2041762384438675,
    "off_high": -0.428571462597199,
    "parts": {
-    "momentum": 0.526984126984127,
+    "momentum": 0.5238095238095238,
     "trend": 0.5,
     "rsi": 1.0,
     "volume": 0.0
@@ -4974,7 +4973,7 @@
    ],
    "vol": 0.014719557655935802,
    "price": 317.8500061035156,
-   "rsi": 39.71101316725041,
+   "rsi": 39.71101316721903,
    "r60": -0.09651618649712157,
    "vol_ratio": 0.9140406908168603,
    "off_high": -0.12526497428027783,
@@ -4994,7 +4993,7 @@
    ],
    "vol": 0.0263903860324226,
    "price": 819.5,
-   "rsi": 41.47797848620071,
+   "rsi": 41.47797848606165,
    "r60": -0.1916268245488415,
    "vol_ratio": 0.9904930886072915,
    "off_high": -0.28095333012511925,
@@ -5014,10 +5013,10 @@
    ],
    "vol": 0.022564142434950658,
    "price": 169.89999389648438,
-   "rsi": 39.417367161400065,
+   "rsi": 39.417367154037734,
    "r60": -0.19620710468000402,
    "vol_ratio": 0.9368559197712149,
-   "off_high": -0.24797395882545903,
+   "off_high": -0.24797400961712246,
    "parts": {
     "momentum": 0.0761904761904762,
     "trend": 0.0,
@@ -5034,7 +5033,7 @@
    ],
    "vol": 0.013650026050635884,
    "price": 46.79999923706055,
-   "rsi": 33.238765397823045,
+   "rsi": 33.238765456511075,
    "r60": -0.24684325048265032,
    "vol_ratio": 1.0696046385723892,
    "off_high": -0.2692811993654096,
@@ -5054,7 +5053,7 @@
    ],
    "vol": 0.012505047307337957,
    "price": 89.88999938964844,
-   "rsi": 40.08486881654891,
+   "rsi": 40.08486878832898,
    "r60": -0.15955729974357435,
    "vol_ratio": 1.1371607847929053,
    "off_high": -0.2062937569357145,
@@ -5074,7 +5073,7 @@
    ],
    "vol": 0.03471284194871671,
    "price": 75.04000091552734,
-   "rsi": 44.26414207855447,
+   "rsi": 44.26414209608415,
    "r60": -0.15921869467640282,
    "vol_ratio": 1.0701428584914,
    "off_high": -0.23362129419538225,
@@ -5113,10 +5112,10 @@
    ],
    "vol": 0.013370187907375776,
    "price": 309.0400085449219,
-   "rsi": 43.74342433087083,
+   "rsi": 43.7434243346705,
    "r60": -0.03340752710248851,
    "vol_ratio": 0.9124135748860569,
-   "off_high": -0.18802821825254157,
+   "off_high": -0.18802815314710342,
    "parts": {
     "momentum": 0.3333333333333333,
     "trend": 0.5,
@@ -5133,7 +5132,7 @@
    ],
    "vol": 0.013580262352394911,
    "price": 430.9700012207031,
-   "rsi": 60.611327612653895,
+   "rsi": 60.611327559037775,
    "r60": 0.1758060964130983,
    "vol_ratio": 1.0953643471004466,
    "off_high": -0.010999996848539806,
@@ -5153,7 +5152,7 @@
    ],
    "vol": 0.012827699696316518,
    "price": 668.0599975585938,
-   "rsi": 61.00692670319612,
+   "rsi": 61.00692670230163,
    "r60": 0.18342456660995055,
    "vol_ratio": 0.9671783527886776,
    "off_high": -0.0068680430033456474,
@@ -5165,27 +5164,27 @@
    }
   },
   "XOM": {
-   "score": 0.4619340672245822,
+   "score": 0.46082295611347107,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 72% of the scan (3-month -1%)",
+    "momentum stronger than 71% of the scan (3-month -1%)",
     "RSI 45"
    ],
    "vol": 0.013482707669249762,
    "price": 162.3000030517578,
-   "rsi": 45.44188209424126,
+   "rsi": 45.44188209424038,
    "r60": -0.011532729797765762,
    "vol_ratio": 1.0811721708510331,
    "off_high": -0.12777338969468888,
    "parts": {
-    "momentum": 0.7174603174603175,
+    "momentum": 0.7142857142857143,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.054114780567355414
    }
   },
   "CVX": {
-   "score": 0.4688888888888889,
+   "score": 0.46777777777777774,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 77% of the scan (3-month +1%)",
@@ -5193,12 +5192,12 @@
    ],
    "vol": 0.013187063380605987,
    "price": 212.30999755859375,
-   "rsi": 48.434132106307665,
+   "rsi": 48.43413210027965,
    "r60": 0.006171628471798529,
    "vol_ratio": 1.0454318026166844,
    "off_high": -0.09106208361828938,
    "parts": {
-    "momentum": 0.7682539682539683,
+    "momentum": 0.765079365079365,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.0
@@ -5213,7 +5212,7 @@
    ],
    "vol": 0.01758149201790577,
    "price": 54.560001373291016,
-   "rsi": 40.869536608777885,
+   "rsi": 40.86953660878759,
    "r60": -0.10791364438501327,
    "vol_ratio": 0.8187423798384852,
    "off_high": -0.1687270191527983,
@@ -5233,7 +5232,7 @@
    ],
    "vol": 0.02286985817240176,
    "price": 43.59000015258789,
-   "rsi": 45.549375809621644,
+   "rsi": 45.549375810338546,
    "r60": -0.12290471618662102,
    "vol_ratio": 1.176381058235493,
    "off_high": -0.16414191990086913,
@@ -5253,7 +5252,7 @@
    ],
    "vol": 0.01714599254986208,
    "price": 182.3699951171875,
-   "rsi": 48.002461448088944,
+   "rsi": 48.00246144223005,
    "r60": -0.10625218168749473,
    "vol_ratio": 0.7785411680819835,
    "off_high": -0.13444523833353583,
@@ -5273,7 +5272,7 @@
    ],
    "vol": 0.021284471321341515,
    "price": 50.189998626708984,
-   "rsi": 43.722683107006254,
+   "rsi": 43.72268311043746,
    "r60": -0.08391971862975012,
    "vol_ratio": 1.017820177825228,
    "off_high": -0.2544087725955333,
@@ -5285,10 +5284,10 @@
    }
   },
   "AR": {
-   "score": 0.30222222222222217,
+   "score": 0.3011111111111111,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 58% of the scan (3-month -7%)",
+    "momentum stronger than 57% of the scan (3-month -7%)",
     "RSI 45"
    ],
    "vol": 0.02211324318106366,
@@ -5298,7 +5297,7 @@
    "vol_ratio": 0.7337316012233323,
    "off_high": -0.19158363750931284,
    "parts": {
-    "momentum": 0.5777777777777777,
+    "momentum": 0.5746031746031746,
     "trend": 0.0,
     "rsi": 0.5,
     "volume": 0.0
@@ -5313,7 +5312,7 @@
    ],
    "vol": 0.02256078935231834,
    "price": 49.099998474121094,
-   "rsi": 48.32436217900122,
+   "rsi": 48.32436217900486,
    "r60": 0.17520333713859548,
    "vol_ratio": 1.1626070599259968,
    "off_high": -0.12912384632981544,
@@ -5333,7 +5332,7 @@
    ],
    "vol": 0.016129973121670787,
    "price": 324.6099853515625,
-   "rsi": 66.76955584068884,
+   "rsi": 66.76955584102893,
    "r60": 0.17096731330945714,
    "vol_ratio": 1.2495779126022597,
    "off_high": -0.01507159486747045,
@@ -5373,7 +5372,7 @@
    ],
    "vol": 0.03383626278464003,
    "price": 586.4400024414062,
-   "rsi": 46.22000166425539,
+   "rsi": 46.22000166425743,
    "r60": -0.2697705327787028,
    "vol_ratio": 1.0916598088357363,
    "off_high": -0.4469666673113194,
@@ -5385,26 +5384,26 @@
    }
   },
   "DE": {
-   "score": 0.5764852164386884,
+   "score": 0.5753741053275774,
    "reasons": [
     "momentum stronger than 70% of the scan (3-month -1%)",
     "RSI 55"
    ],
    "vol": 0.023099190614753944,
    "price": 670.1599731445312,
-   "rsi": 55.480376365627066,
+   "rsi": 55.48037636562703,
    "r60": -0.009117107260069535,
    "vol_ratio": 1.0444724566234975,
    "off_high": -0.053166883514676244,
    "parts": {
-    "momentum": 0.7015873015873015,
+    "momentum": 0.6984126984126984,
     "trend": 0.5,
     "rsi": 1.0,
     "volume": 0.029648304415665017
    }
   },
   "URI": {
-   "score": 0.7334664191530215,
+   "score": 0.7323553080419104,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
     "momentum stronger than 76% of the scan (3-month +15%)",
@@ -5412,12 +5411,12 @@
    ],
    "vol": 0.036716932071877,
    "price": 1137.72998046875,
-   "rsi": 56.0505423700414,
+   "rsi": 56.05054237282672,
    "r60": 0.15230326906635994,
    "vol_ratio": 1.1259981436476616,
    "off_high": -0.04918734519160539,
    "parts": {
-    "momentum": 0.7619047619047619,
+    "momentum": 0.7587301587301587,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.0839987624317744
@@ -5463,7 +5462,7 @@
    }
   },
   "TDG": {
-   "score": 0.7066666666666666,
+   "score": 0.7055555555555555,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
     "momentum stronger than 73% of the scan (3-month +8%)",
@@ -5476,7 +5475,7 @@
    "vol_ratio": 0.6518793432774093,
    "off_high": -0.16081383014547412,
    "parts": {
-    "momentum": 0.7333333333333333,
+    "momentum": 0.7301587301587301,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.0
@@ -5551,7 +5550,7 @@
    ],
    "vol": 0.01725755045825727,
    "price": 627.1099853515625,
-   "rsi": 64.11218625187877,
+   "rsi": 64.11218625188395,
    "r60": 0.18997387391331433,
    "vol_ratio": 1.0454275786083567,
    "off_high": -0.05588000031242257,
@@ -5571,7 +5570,7 @@
    ],
    "vol": 0.014789623178471809,
    "price": 206.25999450683594,
-   "rsi": 64.67637183393711,
+   "rsi": 64.67637180147585,
    "r60": 0.04502994319362985,
    "vol_ratio": 0.8024098785349479,
    "off_high": -0.08181595570422251,
@@ -5591,10 +5590,10 @@
    ],
    "vol": 0.013644924191538415,
    "price": 586.7999877929688,
-   "rsi": 70.82732858084374,
+   "rsi": 70.82732889640081,
    "r60": 0.1357410621266939,
    "vol_ratio": 0.8285500321699417,
-   "off_high": -0.22569829963601706,
+   "off_high": -0.22569836199662718,
    "parts": {
     "momentum": 0.8952380952380953,
     "trend": 1.0,
@@ -5611,7 +5610,7 @@
    ],
    "vol": 0.012894275671161524,
    "price": 377.1099853515625,
-   "rsi": 66.57838777790758,
+   "rsi": 66.57838777792573,
    "r60": 0.06968618825449924,
    "vol_ratio": 0.7873040838941768,
    "off_high": -0.043017639346344394,
@@ -5691,7 +5690,7 @@
    ],
    "vol": 0.0402643422261781,
    "price": 245.67999267578125,
-   "rsi": 45.914085328207406,
+   "rsi": 45.9140853202728,
    "r60": -0.18838398278541002,
    "vol_ratio": 0.9245584371038249,
    "off_high": -0.3625744371227667,
@@ -5763,29 +5762,29 @@
    }
   },
   "POWL": {
-   "score": 0.5461111111111111,
+   "score": 0.5449999999999999,
    "reasons": [
     "momentum stronger than 63% of the scan (3-month -4%)",
     "RSI 54"
    ],
    "vol": 0.05023688309776605,
    "price": 168.85000610351562,
-   "rsi": 53.6977941671658,
+   "rsi": 53.69779416715653,
    "r60": -0.04488212974096539,
    "vol_ratio": 0.8694949302209714,
    "off_high": -0.47497681799841873,
    "parts": {
-    "momentum": 0.6317460317460317,
+    "momentum": 0.6285714285714286,
     "trend": 0.5,
     "rsi": 1.0,
     "volume": 0.0
    }
   },
   "MOD": {
-   "score": 0.40888888888888886,
+   "score": 0.4077777777777778,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 60% of the scan (3-month -20%)",
+    "momentum stronger than 59% of the scan (3-month -20%)",
     "RSI 54"
    ],
    "vol": 0.07611346707227244,
@@ -5795,26 +5794,26 @@
    "vol_ratio": 0.841865261032959,
    "off_high": -0.5353710139404935,
    "parts": {
-    "momentum": 0.5968253968253968,
+    "momentum": 0.5936507936507937,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.0
    }
   },
   "AAON": {
-   "score": 0.5683333333333334,
+   "score": 0.5672222222222223,
    "reasons": [
-    "momentum stronger than 70% of the scan (3-month +3%)",
+    "momentum stronger than 69% of the scan (3-month +3%)",
     "RSI 52"
    ],
    "vol": 0.0579113607766436,
    "price": 78.44000244140625,
-   "rsi": 51.905780375486984,
+   "rsi": 51.90578038332203,
    "r60": 0.02645926400709242,
    "vol_ratio": 0.8934193820429386,
    "off_high": -0.46913795706504346,
    "parts": {
-    "momentum": 0.6952380952380952,
+    "momentum": 0.692063492063492,
     "trend": 0.5,
     "rsi": 1.0,
     "volume": 0.0
@@ -5869,7 +5868,7 @@
    ],
    "vol": 0.011883084068066197,
    "price": 126.76000213623047,
-   "rsi": 52.20413497482487,
+   "rsi": 52.20413497482482,
    "r60": 0.19890284792956803,
    "vol_ratio": 1.2215766516575453,
    "off_high": -0.05317830353253494,
@@ -5889,7 +5888,7 @@
    ],
    "vol": 0.010456525417986981,
    "price": 1105.0400390625,
-   "rsi": 69.54197389975559,
+   "rsi": 69.54197388828166,
    "r60": 0.2608459357738644,
    "vol_ratio": 1.1399222899138717,
    "off_high": 0.0,
@@ -5909,7 +5908,7 @@
    ],
    "vol": 0.020006972291333656,
    "price": 176.83999633789062,
-   "rsi": 67.06963946127235,
+   "rsi": 67.06963946127082,
    "r60": 0.14355097803950057,
    "vol_ratio": 0.9930388473888858,
    "off_high": 0.0,
@@ -5929,10 +5928,10 @@
    ],
    "vol": 0.014015111624319442,
    "price": 356.7900085449219,
-   "rsi": 64.49917510421733,
+   "rsi": 64.49917516036327,
    "r60": 0.17484500345731946,
    "vol_ratio": 0.8999137352781205,
-   "off_high": -0.06166603168263973,
+   "off_high": -0.06166610699256603,
    "parts": {
     "momentum": 0.8888888888888888,
     "trend": 1.0,
@@ -5949,10 +5948,10 @@
    ],
    "vol": 0.014452868525181819,
    "price": 239.52999877929688,
-   "rsi": 71.09351186950843,
+   "rsi": 71.09351186948292,
    "r60": 0.22614424582250958,
    "vol_ratio": 0.8494153954445497,
-   "off_high": -0.1520178003553373,
+   "off_high": -0.1520177087409521,
    "parts": {
     "momentum": 0.926984126984127,
     "trend": 1.0,
@@ -5981,7 +5980,7 @@
    }
   },
   "SIE.DE": {
-   "score": 0.4329652513276022,
+   "score": 0.43185414021649104,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 65% of the scan (3-month +1%)",
@@ -5994,7 +5993,7 @@
    "vol_ratio": 1.038906051623683,
    "off_high": -0.07607389286261401,
    "parts": {
-    "momentum": 0.6507936507936508,
+    "momentum": 0.6476190476190476,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.025937367749121993
@@ -6022,7 +6021,7 @@
    }
   },
   "DTE.DE": {
-   "score": 0.7105208398407955,
+   "score": 0.7094097287296844,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
     "momentum stronger than 65% of the scan (3-month -4%)",
@@ -6035,7 +6034,7 @@
    "vol_ratio": 1.2372396321392993,
    "off_high": -0.16957740572239255,
    "parts": {
-    "momentum": 0.653968253968254,
+    "momentum": 0.6507936507936508,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.1581597547595329
@@ -6102,7 +6101,7 @@
    }
   },
   "AIR.DE": {
-   "score": 0.6888888888888889,
+   "score": 0.6877777777777778,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
     "momentum stronger than 68% of the scan (3-month +1%)",
@@ -6115,17 +6114,17 @@
    "vol_ratio": 0.9196720744088608,
    "off_high": -0.07145673494380389,
    "parts": {
-    "momentum": 0.6825396825396826,
+    "momentum": 0.6793650793650794,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.0
    }
   },
   "BAS.DE": {
-   "score": 0.4017375516705798,
+   "score": 0.4006264405594686,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 56% of the scan (3-month -1%)",
+    "momentum stronger than 55% of the scan (3-month -1%)",
     "RSI 47"
    ],
    "vol": 0.013040158956256181,
@@ -6135,7 +6134,7 @@
    "vol_ratio": 1.0546983041960147,
    "off_high": -0.08825103850015004,
    "parts": {
-    "momentum": 0.5555555555555556,
+    "momentum": 0.5523809523809524,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.03646553613067649
@@ -6301,7 +6300,7 @@
    }
   },
   "ENR.DE": {
-   "score": 0.39698297460069837,
+   "score": 0.3958718634895873,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 54% of the scan (3-month -10%)",
@@ -6314,14 +6313,14 @@
    "vol_ratio": 1.0607056428385715,
    "off_high": -0.30689693705135324,
    "parts": {
-    "momentum": 0.5396825396825397,
+    "momentum": 0.5365079365079365,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.040470428559047665
    }
   },
   "MTX.DE": {
-   "score": 0.4311111111111111,
+   "score": 0.43,
    "reasons": [
     "downtrend (below its moving averages)",
     "momentum stronger than 66% of the scan (3-month +0%)",
@@ -6334,7 +6333,7 @@
    "vol_ratio": 2.13612773248132,
    "off_high": -0.13194544958512533,
    "parts": {
-    "momentum": 0.6603174603174603,
+    "momentum": 0.6571428571428571,
     "trend": 0.0,
     "rsi": 1.0,
     "volume": 0.0
@@ -6560,9 +6559,9 @@
    }
   },
   "TKMS.DE": {
-   "score": 0.5861111111111111,
+   "score": 0.585,
    "reasons": [
-    "momentum stronger than 75% of the scan (3-month +3%)",
+    "momentum stronger than 74% of the scan (3-month +3%)",
     "RSI 63"
    ],
    "vol": 0.024915172821685178,
@@ -6572,7 +6571,7 @@
    "vol_ratio": 0.8884257438557925,
    "off_high": -0.1798076629638672,
    "parts": {
-    "momentum": 0.746031746031746,
+    "momentum": 0.7428571428571429,
     "trend": 0.5,
     "rsi": 1.0,
     "volume": 0.0
@@ -6599,7 +6598,7 @@
    }
   },
   "S92.DE": {
-   "score": 0.5032645809068682,
+   "score": 0.5021534697957571,
    "reasons": [
     "momentum stronger than 50% of the scan (3-month -12%)",
     "RSI 56"
@@ -6611,7 +6610,7 @@
    "vol_ratio": 1.0286510234681787,
    "off_high": -0.23861968229228692,
    "parts": {
-    "momentum": 0.4984126984126984,
+    "momentum": 0.49523809523809526,
     "trend": 0.5,
     "rsi": 1.0,
     "volume": 0.019100682312119144
@@ -6738,10 +6737,10 @@
    }
   },
   "VNA.DE": {
-   "score": 0.679420148673359,
+   "score": 0.6783090375622478,
    "reasons": [
     "uptrend (price above 50-day average, 20-day above 50-day)",
-    "momentum stronger than 61% of the scan (3-month -0%)",
+    "momentum stronger than 60% of the scan (3-month -0%)",
     "RSI 67"
    ],
    "vol": 0.011653850372558493,
@@ -6751,14 +6750,14 @@
    "vol_ratio": 1.1289844483835254,
    "off_high": -0.332375589093703,
    "parts": {
-    "momentum": 0.6063492063492063,
+    "momentum": 0.6031746031746031,
     "trend": 1.0,
     "rsi": 1.0,
     "volume": 0.08598963225568361
    }
   },
   "PUM.DE": {
-   "score": 0.4261111111111111,
+   "score": 0.42499999999999993,
    "reasons": [
     "momentum stronger than 57% of the scan (3-month +9%)",
     "RSI 45"
@@ -6770,7 +6769,7 @@
    "vol_ratio": 0.9078114521912998,
    "off_high": -0.20833333333333337,
    "parts": {
-    "momentum": 0.5746031746031746,
+    "momentum": 0.5714285714285714,
     "trend": 0.5,
     "rsi": 0.5,
     "volume": 0.0
@@ -6817,60 +6816,60 @@
    }
   },
   "BTC-USD": {
-   "score": 0.057142857142857134,
+   "score": 0.07142857142857142,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 16% of the scan (3-month -50%)",
-    "RSI 11"
+    "momentum stronger than 20% of the scan (3-month -45%)",
+    "RSI 21"
    ],
-   "vol": 0.040698149990265116,
-   "price": 42698.76171875,
-   "rsi": 11.394968995414999,
-   "r60": -0.5009352712830032,
-   "vol_ratio": 2.250272886460097,
-   "off_high": -0.5069592959893363,
+   "vol": 0.044729696042915545,
+   "price": 45885.12890625,
+   "rsi": 21.188113327870425,
+   "r60": -0.4489988994606503,
+   "vol_ratio": 2.218386305263191,
+   "off_high": -0.47016645567913107,
    "parts": {
-    "momentum": 0.16326530612244897,
+    "momentum": 0.20408163265306123,
     "trend": 0.0,
     "rsi": 0.0,
     "volume": 0.0
    }
   },
   "ETH-USD": {
-   "score": 0.03571428571428571,
+   "score": 0.09285714285714286,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 10% of the scan (3-month -51%)",
-    "RSI 15"
+    "momentum stronger than 27% of the scan (3-month -44%)",
+    "RSI 28"
    ],
-   "vol": 0.03649795510089759,
-   "price": 1313.510009765625,
-   "rsi": 15.312749134747676,
-   "r60": -0.5130668972028034,
-   "vol_ratio": 1.9528907077610511,
-   "off_high": -0.526913371250818,
+   "vol": 0.041253726263834806,
+   "price": 1429.3699951171875,
+   "rsi": 27.62395484801209,
+   "r60": -0.4445872127263316,
+   "vol_ratio": 1.9178817165702653,
+   "off_high": -0.485184104271969,
    "parts": {
-    "momentum": 0.10204081632653061,
+    "momentum": 0.2653061224489796,
     "trend": 0.0,
     "rsi": 0.0,
     "volume": 0.0
    }
   },
   "SOL-USD": {
-   "score": 0.15714285714285714,
+   "score": 0.16428571428571428,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 45% of the scan (3-month -54%)",
-    "RSI 20"
+    "momentum stronger than 47% of the scan (3-month -48%)",
+    "RSI 30"
    ],
-   "vol": 0.04315716936706195,
-   "price": 55.880001068115234,
-   "rsi": 19.690586164464193,
-   "r60": -0.5373698582928607,
-   "vol_ratio": 2.116382386920263,
-   "off_high": -0.5421874818342095,
+   "vol": 0.046955064362377966,
+   "price": 60.689998626708984,
+   "rsi": 30.302448994944115,
+   "r60": -0.4778123608537931,
+   "vol_ratio": 2.120796938971805,
+   "off_high": -0.502780233219685,
    "parts": {
-    "momentum": 0.4489795918367347,
+    "momentum": 0.46938775510204084,
     "trend": 0.0,
     "rsi": 0.0,
     "volume": 0.0
@@ -6880,15 +6879,15 @@
    "score": 0.19285714285714284,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 55% of the scan (3-month -46%)",
-    "RSI 15"
+    "momentum stronger than 55% of the scan (3-month -41%)",
+    "RSI 27"
    ],
-   "vol": 0.04446902346705829,
-   "price": 421.05999755859375,
-   "rsi": 15.236480600971205,
-   "r60": -0.45991357861928084,
-   "vol_ratio": 1.3457521251429816,
-   "off_high": -0.47294380265101665,
+   "vol": 0.04884434170374772,
+   "price": 455.9200134277344,
+   "rsi": 26.664053117557444,
+   "r60": -0.4096604117918179,
+   "vol_ratio": 1.294819120856832,
+   "off_high": -0.42930824593689854,
    "parts": {
     "momentum": 0.5510204081632653,
     "trend": 0.0,
@@ -6900,15 +6899,15 @@
    "score": 0.06428571428571428,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 18% of the scan (3-month -51%)",
-    "RSI 17"
+    "momentum stronger than 18% of the scan (3-month -46%)",
+    "RSI 25"
    ],
-   "vol": 0.03828128586032493,
-   "price": 0.7269999980926514,
-   "rsi": 17.376847769051395,
-   "r60": -0.5144703877569673,
-   "vol_ratio": 1.9051164669904153,
-   "off_high": -0.5374612084039603,
+   "vol": 0.04018868728840594,
+   "price": 0.7657999992370605,
+   "rsi": 24.54193117307598,
+   "r60": -0.4611815631380859,
+   "vol_ratio": 1.8724282660350804,
+   "off_high": -0.5127755059413135,
    "parts": {
     "momentum": 0.1836734693877551,
     "trend": 0.0,
@@ -6917,118 +6916,18 @@
    }
   },
   "ADA-USD": {
-   "score": 0.014285714285714284,
-   "reasons": [
-    "downtrend (below its moving averages)",
-    "momentum stronger than 4% of the scan (3-month -55%)",
-    "RSI 21"
-   ],
-   "vol": 0.0369276348006967,
-   "price": 0.1200999990105629,
-   "rsi": 21.464175983513854,
-   "r60": -0.5510062031955437,
-   "vol_ratio": 1.6227867364622113,
-   "off_high": -0.5748687832182616,
-   "parts": {
-    "momentum": 0.04081632653061224,
-    "trend": 0.0,
-    "rsi": 0.0,
-    "volume": 0.0
-   }
-  },
-  "DOGE-USD": {
-   "score": 0.12857142857142856,
-   "reasons": [
-    "downtrend (below its moving averages)",
-    "momentum stronger than 37% of the scan (3-month -53%)",
-    "RSI 21"
-   ],
-   "vol": 0.044874483035296876,
-   "price": 0.04396999999880791,
-   "rsi": 21.00288959177165,
-   "r60": -0.5309666497779633,
-   "vol_ratio": 1.7189638479068994,
-   "off_high": -0.6186139335226493,
-   "parts": {
-    "momentum": 0.3673469387755102,
-    "trend": 0.0,
-    "rsi": 0.0,
-    "volume": 0.0
-   }
-  },
-  "AVAX-USD": {
-   "score": 0.049999999999999996,
-   "reasons": [
-    "downtrend (below its moving averages)",
-    "momentum stronger than 14% of the scan (3-month -55%)",
-    "RSI 22"
-   ],
-   "vol": 0.03599454881163233,
-   "price": 5.2779998779296875,
-   "rsi": 21.73635551859735,
-   "r60": -0.545974668719456,
-   "vol_ratio": 1.313620884370154,
-   "off_high": -0.545974668719456,
-   "parts": {
-    "momentum": 0.14285714285714285,
-    "trend": 0.0,
-    "rsi": 0.0,
-    "volume": 0.0
-   }
-  },
-  "LINK-USD": {
-   "score": 0.14285714285714285,
-   "reasons": [
-    "downtrend (below its moving averages)",
-    "momentum stronger than 41% of the scan (3-month -48%)",
-    "RSI 24"
-   ],
-   "vol": 0.03587408828144522,
-   "price": 7.210000038146973,
-   "rsi": 23.94354955015217,
-   "r60": -0.48349157406693855,
-   "vol_ratio": 1.7929802658964547,
-   "off_high": -0.533111127428388,
-   "parts": {
-    "momentum": 0.40816326530612246,
-    "trend": 0.0,
-    "rsi": 0.0,
-    "volume": 0.0
-   }
-  },
-  "DOT-USD": {
-   "score": 0.16428571428571428,
-   "reasons": [
-    "downtrend (below its moving averages)",
-    "momentum stronger than 47% of the scan (3-month -58%)",
-    "RSI 20"
-   ],
-   "vol": 0.052643575686167614,
-   "price": 0.5015000104904175,
-   "rsi": 19.96464083025488,
-   "r60": -0.5825738195412297,
-   "vol_ratio": 1.5275779860924097,
-   "off_high": -0.6372193300458848,
-   "parts": {
-    "momentum": 0.46938775510204084,
-    "trend": 0.0,
-    "rsi": 0.0,
-    "volume": 0.0
-   }
-  },
-  "TRX-USD": {
    "score": 0.021428571428571425,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 6% of the scan (3-month -24%)",
-    "RSI 15"
+    "momentum stronger than 6% of the scan (3-month -50%)",
+    "RSI 30"
    ],
-   "vol": 0.01888541505463395,
-   "price": 0.2547822892665863,
-   "rsi": 15.497186066451661,
-   "r60": -0.24036284906660255,
-   "vol_ratio": 1.2497711239055371,
-   "off_high": -0.32125930739522346,
+   "vol": 0.039233572992988415,
+   "price": 0.12748000025749207,
+   "rsi": 29.93075074075462,
+   "r60": -0.5008906917548441,
+   "vol_ratio": 1.6020482916878456,
+   "off_high": -0.5487449785904048,
    "parts": {
     "momentum": 0.061224489795918366,
     "trend": 0.0,
@@ -7036,81 +6935,181 @@
     "volume": 0.0
    }
   },
-  "LTC-USD": {
-   "score": 0.12142857142857141,
+  "DOGE-USD": {
+   "score": 0.1714285714285714,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 35% of the scan (3-month -54%)",
-    "RSI 21"
+    "momentum stronger than 49% of the scan (3-month -45%)",
+    "RSI 32"
    ],
-   "vol": 0.04450961855743326,
-   "price": 31.92799949645996,
-   "rsi": 21.016453907562862,
-   "r60": -0.5369010077509858,
-   "vol_ratio": 1.7338472649523102,
-   "off_high": -0.5604277935283037,
+   "vol": 0.050096994037422335,
+   "price": 0.04854999855160713,
+   "rsi": 32.262241922869975,
+   "r60": -0.45434110739370603,
+   "vol_ratio": 1.6919249632081068,
+   "off_high": -0.5788880378535245,
    "parts": {
-    "momentum": 0.3469387755102041,
+    "momentum": 0.4897959183673469,
+    "trend": 0.0,
+    "rsi": 0.0,
+    "volume": 0.0
+   }
+  },
+  "AVAX-USD": {
+   "score": 0.057142857142857134,
+   "reasons": [
+    "downtrend (below its moving averages)",
+    "momentum stronger than 16% of the scan (3-month -49%)",
+    "RSI 30"
+   ],
+   "vol": 0.03887770199744334,
+   "price": 5.638000011444092,
+   "rsi": 29.70206882770985,
+   "r60": -0.49348807015102814,
+   "vol_ratio": 1.2422187409264052,
+   "off_high": -0.5150066536265814,
+   "parts": {
+    "momentum": 0.16326530612244897,
+    "trend": 0.0,
+    "rsi": 0.0,
+    "volume": 0.0
+   }
+  },
+  "LINK-USD": {
+   "score": 0.10714285714285714,
+   "reasons": [
+    "downtrend (below its moving averages)",
+    "momentum stronger than 31% of the scan (3-month -44%)",
+    "RSI 29"
+   ],
+   "vol": 0.03678769923135908,
+   "price": 7.486999988555908,
+   "rsi": 28.550040576909666,
+   "r60": -0.43829113958013766,
+   "vol_ratio": 1.6687329024444684,
+   "off_high": -0.5151737912474497,
+   "parts": {
+    "momentum": 0.30612244897959184,
+    "trend": 0.0,
+    "rsi": 0.0,
+    "volume": 0.0
+   }
+  },
+  "DOT-USD": {
+   "score": 0.09999999999999999,
+   "reasons": [
+    "downtrend (below its moving averages)",
+    "momentum stronger than 29% of the scan (3-month -54%)",
+    "RSI 23"
+   ],
+   "vol": 0.05343374547318791,
+   "price": 0.5187000036239624,
+   "rsi": 23.06233991794322,
+   "r60": -0.5360166391906043,
+   "vol_ratio": 1.5273185810249008,
+   "off_high": -0.6247770072110523,
+   "parts": {
+    "momentum": 0.2857142857142857,
+    "trend": 0.0,
+    "rsi": 0.0,
+    "volume": 0.0
+   }
+  },
+  "TRX-USD": {
+   "score": 0.028571428571428567,
+   "reasons": [
+    "downtrend (below its moving averages)",
+    "momentum stronger than 8% of the scan (3-month -22%)",
+    "RSI 25"
+   ],
+   "vol": 0.021024808688572996,
+   "price": 0.2629097104072571,
+   "rsi": 25.282372828504336,
+   "r60": -0.21562336204501253,
+   "vol_ratio": 1.1660040574464392,
+   "off_high": -0.2996078359762756,
+   "parts": {
+    "momentum": 0.08163265306122448,
+    "trend": 0.0,
+    "rsi": 0.0,
+    "volume": 0.0
+   }
+  },
+  "LTC-USD": {
+   "score": 0.1357142857142857,
+   "reasons": [
+    "downtrend (below its moving averages)",
+    "momentum stronger than 39% of the scan (3-month -48%)",
+    "RSI 29"
+   ],
+   "vol": 0.04756915998615272,
+   "price": 34.222999572753906,
+   "rsi": 28.562260610067327,
+   "r60": -0.4817937189476952,
+   "vol_ratio": 1.752208310658688,
+   "off_high": -0.5288311303079509,
+   "parts": {
+    "momentum": 0.3877551020408163,
     "trend": 0.0,
     "rsi": 0.0,
     "volume": 0.0
    }
   },
   "BCH-USD": {
-   "score": 0.22142857142857142,
+   "score": 0.3857142857142857,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 63% of the scan (3-month -50%)",
-    "RSI 21"
+    "momentum stronger than 82% of the scan (3-month -41%)",
+    "RSI 35"
    ],
-   "vol": 0.048274719770570844,
-   "price": 155.0,
-   "rsi": 20.702609939513493,
-   "r60": -0.5030346545227649,
-   "vol_ratio": 1.3373509118414875,
-   "off_high": -0.6676206056848535,
+   "vol": 0.05726408378949905,
+   "price": 178.35000610351562,
+   "rsi": 35.45305666913161,
+   "r60": -0.4058120516334449,
+   "vol_ratio": 1.3050154650778298,
+   "off_high": -0.6175492451303923,
    "parts": {
-    "momentum": 0.6326530612244898,
+    "momentum": 0.8163265306122449,
     "trend": 0.0,
-    "rsi": 0.0,
+    "rsi": 0.5,
     "volume": 0.0
    }
   },
   "XLM-USD": {
-   "score": 0.19999999999999998,
+   "score": 0.3285714285714285,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 57% of the scan (3-month -46%)",
-    "RSI 35"
+    "momentum stronger than 65% of the scan (3-month -41%)",
+    "RSI 40"
    ],
-   "vol": 0.041781760131858,
-   "price": 0.1139020025730133,
-   "rsi": 34.69709544431932,
-   "r60": -0.4632024447712929,
-   "vol_ratio": 1.5360825099297208,
-   "off_high": -0.5644982225740446,
+   "vol": 0.04718670629130475,
+   "price": 0.11882799863815308,
+   "rsi": 39.70880509720774,
+   "r60": -0.4067617336302892,
+   "vol_ratio": 1.616947053982422,
+   "off_high": -0.545663786010153,
    "parts": {
-    "momentum": 0.5714285714285714,
+    "momentum": 0.6530612244897959,
     "trend": 0.0,
-    "rsi": 0.0,
+    "rsi": 0.5,
     "volume": 0.0
    }
   },
   "ATOM-USD": {
-   "score": 0.23571428571428568,
+   "score": 0.20714285714285713,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 67% of the scan (3-month -45%)",
-    "RSI 28"
+    "momentum stronger than 59% of the scan (3-month -40%)",
+    "RSI 34"
    ],
-   "vol": 0.04600104063245093,
-   "price": 0.9782999753952026,
-   "rsi": 27.850178655637933,
-   "r60": -0.4511767441505866,
-   "vol_ratio": 1.3276599603226178,
-   "off_high": -0.5572047016968782,
+   "vol": 0.0482319433874243,
+   "price": 1.0360000133514404,
+   "rsi": 34.38130150184399,
+   "r60": -0.39916638516771785,
+   "vol_ratio": 1.0897944707611857,
+   "off_high": -0.5310886778171754,
    "parts": {
-    "momentum": 0.673469387755102,
+    "momentum": 0.5918367346938775,
     "trend": 0.0,
     "rsi": 0.0,
     "volume": 0.0
@@ -7120,15 +7119,15 @@
    "score": 0.4357142857142857,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 96% of the scan (3-month -45%)",
-    "RSI 38"
+    "momentum stronger than 96% of the scan (3-month -46%)",
+    "RSI 41"
    ],
-   "vol": 0.0601372939172439,
-   "price": 2.775599956512451,
-   "rsi": 38.21202992238949,
-   "r60": -0.4524317255847937,
-   "vol_ratio": 1.7127970381376556,
-   "off_high": -0.5273796572349454,
+   "vol": 0.059783901296628625,
+   "price": 2.881999969482422,
+   "rsi": 40.88624667263397,
+   "r60": -0.4608030797427267,
+   "vol_ratio": 1.6716144338683696,
+   "off_high": -0.5092622010496314,
    "parts": {
     "momentum": 0.9591836734693877,
     "trend": 0.0,
@@ -7137,60 +7136,60 @@
    }
   },
   "ETC-USD": {
-   "score": 0.11428571428571427,
+   "score": 0.14285714285714285,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 33% of the scan (3-month -52%)",
-    "RSI 19"
+    "momentum stronger than 41% of the scan (3-month -46%)",
+    "RSI 28"
    ],
-   "vol": 0.04427309881444128,
-   "price": 4.251999855041504,
-   "rsi": 19.197972568226405,
-   "r60": -0.5189615284234925,
-   "vol_ratio": 1.268605529526721,
-   "off_high": -0.5730809807940566,
+   "vol": 0.04744475122912466,
+   "price": 4.589000225067139,
+   "rsi": 27.765091704899618,
+   "r60": -0.45891913037826626,
+   "vol_ratio": 1.2941974113367114,
+   "off_high": -0.5392446984920245,
    "parts": {
-    "momentum": 0.32653061224489793,
+    "momentum": 0.40816326530612246,
     "trend": 0.0,
     "rsi": 0.0,
     "volume": 0.0
    }
   },
   "FIL-USD": {
-   "score": 0.09999999999999999,
+   "score": 0.04285714285714285,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 29% of the scan (3-month -66%)",
-    "RSI 18"
+    "momentum stronger than 12% of the scan (3-month -61%)",
+    "RSI 23"
    ],
-   "vol": 0.053201717143200274,
-   "price": 0.3917999863624573,
-   "rsi": 18.244913637492843,
-   "r60": -0.6604149590497403,
-   "vol_ratio": 1.5228046448739285,
-   "off_high": -0.695280121722679,
+   "vol": 0.054842501319128684,
+   "price": 0.4099999964237213,
+   "rsi": 22.50630890372767,
+   "r60": -0.610600034056498,
+   "vol_ratio": 1.5177829963456098,
+   "off_high": -0.6811251828672604,
    "parts": {
-    "momentum": 0.2857142857142857,
+    "momentum": 0.12244897959183673,
     "trend": 0.0,
     "rsi": 0.0,
     "volume": 0.0
    }
   },
   "HBAR-USD": {
-   "score": 0.4,
+   "score": 0.37142857142857144,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 86% of the scan (3-month -49%)",
-    "RSI 42"
+    "momentum stronger than 78% of the scan (3-month -47%)",
+    "RSI 40"
    ],
-   "vol": 0.05323682618055912,
-   "price": 0.051270000636577606,
-   "rsi": 41.67620269282049,
-   "r60": -0.4857005189300384,
-   "vol_ratio": 1.9492229791433415,
-   "off_high": -0.5793092713817587,
+   "vol": 0.06327590518955517,
+   "price": 0.049630001187324524,
+   "rsi": 40.368027877893674,
+   "r60": -0.4654876928323537,
+   "vol_ratio": 2.364500421294085,
+   "off_high": -0.5927661185569775,
    "parts": {
-    "momentum": 0.8571428571428571,
+    "momentum": 0.7755102040816326,
     "trend": 0.0,
     "rsi": 0.5,
     "volume": 0.0
@@ -7199,16 +7198,16 @@
   "ALGO-USD": {
    "score": 0.675,
    "reasons": [
-    "momentum stronger than 100% of the scan (3-month +4%)",
-    "RSI 81 = overbought, may be late to the party",
-    "unusual buying volume (3.4x normal)"
+    "momentum stronger than 100% of the scan (3-month +8%)",
+    "RSI 78 = overbought, may be late to the party",
+    "unusual buying volume (3.7x normal)"
    ],
-   "vol": 0.07146010026413155,
-   "price": 0.12847000360488892,
-   "rsi": 80.83237474407585,
-   "r60": 0.03983038469670319,
-   "vol_ratio": 3.3794404910359046,
-   "off_high": -0.05532595919772554,
+   "vol": 0.07564058365221214,
+   "price": 0.12773999571800232,
+   "rsi": 77.62617470700106,
+   "r60": 0.07509863081936885,
+   "vol_ratio": 3.680317245996719,
+   "off_high": -0.06069390098158056,
    "parts": {
     "momentum": 1.0,
     "trend": 0.5,
@@ -7217,178 +7216,78 @@
    }
   },
   "VET-USD": {
-   "score": 0.17857142857142858,
+   "score": 0.18571428571428572,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 51% of the scan (3-month -56%)",
-    "RSI 26"
+    "momentum stronger than 53% of the scan (3-month -50%)",
+    "RSI 35"
    ],
-   "vol": 0.044807514045240096,
-   "price": 0.003777999896556139,
-   "rsi": 26.201509536189732,
-   "r60": -0.5607487418049077,
-   "vol_ratio": 1.1853392330421226,
-   "off_high": -0.6031512649845598,
+   "vol": 0.0482738512779598,
+   "price": 0.004064000211656094,
+   "rsi": 34.748424415365804,
+   "r60": -0.49646879763494134,
+   "vol_ratio": 1.2307382301298044,
+   "off_high": -0.5731092145957033,
    "parts": {
-    "momentum": 0.5102040816326531,
+    "momentum": 0.5306122448979592,
     "trend": 0.0,
     "rsi": 0.0,
     "volume": 0.0
    }
   },
   "ICP-USD": {
-   "score": 0.2785714285714285,
+   "score": 0.15,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 80% of the scan (3-month -55%)",
-    "RSI 27"
+    "momentum stronger than 43% of the scan (3-month -50%)",
+    "RSI 32"
    ],
-   "vol": 0.06132573135710684,
-   "price": 1.5334999561309814,
-   "rsi": 26.685665596329855,
-   "r60": -0.5472826181058938,
-   "vol_ratio": 1.4410828177590855,
-   "off_high": -0.5729419968151073,
+   "vol": 0.05587472472835891,
+   "price": 1.6268999576568604,
+   "rsi": 32.2768421988434,
+   "r60": -0.4981590915826841,
+   "vol_ratio": 1.4019448854494236,
+   "off_high": -0.5469314201668085,
    "parts": {
-    "momentum": 0.7959183673469388,
+    "momentum": 0.42857142857142855,
     "trend": 0.0,
     "rsi": 0.0,
     "volume": 0.0
    }
   },
   "AAVE-USD": {
-   "score": 0.1357142857142857,
+   "score": 0.3214285714285714,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 39% of the scan (3-month -58%)",
-    "RSI 23"
+    "momentum stronger than 63% of the scan (3-month -51%)",
+    "RSI 35"
    ],
-   "vol": 0.04472704233805484,
-   "price": 75.38999938964844,
-   "rsi": 23.296525008549338,
-   "r60": -0.5809740382053958,
-   "vol_ratio": 1.2560992672284623,
-   "off_high": -0.5909740177599283,
+   "vol": 0.05266944277184177,
+   "price": 84.55999755859375,
+   "rsi": 35.05799990901673,
+   "r60": -0.5136523752445681,
+   "vol_ratio": 1.205514150756879,
+   "off_high": -0.5412224918472286,
    "parts": {
-    "momentum": 0.3877551020408163,
+    "momentum": 0.6326530612244898,
     "trend": 0.0,
-    "rsi": 0.0,
+    "rsi": 0.5,
     "volume": 0.0
    }
   },
   "UNI7083-USD": {
-   "score": 0.2714285714285714,
-   "reasons": [
-    "downtrend (below its moving averages)",
-    "momentum stronger than 78% of the scan (3-month -57%)",
-    "RSI 25"
-   ],
-   "vol": 0.05230732240840905,
-   "price": 3.6893999576568604,
-   "rsi": 25.424021713529882,
-   "r60": -0.5690498472420353,
-   "vol_ratio": 1.2793707939262748,
-   "off_high": -0.6406160121866389,
-   "parts": {
-    "momentum": 0.7755102040816326,
-    "trend": 0.0,
-    "rsi": 0.0,
-    "volume": 0.0
-   }
-  },
-  "INJ-USD": {
-   "score": 0.3214285714285714,
-   "reasons": [
-    "downtrend (below its moving averages)",
-    "momentum stronger than 92% of the scan (3-month -40%)",
-    "RSI 30"
-   ],
-   "vol": 0.05931535582262983,
-   "price": 4.868000030517578,
-   "rsi": 29.582446985013163,
-   "r60": -0.39846915952257156,
-   "vol_ratio": 1.224172018088139,
-   "off_high": -0.45466029327270185,
-   "parts": {
-    "momentum": 0.9183673469387755,
-    "trend": 0.0,
-    "rsi": 0.0,
-    "volume": 0.0
-   }
-  },
-  "SAND-USD": {
-   "score": 0.1714285714285714,
-   "reasons": [
-    "downtrend (below its moving averages)",
-    "momentum stronger than 49% of the scan (3-month -60%)",
-    "RSI 26"
-   ],
-   "vol": 0.05064966082666066,
-   "price": 0.026900000870227814,
-   "rsi": 25.88979386191717,
-   "r60": -0.5980935570974986,
-   "vol_ratio": 0.6354544827893636,
-   "off_high": -0.6800818000838771,
-   "parts": {
-    "momentum": 0.4897959183673469,
-    "trend": 0.0,
-    "rsi": 0.0,
-    "volume": 0.0
-   }
-  },
-  "MANA-USD": {
-   "score": 0.04285714285714285,
-   "reasons": [
-    "downtrend (below its moving averages)",
-    "momentum stronger than 12% of the scan (3-month -55%)",
-    "RSI 22"
-   ],
-   "vol": 0.037712179781360565,
-   "price": 0.045899998396635056,
-   "rsi": 22.210672420745823,
-   "r60": -0.5512231596659003,
-   "vol_ratio": 1.0947467455108855,
-   "off_high": -0.5640446264901726,
-   "parts": {
-    "momentum": 0.12244897959183673,
-    "trend": 0.0,
-    "rsi": 0.0,
-    "volume": 0.0
-   }
-  },
-  "AXS-USD": {
-   "score": 0.07142857142857142,
-   "reasons": [
-    "downtrend (below its moving averages)",
-    "momentum stronger than 20% of the scan (3-month -61%)",
-    "RSI 23"
-   ],
-   "vol": 0.04799326823175213,
-   "price": 0.4814999997615814,
-   "rsi": 22.611330920381008,
-   "r60": -0.6137363695080926,
-   "vol_ratio": 1.190887013649252,
-   "off_high": -0.6953823378511347,
-   "parts": {
-    "momentum": 0.20408163265306123,
-    "trend": 0.0,
-    "rsi": 0.0,
-    "volume": 0.0
-   }
-  },
-  "GRT6719-USD": {
    "score": 0.25,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 71% of the scan (3-month -53%)",
-    "RSI 30"
+    "momentum stronger than 71% of the scan (3-month -50%)",
+    "RSI 32"
    ],
-   "vol": 0.0436207853398927,
-   "price": 0.013779000379145145,
-   "rsi": 30.093198821505368,
-   "r60": -0.5266737492952935,
-   "vol_ratio": 1.1879353841332418,
-   "off_high": -0.6199001413413182,
+   "vol": 0.055546235946215834,
+   "price": 3.9941999912261963,
+   "rsi": 32.473029027559846,
+   "r60": -0.4957354401034001,
+   "vol_ratio": 1.2113466654692098,
+   "off_high": -0.6109254790899334,
    "parts": {
     "momentum": 0.7142857142857143,
     "trend": 0.0,
@@ -7396,43 +7295,143 @@
     "volume": 0.0
    }
   },
-  "XTZ-USD": {
-   "score": 0.2571428571428571,
+  "INJ-USD": {
+   "score": 0.4285714285714286,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 73% of the scan (3-month -45%)",
-    "RSI 28"
+    "momentum stronger than 94% of the scan (3-month -29%)",
+    "RSI 37"
    ],
-   "vol": 0.03942378278726708,
-   "price": 0.1817999929189682,
-   "rsi": 27.517882156423042,
-   "r60": -0.45452746916099984,
-   "vol_ratio": 1.2550462604997958,
-   "off_high": -0.5467125601775522,
+   "vol": 0.06389115142799925,
+   "price": 5.315000057220459,
+   "rsi": 37.00767692109426,
+   "r60": -0.28805392627452786,
+   "vol_ratio": 1.3072695792121642,
+   "off_high": -0.40458493132917994,
    "parts": {
-    "momentum": 0.7346938775510204,
+    "momentum": 0.9387755102040817,
+    "trend": 0.0,
+    "rsi": 0.5,
+    "volume": 0.0
+   }
+  },
+  "SAND-USD": {
+   "score": 0.07857142857142857,
+   "reasons": [
+    "downtrend (below its moving averages)",
+    "momentum stronger than 22% of the scan (3-month -63%)",
+    "RSI 32"
+   ],
+   "vol": 0.053076442617329946,
+   "price": 0.028599999845027924,
+   "rsi": 32.419787610847536,
+   "r60": -0.6322536724796798,
+   "vol_ratio": 0.7128901088619608,
+   "off_high": -0.6598639341253953,
+   "parts": {
+    "momentum": 0.22448979591836735,
     "trend": 0.0,
     "rsi": 0.0,
     "volume": 0.0
    }
   },
-  "THETA-USD": {
-   "score": 0.20714285714285713,
+  "MANA-USD": {
+   "score": 0.0857142857142857,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 59% of the scan (3-month -54%)",
-    "RSI 29"
+    "momentum stronger than 24% of the scan (3-month -51%)",
+    "RSI 34"
    ],
-   "vol": 0.04452803421714382,
-   "price": 0.10898308455944061,
-   "rsi": 28.765632248307526,
-   "r60": -0.5386783601348946,
-   "vol_ratio": 1.6060345597964545,
-   "off_high": -0.5587264984106269,
+   "vol": 0.043227633206359535,
+   "price": 0.05040000006556511,
+   "rsi": 34.28358183482905,
+   "r60": -0.511755630303316,
+   "vol_ratio": 1.1334828615794839,
+   "off_high": -0.5213038862526509,
    "parts": {
-    "momentum": 0.5918367346938775,
+    "momentum": 0.24489795918367346,
     "trend": 0.0,
     "rsi": 0.0,
+    "volume": 0.0
+   }
+  },
+  "AXS-USD": {
+   "score": 0.03571428571428571,
+   "reasons": [
+    "downtrend (below its moving averages)",
+    "momentum stronger than 10% of the scan (3-month -59%)",
+    "RSI 29"
+   ],
+   "vol": 0.0510059968173651,
+   "price": 0.5135999917984009,
+   "rsi": 29.128207393577853,
+   "r60": -0.5883306087064037,
+   "vol_ratio": 1.1616168931451583,
+   "off_high": -0.6750744987356727,
+   "parts": {
+    "momentum": 0.10204081632653061,
+    "trend": 0.0,
+    "rsi": 0.0,
+    "volume": 0.0
+   }
+  },
+  "GRT6719-USD": {
+   "score": 0.34285714285714286,
+   "reasons": [
+    "downtrend (below its moving averages)",
+    "momentum stronger than 69% of the scan (3-month -47%)",
+    "RSI 37"
+   ],
+   "vol": 0.04607934956395056,
+   "price": 0.014601999893784523,
+   "rsi": 37.01767632476527,
+   "r60": -0.47025106245240167,
+   "vol_ratio": 1.1823512208724658,
+   "off_high": -0.5971973334029387,
+   "parts": {
+    "momentum": 0.6938775510204082,
+    "trend": 0.0,
+    "rsi": 0.5,
+    "volume": 0.0
+   }
+  },
+  "XTZ-USD": {
+   "score": 0.3571428571428571,
+   "reasons": [
+    "downtrend (below its moving averages)",
+    "momentum stronger than 73% of the scan (3-month -38%)",
+    "RSI 35"
+   ],
+   "vol": 0.04185246776252884,
+   "price": 0.19259999692440033,
+   "rsi": 35.14155121295286,
+   "r60": -0.38304627336601504,
+   "vol_ratio": 0.9238405790926698,
+   "off_high": -0.5197845824197284,
+   "parts": {
+    "momentum": 0.7346938775510204,
+    "trend": 0.0,
+    "rsi": 0.5,
+    "volume": 0.0
+   }
+  },
+  "THETA-USD": {
+   "score": 0.3357142857142857,
+   "reasons": [
+    "downtrend (below its moving averages)",
+    "momentum stronger than 67% of the scan (3-month -47%)",
+    "RSI 37"
+   ],
+   "vol": 0.04747911171655373,
+   "price": 0.11634626984596252,
+   "rsi": 36.79712224755229,
+   "r60": -0.4725271295478174,
+   "vol_ratio": 1.6186684404886142,
+   "off_high": -0.5289128941492909,
+   "parts": {
+    "momentum": 0.673469387755102,
+    "trend": 0.0,
+    "rsi": 0.5,
     "volume": 0.0
    }
   },
@@ -7440,15 +7439,15 @@
    "score": 0.007142857142857142,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 2% of the scan (3-month -53%)",
-    "RSI 16"
+    "momentum stronger than 2% of the scan (3-month -46%)",
+    "RSI 27"
    ],
-   "vol": 0.028269069905585045,
-   "price": 0.031550001353025436,
-   "rsi": 16.246845566202197,
-   "r60": -0.5256066802266206,
-   "vol_ratio": 1.7695344831362207,
-   "off_high": -0.5964440870046359,
+   "vol": 0.033112662719884,
+   "price": 0.033810000866651535,
+   "rsi": 27.22727122580919,
+   "r60": -0.464769119173429,
+   "vol_ratio": 1.7132933136298307,
+   "off_high": -0.5675364442795113,
    "parts": {
     "momentum": 0.02040816326530612,
     "trend": 0.0,
@@ -7457,42 +7456,42 @@
    }
   },
   "QNT-USD": {
-   "score": 0.3142857142857143,
+   "score": 0.3214285714285714,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 90% of the scan (3-month -58%)",
-    "RSI 27"
+    "momentum stronger than 92% of the scan (3-month -53%)",
+    "RSI 32"
    ],
-   "vol": 0.045267704257219016,
-   "price": 110.69000244140625,
-   "rsi": 26.501127790174166,
-   "r60": -0.5830504020584177,
-   "vol_ratio": 1.0414563479445342,
-   "off_high": -0.6132750726304064,
+   "vol": 0.04789802499083291,
+   "price": 118.37000274658203,
+   "rsi": 32.4266595495353,
+   "r60": -0.5320523898877909,
+   "vol_ratio": 1.0009894598068727,
+   "off_high": -0.5864429514387047,
    "parts": {
-    "momentum": 0.8979591836734694,
+    "momentum": 0.9183673469387755,
     "trend": 0.0,
     "rsi": 0.0,
     "volume": 0.0
    }
   },
   "KAS-USD": {
-   "score": 0.09285714285714286,
+   "score": 0.4928571428571429,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 27% of the scan (3-month -49%)",
-    "RSI 25"
+    "momentum stronger than 84% of the scan (3-month -37%)",
+    "RSI 45"
    ],
-   "vol": 0.03382445708218218,
-   "price": 0.02200132980942726,
-   "rsi": 25.29829112950374,
-   "r60": -0.490898528856905,
-   "vol_ratio": 1.515711388392887,
-   "off_high": -0.539345292387822,
+   "vol": 0.04779872035081999,
+   "price": 0.025579985231161118,
+   "rsi": 45.35779376122148,
+   "r60": -0.36878507368812563,
+   "vol_ratio": 1.622266817604917,
+   "off_high": -0.46441689118558316,
    "parts": {
-    "momentum": 0.2653061224489796,
+    "momentum": 0.8367346938775511,
     "trend": 0.0,
-    "rsi": 0.0,
+    "rsi": 1.0,
     "volume": 0.0
    }
   },
@@ -7500,15 +7499,15 @@
    "score": 0.26428571428571423,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 76% of the scan (3-month -51%)",
-    "RSI 1"
+    "momentum stronger than 76% of the scan (3-month -36%)",
+    "RSI 18"
    ],
-   "vol": 0.055845174485776486,
-   "price": 2.9400000585155794e-06,
-   "rsi": 0.8666632211148197,
-   "r60": -0.5100000075791222,
-   "vol_ratio": 1.4495978970972094,
-   "off_high": -0.5799999974014438,
+   "vol": 0.058839646820261875,
+   "price": 3.209999931641505e-06,
+   "rsi": 18.032246496544104,
+   "r60": -0.3579999974534148,
+   "vol_ratio": 1.428677142426654,
+   "off_high": -0.5414285874839369,
    "parts": {
     "momentum": 0.7551020408163265,
     "trend": 0.0,
@@ -7517,158 +7516,218 @@
    }
   },
   "PEPE24478-USD": {
-   "score": 0.44285714285714284,
+   "score": 0.5659415763063529,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 98% of the scan (3-month -26%)",
-    "RSI 41"
+    "momentum stronger than 98% of the scan (3-month -12%)",
+    "RSI 50"
    ],
-   "vol": 0.14679607548791226,
-   "price": 2.9600000743812416e-06,
-   "rsi": 40.89281066122822,
-   "r60": -0.2599999795363691,
-   "vol_ratio": 1.1059676302213217,
-   "off_high": -0.40799997016857303,
+   "vol": 0.1516839962581683,
+   "price": 3.5000000480067683e-06,
+   "rsi": 49.521570898746596,
+   "r60": -0.12499998578914528,
+   "vol_ratio": 1.1731332508690753,
+   "off_high": -0.2999999727151582,
    "parts": {
     "momentum": 0.9795918367346939,
+    "trend": 0.0,
+    "rsi": 1.0,
+    "volume": 0.11542216724605019
+   }
+  },
+  "APT21794-USD": {
+   "score": 0.2571428571428571,
+   "reasons": [
+    "downtrend (below its moving averages)",
+    "momentum stronger than 45% of the scan (3-month -53%)",
+    "RSI 36"
+   ],
+   "vol": 0.05778634341123174,
+   "price": 0.3612000048160553,
+   "rsi": 36.49097050129385,
+   "r60": -0.5272090416144295,
+   "vol_ratio": 1.1750752733609071,
+   "off_high": -0.6868991792427689,
+   "parts": {
+    "momentum": 0.4489795918367347,
     "trend": 0.0,
     "rsi": 0.5,
     "volume": 0.0
    }
   },
-  "APT21794-USD": {
-   "score": 0.07857142857142857,
-   "reasons": [
-    "downtrend (below its moving averages)",
-    "momentum stronger than 22% of the scan (3-month -62%)",
-    "RSI 23"
-   ],
-   "vol": 0.04895141775724621,
-   "price": 0.3163999915122986,
-   "rsi": 22.78841400191753,
-   "r60": -0.617164217048248,
-   "vol_ratio": 0.9565631970461886,
-   "off_high": -0.7257334005836142,
-   "parts": {
-    "momentum": 0.22448979591836735,
-    "trend": 0.0,
-    "rsi": 0.0,
-    "volume": 0.0
-   }
-  },
   "ARB11841-USD": {
-   "score": 0.2857142857142857,
+   "score": 0.4,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 82% of the scan (3-month -50%)",
-    "RSI 30"
+    "momentum stronger than 86% of the scan (3-month -41%)",
+    "RSI 39"
    ],
-   "vol": 0.04048856079631897,
-   "price": 0.09969999641180038,
-   "rsi": 29.657558475297733,
-   "r60": -0.502152186619075,
-   "vol_ratio": 1.0491136435088526,
-   "off_high": -0.5759540213537928,
+   "vol": 0.04547111418011155,
+   "price": 0.10955999791622162,
+   "rsi": 39.02367182018582,
+   "r60": -0.41081889351751866,
+   "vol_ratio": 1.0664364751371405,
+   "off_high": -0.5340172697201637,
    "parts": {
-    "momentum": 0.8163265306122449,
+    "momentum": 0.8571428571428571,
     "trend": 0.0,
-    "rsi": 0.0,
+    "rsi": 0.5,
     "volume": 0.0
    }
   },
   "OP-USD": {
-   "score": 0.10714285714285714,
+   "score": 0.12142857142857141,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 31% of the scan (3-month -53%)",
-    "RSI 27"
+    "momentum stronger than 35% of the scan (3-month -47%)",
+    "RSI 34"
    ],
-   "vol": 0.04106850242164038,
-   "price": 0.06092999875545502,
-   "rsi": 26.721604546400414,
-   "r60": -0.5330390604738264,
-   "vol_ratio": 1.1046172122345976,
-   "off_high": -0.6465715885752435,
+   "vol": 0.04415779372938083,
+   "price": 0.06545999646186829,
+   "rsi": 34.369383363490314,
+   "r60": -0.469435427305691,
+   "vol_ratio": 1.0664963061383481,
+   "off_high": -0.6202950429353654,
    "parts": {
-    "momentum": 0.30612244897959184,
+    "momentum": 0.3469387755102041,
     "trend": 0.0,
     "rsi": 0.0,
     "volume": 0.0
    }
   },
   "SUI20947-USD": {
-   "score": 0.15,
+   "score": 0.12857142857142856,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 43% of the scan (3-month -53%)",
-    "RSI 24"
+    "momentum stronger than 37% of the scan (3-month -48%)",
+    "RSI 31"
    ],
-   "vol": 0.04123871268956563,
-   "price": 0.5516999959945679,
-   "rsi": 23.726220027325667,
-   "r60": -0.5319451331495161,
-   "vol_ratio": 1.4058867445491554,
-   "off_high": -0.5858440669011107,
+   "vol": 0.043159695786210456,
+   "price": 0.5837000012397766,
+   "rsi": 31.170776759044628,
+   "r60": -0.48213923476300113,
+   "vol_ratio": 1.4410042598575599,
+   "off_high": -0.5618219677027825,
    "parts": {
-    "momentum": 0.42857142857142855,
+    "momentum": 0.3673469387755102,
     "trend": 0.0,
     "rsi": 0.0,
     "volume": 0.0
    }
   },
   "STX4847-USD": {
-   "score": 0.32857142857142857,
+   "score": 0.3142857142857143,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 94% of the scan (3-month -51%)",
-    "RSI 23"
+    "momentum stronger than 90% of the scan (3-month -45%)",
+    "RSI 31"
    ],
-   "vol": 0.057133793320819526,
-   "price": 0.1873999983072281,
-   "rsi": 22.516639704293894,
-   "r60": -0.5124781275737824,
-   "vol_ratio": 1.1093841554859303,
-   "off_high": -0.5686301660994281,
+   "vol": 0.06171000883689924,
+   "price": 0.20509999990463257,
+   "rsi": 31.158253499103424,
+   "r60": -0.4460125785961012,
+   "vol_ratio": 1.1015209582810672,
+   "off_high": -0.5278871201118032,
    "parts": {
-    "momentum": 0.9387755102040817,
+    "momentum": 0.8979591836734694,
     "trend": 0.0,
     "rsi": 0.0,
     "volume": 0.0
    }
   },
   "RENDER-USD": {
-   "score": 0.22857142857142854,
+   "score": 0.17857142857142858,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 65% of the scan (3-month -54%)",
-    "RSI 25"
+    "momentum stronger than 51% of the scan (3-month -48%)",
+    "RSI 29"
    ],
-   "vol": 0.05081781845421907,
-   "price": 0.9936000108718872,
-   "rsi": 24.556854224220203,
-   "r60": -0.5362840191888437,
-   "vol_ratio": 1.5292369267646349,
-   "off_high": -0.5667104794883944,
+   "vol": 0.05192196447609187,
+   "price": 1.0508999824523926,
+   "rsi": 29.42797232164851,
+   "r60": -0.4810293712485312,
+   "vol_ratio": 1.5522890551938988,
+   "off_high": -0.5417230832124427,
    "parts": {
-    "momentum": 0.6530612244897959,
+    "momentum": 0.5102040816326531,
     "trend": 0.0,
     "rsi": 0.0,
     "volume": 0.0
    }
   },
   "FET-USD": {
+   "score": 0.11428571428571427,
+   "reasons": [
+    "downtrend (below its moving averages)",
+    "momentum stronger than 33% of the scan (3-month -59%)",
+    "RSI 26"
+   ],
+   "vol": 0.056239192804059965,
+   "price": 0.09491000324487686,
+   "rsi": 26.376646679509122,
+   "r60": -0.5872742322638245,
+   "vol_ratio": 1.1449974686611248,
+   "off_high": -0.6592956725918981,
+   "parts": {
+    "momentum": 0.32653061224489793,
+    "trend": 0.0,
+    "rsi": 0.0,
+    "volume": 0.0
+   }
+  },
+  "IMX10603-USD": {
+   "score": 0.049999999999999996,
+   "reasons": [
+    "downtrend (below its moving averages)",
+    "momentum stronger than 14% of the scan (3-month -56%)",
+    "RSI 29"
+   ],
+   "vol": 0.04592114841709237,
+   "price": 0.07670000195503235,
+   "rsi": 28.61031908869475,
+   "r60": -0.5618519712128509,
+   "vol_ratio": 1.4287625699372142,
+   "off_high": -0.6188137916202796,
+   "parts": {
+    "momentum": 0.14285714285714285,
+    "trend": 0.0,
+    "rsi": 0.0,
+    "volume": 0.0
+   }
+  },
+  "TAO22974-USD": {
+   "score": 0.19999999999999998,
+   "reasons": [
+    "downtrend (below its moving averages)",
+    "momentum stronger than 57% of the scan (3-month -47%)",
+    "RSI 32"
+   ],
+   "vol": 0.051753111061318004,
+   "price": 154.75,
+   "rsi": 31.595977495152326,
+   "r60": -0.4689244460326336,
+   "vol_ratio": 1.6629515835918818,
+   "off_high": -0.5387710440313583,
+   "parts": {
+    "momentum": 0.5714285714285714,
+    "trend": 0.0,
+    "rsi": 0.0,
+    "volume": 0.0
+   }
+  },
+  "SEI-USD": {
    "score": 0.21428571428571427,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 61% of the scan (3-month -60%)",
-    "RSI 26"
+    "momentum stronger than 61% of the scan (3-month -55%)",
+    "RSI 34"
    ],
-   "vol": 0.05617671342578857,
-   "price": 0.09443999826908112,
-   "rsi": 26.19607425815329,
-   "r60": -0.6048552267878606,
-   "vol_ratio": 1.0709528973347122,
-   "off_high": -0.6609828786153116,
+   "vol": 0.05999025471818926,
+   "price": 0.030939999967813492,
+   "rsi": 34.237515294060685,
+   "r60": -0.5507934219148785,
+   "vol_ratio": 0.9104503074929541,
+   "off_high": -0.608250297017598,
    "parts": {
     "momentum": 0.6122448979591837,
     "trend": 0.0,
@@ -7676,123 +7735,63 @@
     "volume": 0.0
    }
   },
-  "IMX10603-USD": {
-   "score": 0.0857142857142857,
+  "ONDO-USD": {
+   "score": 0.014285714285714284,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 24% of the scan (3-month -61%)",
+    "momentum stronger than 4% of the scan (3-month -51%)",
     "RSI 24"
    ],
-   "vol": 0.044950049007032866,
-   "price": 0.0735900029540062,
-   "rsi": 23.543328735855738,
-   "r60": -0.6146010465657289,
-   "vol_ratio": 1.3793587709631978,
-   "off_high": -0.6342699675922295,
+   "vol": 0.04037756976062271,
+   "price": 0.22899000346660614,
+   "rsi": 23.98165966958659,
+   "r60": -0.5132429144573128,
+   "vol_ratio": 1.1975724637961918,
+   "off_high": -0.6111346023993605,
    "parts": {
-    "momentum": 0.24489795918367346,
-    "trend": 0.0,
-    "rsi": 0.0,
-    "volume": 0.0
-   }
-  },
-  "TAO22974-USD": {
-   "score": 0.18571428571428572,
-   "reasons": [
-    "downtrend (below its moving averages)",
-    "momentum stronger than 53% of the scan (3-month -54%)",
-    "RSI 22"
-   ],
-   "vol": 0.04761777424888305,
-   "price": 142.30999755859375,
-   "rsi": 21.63204111220307,
-   "r60": -0.5388987730998591,
-   "vol_ratio": 1.6169063808878108,
-   "off_high": -0.5758481964597729,
-   "parts": {
-    "momentum": 0.5306122448979592,
-    "trend": 0.0,
-    "rsi": 0.0,
-    "volume": 0.0
-   }
-  },
-  "SEI-USD": {
-   "score": 0.24285714285714283,
-   "reasons": [
-    "downtrend (below its moving averages)",
-    "momentum stronger than 69% of the scan (3-month -60%)",
-    "RSI 28"
-   ],
-   "vol": 0.05779012313011729,
-   "price": 0.028950000181794167,
-   "rsi": 27.84817970201334,
-   "r60": -0.5978775734038917,
-   "vol_ratio": 0.9061466183876982,
-   "off_high": -0.6334468654054165,
-   "parts": {
-    "momentum": 0.6938775510204082,
-    "trend": 0.0,
-    "rsi": 0.0,
-    "volume": 0.0
-   }
-  },
-  "ONDO-USD": {
-   "score": 0.028571428571428567,
-   "reasons": [
-    "downtrend (below its moving averages)",
-    "momentum stronger than 8% of the scan (3-month -55%)",
-    "RSI 20"
-   ],
-   "vol": 0.03922080152002065,
-   "price": 0.2203100025653839,
-   "rsi": 19.85771002118321,
-   "r60": -0.5515874946362482,
-   "vol_ratio": 1.2133938753676499,
-   "off_high": -0.6258747742432372,
-   "parts": {
-    "momentum": 0.08163265306122448,
+    "momentum": 0.04081632653061224,
     "trend": 0.0,
     "rsi": 0.0,
     "volume": 0.0
    }
   },
   "JUP29210-USD": {
-   "score": 0.3071428571428571,
+   "score": 0.40714285714285714,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 88% of the scan (3-month -47%)",
-    "RSI 34"
+    "momentum stronger than 88% of the scan (3-month -42%)",
+    "RSI 42"
    ],
-   "vol": 0.06558310050961813,
-   "price": 0.18809999525547028,
-   "rsi": 34.45475598783193,
-   "r60": -0.4653470726860268,
-   "vol_ratio": 1.1948640682851033,
-   "off_high": -0.4986419874199548,
+   "vol": 0.0662639479339227,
+   "price": 0.20980000495910645,
+   "rsi": 41.74124261507775,
+   "r60": -0.41536760722036437,
+   "vol_ratio": 1.1517048595242672,
+   "off_high": -0.44080321010788404,
    "parts": {
     "momentum": 0.8775510204081632,
     "trend": 0.0,
-    "rsi": 0.0,
+    "rsi": 0.5,
     "volume": 0.0
    }
   },
   "WIF-USD": {
-   "score": 0.29285714285714287,
+   "score": 0.37857142857142856,
    "reasons": [
     "downtrend (below its moving averages)",
-    "momentum stronger than 84% of the scan (3-month -52%)",
-    "RSI 35"
+    "momentum stronger than 80% of the scan (3-month -45%)",
+    "RSI 42"
    ],
-   "vol": 0.05020120003489145,
-   "price": 0.11774999648332596,
-   "rsi": 34.877715159901015,
-   "r60": -0.5202689178418165,
-   "vol_ratio": 1.296413313390825,
-   "off_high": -0.5378347846786131,
+   "vol": 0.05255002232403181,
+   "price": 0.1266999989748001,
+   "rsi": 42.184053681873834,
+   "r60": -0.45313915760194245,
+   "vol_ratio": 1.2914963077213344,
+   "off_high": -0.5027062925161117,
    "parts": {
-    "momentum": 0.8367346938775511,
+    "momentum": 0.7959183673469388,
     "trend": 0.0,
-    "rsi": 0.0,
+    "rsi": 0.5,
     "volume": 0.0
    }
   }

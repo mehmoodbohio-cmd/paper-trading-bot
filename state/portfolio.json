@@ -72,7 +72,7 @@
    "entry_price": 0.13179999589920044,
    "cost_eur": 18.876065495971133,
    "peak": 0.13179999589920044,
-   "last_price": 0.12984000146389008,
+   "last_price": 0.12758000195026398,
    "opened": "2026-12-06T21:30:31.397215+00:00",
    "reasons": [
     "daily scan score 0.68 (charts 0.68)",
@@ -87,8 +87,8 @@
   }
  },
  "started": "2026-11-12T00:54:13.766037+00:00",
- "day": "2026-12-06",
- "day_start_value": 89.23403232744987,
+ "day": "2026-12-07",
+ "day_start_value": 89.02805221294525,
  "last_scan": null,
  "last_summary": "2026-12-06",
  "last_gems": "2026-W49",
@@ -11568,6 +11568,15 @@
     "DAX": 98.37,
     "BTC": 62.32
    }
+  },
+  {
+   "t": "2026-12-06T23:00:31.406344+00:00",
+   "v": 89.03,
+   "b": {
+    "S&P 500": 95.82,
+    "DAX": 98.37,
+    "BTC": 61.94
+   }
   }
  ],
  "fees_paid": 4.878950045848395,
@@ -11576,14 +11585,14 @@
   "^GDAXI": 26347.44921875,
   "BTC-USD": 73947.7578125
  },
- "trades_today": 3,
+ "trades_today": 0,
  "live_prices": {
   "REGN": 1018.8800048828125,
   "DIS": 130.0,
   "PUBM": 21.4950008392334,
-  "ALGO-USD": 0.12984000146389008
+  "ALGO-USD": 0.12758000195026398
  },
- "fx": 1.0829542875289917,
+ "fx": 1.0827198028564453,
  "mood": {
   "stocks": [
    "risk-off",
@@ -11599,11 +11608,11 @@
   ]
  },
  "last_skipped": [
-  "HBAR: negative news (-0.32)",
-  "STX: confidence 43% below 50%",
-  "INJ: confidence 30% below 50%",
-  "QNT: confidence 41% below 50%",
-  "JUP: confidence 48% below 50%",
-  "PEPE: good setup, but no cash left (fully invested)"
+  "INJ: confidence 36% below 50%",
+  "JUP: confidence 41% below 50%",
+  "ARB: negative news (-0.32)",
+  "BCH: confidence 49% below 50%",
+  "PEPE: good setup, but no cash left (fully invested)",
+  "KAS: good setup, but no cash left (fully invested)"
  ]
 }
