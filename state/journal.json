@@ -2292,7 +2292,12 @@
   "reasons": [
    "market mood risk-off (BTC below 50-day average and down -7.6% today) and position losing"
   ],
-  "check": null
+  "check": {
+   "time": "2026-12-06T13:30:31.617002+00:00",
+   "price": 0.12273000180721283,
+   "move": 0.2114302834956585,
+   "right": false
+  }
  },
  {
   "id": 100,
