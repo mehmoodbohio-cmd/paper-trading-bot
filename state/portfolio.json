@@ -72,7 +72,7 @@
    "entry_price": 2.8440001010894775,
    "cost_eur": 17.579657992763423,
    "peak": 2.9516000747680664,
-   "last_price": 2.9516000747680664,
+   "last_price": 2.94569993019104,
    "opened": "2026-12-06T07:30:31.053726+00:00",
    "reasons": [
     "daily scan score 0.44 (charts 0.44)",
@@ -11415,6 +11415,15 @@
     "DAX": 98.37,
     "BTC": 61.93
    }
+  },
+  {
+   "t": "2026-12-06T15:00:31.011467+00:00",
+   "v": 89.82,
+   "b": {
+    "S&P 500": 95.82,
+    "DAX": 98.37,
+    "BTC": 62.09
+   }
   }
  ],
  "fees_paid": 4.786460630192179,
@@ -11428,7 +11437,7 @@
   "REGN": 1018.8800048828125,
   "DIS": 130.0,
   "PUBM": 21.4950008392334,
-  "NEAR-USD": 2.9516000747680664
+  "NEAR-USD": 2.94569993019104
  },
  "fx": 1.0813149213790894,
  "mood": {
@@ -11447,11 +11456,11 @@
  },
  "last_skipped": [
   "HBAR: negative news (-0.32)",
+  "STX: confidence 43% below 50%",
   "INJ: confidence 43% below 50%",
   "QNT: confidence 41% below 50%",
-  "JUP: confidence 48% below 50%",
   "ALGO: good setup, but no cash left (fully invested)",
   "PEPE: good setup, but no cash left (fully invested)",
-  "STX: good setup, but no cash left (fully invested)"
+  "JUP: good setup, but no cash left (fully invested)"
  ]
 }
