@@ -1,5 +1,5 @@
 {
- "cash": 0.8914549556049103,
+ "cash": 0.13674577556003698,
  "positions": {
   "REGN": {
    "units": 0.03388625344226112,
@@ -67,22 +67,22 @@
     "size 8.98 EUR = 10% of portfolio (confidence x0.82, volatility x0.92)"
    ]
   },
-  "NEAR-USD": {
-   "units": 6.667278998228595,
-   "entry_price": 2.8440001010894775,
-   "cost_eur": 17.579657992763423,
-   "peak": 2.9971001148223877,
-   "last_price": 2.968899965286255,
-   "opened": "2026-12-06T07:30:31.053726+00:00",
+  "ALGO-USD": {
+   "units": 154.6275033314529,
+   "entry_price": 0.13179999589920044,
+   "cost_eur": 18.876065495971133,
+   "peak": 0.13179999589920044,
+   "last_price": 0.13179999589920044,
+   "opened": "2026-12-06T21:30:31.397215+00:00",
    "reasons": [
-    "daily scan score 0.44 (charts 0.44)",
-    "downtrend (below its moving averages)",
-    "momentum stronger than 96% of the scan (3-month -45%)",
-    "RSI 38",
-    "short-term: above its 10-hour average and up +0.6% in 2h",
-    "good news: \"Which Cryptocurrencies are Safe from the Quantum AI Breakthrough?\" (breakthrough)",
+    "daily scan score 0.68 (charts 0.68)",
+    "momentum stronger than 100% of the scan (3-month +4%)",
+    "RSI 81 = overbought, may be late to the party",
+    "unusual buying volume (3.4x normal)",
+    "short-term: above its 10-hour average and up +0.3% in 2h",
+    "good news: \"Quantum-Resistant Narrative Gains Ground as Bitcoin Price Nears a 3-Year Low\" (gains)",
     "market mood: BTC below its 50-day average",
-    "size 17.54 EUR = 20% of portfolio (confidence x0.59, volatility x0.83)"
+    "size 18.83 EUR = 21% of portfolio (confidence x0.75, volatility x0.70)"
    ]
   }
  },
@@ -101,7 +101,7 @@
   "QNT-USD": "2026-11-26T15:00:31.267570+00:00",
   "PEPE24478-USD": "2026-11-23T20:30:31.160508+00:00",
   "SAP.DE": "2026-11-17T08:30:30.917433+00:00",
-  "NEAR-USD": "2026-11-27T15:00:31.601509+00:00",
+  "NEAR-USD": "2026-12-06T21:30:31.397215+00:00",
   "U": "2026-11-17T16:00:31.733475+00:00",
   "INJ-USD": "2026-11-23T01:30:30.718260+00:00",
   "RENDER-USD": "2026-11-26T07:00:31.361953+00:00",
@@ -11541,20 +11541,29 @@
     "DAX": 98.37,
     "BTC": 63.2
    }
+  },
+  {
+   "t": "2026-12-06T21:30:31.397215+00:00",
+   "v": 89.66,
+   "b": {
+    "S&P 500": 95.82,
+    "DAX": 98.37,
+    "BTC": 63.01
+   }
   }
  ],
- "fees_paid": 4.786460630192179,
+ "fees_paid": 4.878950045848395,
  "benchmarks_start": {
   "SPY": 759.8099975585938,
   "^GDAXI": 26347.44921875,
   "BTC-USD": 73947.7578125
  },
- "trades_today": 1,
+ "trades_today": 3,
  "live_prices": {
   "REGN": 1018.8800048828125,
   "DIS": 130.0,
   "PUBM": 21.4950008392334,
-  "NEAR-USD": 2.968899965286255
+  "ALGO-USD": 0.13179999589920044
  },
  "fx": 1.08236825466156,
  "mood": {
@@ -11572,12 +11581,11 @@
   ]
  },
  "last_skipped": [
-  "PEPE: confidence 49% below 50%",
   "HBAR: negative news (-0.32)",
+  "STX: confidence 43% below 50%",
   "INJ: confidence 30% below 50%",
-  "ALGO: good setup, but no cash left (fully invested)",
-  "JUP: good setup, but no cash left (fully invested)",
-  "STX: good setup, but no cash left (fully invested)",
+  "JUP: confidence 48% below 50%",
+  "PEPE: good setup, but no cash left (fully invested)",
   "QNT: good setup, but no cash left (fully invested)"
  ]
 }

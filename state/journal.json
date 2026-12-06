@@ -2319,5 +2319,40 @@
    "size 17.54 EUR = 20% of portfolio (confidence x0.59, volatility x0.83)"
   ],
   "check": null
+ },
+ {
+  "id": 101,
+  "time": "2026-12-06T21:30:31.397215+00:00",
+  "ticker": "NEAR-USD",
+  "side": "SELL",
+  "price": 2.949199914932251,
+  "eur": 18.17,
+  "fee": 0.045,
+  "confidence": null,
+  "reasons": [
+   "trend broke: short-term: falling (-1.1% in 2h), below 10-hour average, and below its 20-day average"
+  ],
+  "check": null
+ },
+ {
+  "id": 102,
+  "time": "2026-12-06T21:30:31.397215+00:00",
+  "ticker": "ALGO-USD",
+  "side": "BUY",
+  "price": 0.13179999589920044,
+  "eur": 18.83,
+  "fee": 0.047,
+  "confidence": 0.7499547074688164,
+  "reasons": [
+   "daily scan score 0.68 (charts 0.68)",
+   "momentum stronger than 100% of the scan (3-month +4%)",
+   "RSI 81 = overbought, may be late to the party",
+   "unusual buying volume (3.4x normal)",
+   "short-term: above its 10-hour average and up +0.3% in 2h",
+   "good news: \"Quantum-Resistant Narrative Gains Ground as Bitcoin Price Nears a 3-Year Low\" (gains)",
+   "market mood: BTC below its 50-day average",
+   "size 18.83 EUR = 21% of portfolio (confidence x0.75, volatility x0.70)"
+  ],
+  "check": null
  }
 ]
