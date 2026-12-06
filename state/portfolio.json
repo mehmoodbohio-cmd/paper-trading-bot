@@ -1,5 +1,5 @@
 {
- "cash": 18.471112948368333,
+ "cash": 0.8914549556049103,
  "positions": {
   "REGN": {
    "units": 0.03388625344226112,
@@ -65,6 +65,24 @@
     "risks: loses money (margin -0%)",
     "market mood: S&P 500 below its 50-day average",
     "size 8.98 EUR = 10% of portfolio (confidence x0.82, volatility x0.92)"
+   ]
+  },
+  "NEAR-USD": {
+   "units": 6.667278998228595,
+   "entry_price": 2.8440001010894775,
+   "cost_eur": 17.579657992763423,
+   "peak": 2.8440001010894775,
+   "last_price": 2.8440001010894775,
+   "opened": "2026-12-06T07:30:31.053726+00:00",
+   "reasons": [
+    "daily scan score 0.44 (charts 0.44)",
+    "downtrend (below its moving averages)",
+    "momentum stronger than 96% of the scan (3-month -45%)",
+    "RSI 38",
+    "short-term: above its 10-hour average and up +0.6% in 2h",
+    "good news: \"Which Cryptocurrencies are Safe from the Quantum AI Breakthrough?\" (breakthrough)",
+    "market mood: BTC below its 50-day average",
+    "size 17.54 EUR = 20% of portfolio (confidence x0.59, volatility x0.83)"
    ]
   }
  },
@@ -11253,19 +11271,29 @@
     "DAX": 98.37,
     "BTC": 58.86
    }
+  },
+  {
+   "t": "2026-12-06T07:30:31.053726+00:00",
+   "v": 89.19,
+   "b": {
+    "S&P 500": 95.82,
+    "DAX": 98.37,
+    "BTC": 59.06
+   }
   }
  ],
- "fees_paid": 4.742621084075562,
+ "fees_paid": 4.786460630192179,
  "benchmarks_start": {
   "SPY": 759.8099975585938,
   "^GDAXI": 26347.44921875,
   "BTC-USD": 73947.7578125
  },
- "trades_today": 0,
+ "trades_today": 1,
  "live_prices": {
   "REGN": 1018.8800048828125,
   "DIS": 130.0,
-  "PUBM": 21.4950008392334
+  "PUBM": 21.4950008392334,
+  "NEAR-USD": 2.8440001010894775
  },
  "fx": 1.0813149213790894,
  "mood": {
@@ -11278,18 +11306,17 @@
    "DAX healthy (+0.4% today)"
   ],
   "crypto": [
-   "risk-off",
-   "BTC below 50-day average and down -4.0% today"
+   "cautious",
+   "BTC below its 50-day average"
   ]
  },
  "last_skipped": [
-  "ALGO: market mood risk-off",
-  "PEPE: market mood risk-off",
-  "NEAR: market mood risk-off",
-  "HBAR: market mood risk-off",
-  "STX: market mood risk-off",
-  "INJ: market mood risk-off",
-  "QNT: market mood risk-off",
-  "JUP: market mood risk-off"
+  "HBAR: negative news (-0.32)",
+  "PEPE: position would be only 7.22 EUR",
+  "JUP: good setup, but no cash left (fully invested)",
+  "ALGO: good setup, but no cash left (fully invested)",
+  "STX: good setup, but no cash left (fully invested)",
+  "INJ: good setup, but no cash left (fully invested)",
+  "QNT: good setup, but no cash left (fully invested)"
  ]
 }

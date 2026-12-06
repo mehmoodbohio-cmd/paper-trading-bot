@@ -2273,7 +2273,12 @@
    "market mood: BTC below its 50-day average",
    "size 19.76 EUR = 22% of portfolio (confidence x0.80, volatility x1.00)"
   ],
-  "check": null
+  "check": {
+   "time": "2026-12-06T07:30:31.053726+00:00",
+   "price": 0.12182000279426575,
+   "move": 0.1266068824126403,
+   "right": true
+  }
  },
  {
   "id": 99,
@@ -2286,6 +2291,27 @@
   "confidence": null,
   "reasons": [
    "market mood risk-off (BTC below 50-day average and down -7.6% today) and position losing"
+  ],
+  "check": null
+ },
+ {
+  "id": 100,
+  "time": "2026-12-06T07:30:31.053726+00:00",
+  "ticker": "NEAR-USD",
+  "side": "BUY",
+  "price": 2.8440001010894775,
+  "eur": 17.54,
+  "fee": 0.044,
+  "confidence": 0.5908937658088029,
+  "reasons": [
+   "daily scan score 0.44 (charts 0.44)",
+   "downtrend (below its moving averages)",
+   "momentum stronger than 96% of the scan (3-month -45%)",
+   "RSI 38",
+   "short-term: above its 10-hour average and up +0.6% in 2h",
+   "good news: \"Which Cryptocurrencies are Safe from the Quantum AI Breakthrough?\" (breakthrough)",
+   "market mood: BTC below its 50-day average",
+   "size 17.54 EUR = 20% of portfolio (confidence x0.59, volatility x0.83)"
   ],
   "check": null
  }
