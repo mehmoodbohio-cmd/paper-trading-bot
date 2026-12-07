@@ -2337,7 +2337,12 @@
   "reasons": [
    "trend broke: short-term: falling (-1.1% in 2h), below 10-hour average, and below its 20-day average"
   ],
-  "check": null
+  "check": {
+   "time": "2026-12-07T22:00:31.220256+00:00",
+   "price": 2.8980000019073486,
+   "move": -0.01736061118328036,
+   "right": true
+  }
  },
  {
   "id": 102,
@@ -2358,7 +2363,12 @@
    "market mood: BTC below its 50-day average",
    "size 18.83 EUR = 21% of portfolio (confidence x0.75, volatility x0.70)"
   ],
-  "check": null
+  "check": {
+   "time": "2026-12-07T22:00:31.220256+00:00",
+   "price": 0.11337999999523163,
+   "move": -0.13975718116149471,
+   "right": false
+  }
  },
  {
   "id": 103,
