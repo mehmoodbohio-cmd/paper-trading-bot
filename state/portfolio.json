@@ -5,8 +5,8 @@
    "units": 0.03388625344226112,
    "entry_price": 938.5,
    "cost_eur": 29.015583699333593,
-   "peak": 1035.2099609375,
-   "last_price": 1034.9000244140625,
+   "peak": 1035.4200439453125,
+   "last_price": 1035.4200439453125,
    "opened": "2026-11-20T14:30:31.758108+00:00",
    "reasons": [
     "daily scan score 0.83 (charts 0.78, company health 0.90)",
@@ -27,8 +27,8 @@
    "units": 0.24276246801026347,
    "entry_price": 125.62000274658203,
    "cost_eur": 27.835863034685445,
-   "peak": 132.72500610351562,
-   "last_price": 132.72500610351562,
+   "peak": 132.77499389648438,
+   "last_price": 132.77499389648438,
    "opened": "2026-11-26T15:00:31.267570+00:00",
    "reasons": [
     "daily scan score 0.79 (charts 0.74, company health 0.86)",
@@ -72,7 +72,7 @@
    "entry_price": 182.1199951171875,
    "cost_eur": 16.034914425094307,
    "peak": 186.64500427246094,
-   "last_price": 183.85000610351562,
+   "last_price": 184.25,
    "opened": "2026-12-07T14:30:31.125977+00:00",
    "reasons": [
     "daily scan score 0.79 (charts 0.74, company health 0.86)",
@@ -12004,6 +12004,15 @@
     "DAX": 97.92,
     "BTC": 64.51
    }
+  },
+  {
+   "t": "2026-12-07T21:00:30.952728+00:00",
+   "v": 88.01,
+   "b": {
+    "S&P 500": 94.92,
+    "DAX": 97.92,
+    "BTC": 64.44
+   }
   }
  ],
  "fees_paid": 4.958782397826069,
@@ -12014,16 +12023,16 @@
  },
  "trades_today": 2,
  "live_prices": {
-  "REGN": 1034.9000244140625,
-  "DIS": 132.72500610351562,
+  "REGN": 1035.4200439453125,
+  "DIS": 132.77499389648438,
   "PUBM": 22.260000228881836,
-  "ABNB": 183.85000610351562
+  "ABNB": 184.25
  },
- "fx": 1.0875475406646729,
+ "fx": 1.0874292850494385,
  "mood": {
   "stocks": [
-   "risk-off",
-   "S&P 500 below 50-day average and down -1.1% today"
+   "cautious",
+   "S&P 500 below its 50-day average"
   ],
   "eu_stocks": [
    "ok",
@@ -12035,20 +12044,12 @@
   ]
  },
  "last_skipped": [
-  "LSCC: market mood risk-off",
-  "CELH: market mood risk-off",
-  "APP: market mood risk-off",
-  "MGNI: market mood risk-off",
-  "ELF: market mood risk-off",
-  "V: market mood risk-off",
-  "LNG: market mood risk-off",
-  "LLY: market mood risk-off",
-  "U: market mood risk-off",
-  "KAS: confidence 40% below 50%",
-  "JUP: confidence 48% below 50%",
+  "KAS: confidence 47% below 50%",
+  "JUP: confidence 41% below 50%",
   "ARB: negative news (-0.32)",
+  "BCH: confidence 46% below 50%",
+  "PEPE: good setup, but no cash left (fully invested)",
   "NEAR: good setup, but no cash left (fully invested)",
-  "INJ: good setup, but no cash left (fully invested)",
-  "BCH: good setup, but no cash left (fully invested)"
+  "INJ: good setup, but no cash left (fully invested)"
  ]
 }
