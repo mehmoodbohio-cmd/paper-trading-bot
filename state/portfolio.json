@@ -72,7 +72,7 @@
    "entry_price": 0.13179999589920044,
    "cost_eur": 18.876065495971133,
    "peak": 0.13179999589920044,
-   "last_price": 0.12336999922990799,
+   "last_price": 0.123089998960495,
    "opened": "2026-12-06T21:30:31.397215+00:00",
    "reasons": [
     "daily scan score 0.68 (charts 0.68)",
@@ -91,7 +91,7 @@
  "day_start_value": 89.02805221294525,
  "last_scan": null,
  "last_summary": "2026-12-06",
- "last_gems": "2026-W49",
+ "last_gems": "2026-W50",
  "recent_sells": {
   "ADI": "2026-11-13T15:00:31.277926+00:00",
   "RRC": "2026-11-13T17:00:31.503713+00:00",
@@ -11730,6 +11730,15 @@
     "DAX": 98.37,
     "BTC": 65.1
    }
+  },
+  {
+   "t": "2026-12-07T07:00:31.672382+00:00",
+   "v": 88.37,
+   "b": {
+    "S&P 500": 95.82,
+    "DAX": 98.37,
+    "BTC": 65.05
+   }
   }
  ],
  "fees_paid": 4.878950045848395,
@@ -11743,9 +11752,9 @@
   "REGN": 1018.8800048828125,
   "DIS": 130.0,
   "PUBM": 21.4950008392334,
-  "ALGO-USD": 0.12336999922990799
+  "ALGO-USD": 0.123089998960495
  },
- "fx": 1.0830715894699097,
+ "fx": 1.0829542875289917,
  "mood": {
   "stocks": [
    "risk-off",
@@ -11761,11 +11770,11 @@
   ]
  },
  "last_skipped": [
+  "JUP: confidence 41% below 50%",
   "ARB: negative news (-0.32)",
   "PEPE: good setup, but no cash left (fully invested)",
-  "KAS: good setup, but no cash left (fully invested)",
   "BCH: good setup, but no cash left (fully invested)",
   "INJ: good setup, but no cash left (fully invested)",
-  "JUP: good setup, but no cash left (fully invested)"
+  "KAS: good setup, but no cash left (fully invested)"
  ]
 }
