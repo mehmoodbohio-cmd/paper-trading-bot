@@ -72,7 +72,7 @@
    "entry_price": 0.13179999589920044,
    "cost_eur": 18.876065495971133,
    "peak": 0.13179999589920044,
-   "last_price": 0.11258000135421753,
+   "last_price": 0.11496999859809875,
    "opened": "2026-12-06T21:30:31.397215+00:00",
    "reasons": [
     "daily scan score 0.68 (charts 0.68)",
@@ -11856,6 +11856,15 @@
     "DAX": 98.07,
     "BTC": 63.33
    }
+  },
+  {
+   "t": "2026-12-07T13:30:31.558984+00:00",
+   "v": 86.87,
+   "b": {
+    "S&P 500": 95.82,
+    "DAX": 97.91,
+    "BTC": 63.09
+   }
   }
  ],
  "fees_paid": 4.878950045848395,
@@ -11869,9 +11878,9 @@
   "REGN": 1018.8800048828125,
   "DIS": 130.0,
   "PUBM": 21.4950008392334,
-  "ALGO-USD": 0.11258000135421753
+  "ALGO-USD": 0.11496999859809875
  },
- "fx": 1.0866022109985352,
+ "fx": 1.0871928930282593,
  "mood": {
   "stocks": [
    "risk-off",
@@ -11879,7 +11888,7 @@
   ],
   "eu_stocks": [
    "ok",
-   "DAX healthy (-0.3% today)"
+   "DAX healthy (-0.5% today)"
   ],
   "crypto": [
    "cautious",
@@ -11892,7 +11901,7 @@
   "INJ: confidence 36% below 50%",
   "JUP: confidence 41% below 50%",
   "ARB: negative news (-0.32)",
-  "BCH: confidence 34% below 50%",
+  "BCH: confidence 46% below 50%",
   "KAS: good setup, but no cash left (fully invested)"
  ]
 }
