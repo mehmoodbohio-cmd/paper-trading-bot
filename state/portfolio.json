@@ -91,8 +91,8 @@
   }
  },
  "started": "2026-11-12T00:54:13.766037+00:00",
- "day": "2026-12-07",
- "day_start_value": 89.02805221294525,
+ "day": "2026-12-08",
+ "day_start_value": 88.06640145381907,
  "last_scan": null,
  "last_summary": "2026-12-07",
  "last_gems": "2026-W50",
@@ -12049,6 +12049,15 @@
     "DAX": 97.92,
     "BTC": 64.68
    }
+  },
+  {
+   "t": "2026-12-07T23:00:30.720568+00:00",
+   "v": 88.07,
+   "b": {
+    "S&P 500": 94.91,
+    "DAX": 98.37,
+    "BTC": 64.25
+   }
   }
  ],
  "fees_paid": 4.958782397826069,
@@ -12057,7 +12066,7 @@
   "^GDAXI": 26347.44921875,
   "BTC-USD": 73947.7578125
  },
- "trades_today": 2,
+ "trades_today": 0,
  "live_prices": {
   "REGN": 1035.4200439453125,
   "DIS": 132.94000244140625,
@@ -12072,7 +12081,7 @@
   ],
   "eu_stocks": [
    "ok",
-   "DAX healthy (-0.5% today)"
+   "DAX healthy (+0.4% today)"
   ],
   "crypto": [
    "cautious",
@@ -12080,12 +12089,12 @@
   ]
  },
  "last_skipped": [
-  "KAS: confidence 47% below 50%",
-  "JUP: confidence 41% below 50%",
-  "ARB: negative news (-0.32)",
-  "NEAR: good setup, but no cash left (fully invested)",
-  "INJ: good setup, but no cash left (fully invested)",
-  "BCH: good setup, but no cash left (fully invested)",
-  "PEPE: good setup, but no cash left (fully invested)"
+  "KAS: confidence 46% below 50%",
+  "PEPE: confidence 44% below 50%",
+  "INJ: confidence 49% below 50%",
+  "BCH: confidence 35% below 50%",
+  "JUP: confidence 40% below 50%",
+  "XLM: good setup, but no cash left (fully invested)",
+  "NEAR: good setup, but no cash left (fully invested)"
  ]
 }
