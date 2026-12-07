@@ -72,7 +72,7 @@
    "entry_price": 0.13179999589920044,
    "cost_eur": 18.876065495971133,
    "peak": 0.13179999589920044,
-   "last_price": 0.11999999731779099,
+   "last_price": 0.11806000024080276,
    "opened": "2026-12-06T21:30:31.397215+00:00",
    "reasons": [
     "daily scan score 0.68 (charts 0.68)",
@@ -11766,6 +11766,15 @@
     "DAX": 97.95,
     "BTC": 65.48
    }
+  },
+  {
+   "t": "2026-12-07T09:00:30.921865+00:00",
+   "v": 87.45,
+   "b": {
+    "S&P 500": 95.82,
+    "DAX": 97.85,
+    "BTC": 65.52
+   }
   }
  ],
  "fees_paid": 4.878950045848395,
@@ -11779,9 +11788,9 @@
   "REGN": 1018.8800048828125,
   "DIS": 130.0,
   "PUBM": 21.4950008392334,
-  "ALGO-USD": 0.11999999731779099
+  "ALGO-USD": 0.11806000024080276
  },
- "fx": 1.0851871967315674,
+ "fx": 1.0854227542877197,
  "mood": {
   "stocks": [
    "risk-off",
@@ -11789,7 +11798,7 @@
   ],
   "eu_stocks": [
    "ok",
-   "DAX healthy (-0.4% today)"
+   "DAX healthy (-0.5% today)"
   ],
   "crypto": [
    "cautious",
@@ -11801,7 +11810,7 @@
   "BCH: confidence 49% below 50%",
   "PEPE: good setup, but no cash left (fully invested)",
   "JUP: good setup, but no cash left (fully invested)",
-  "INJ: good setup, but no cash left (fully invested)",
-  "KAS: good setup, but no cash left (fully invested)"
+  "KAS: good setup, but no cash left (fully invested)",
+  "INJ: good setup, but no cash left (fully invested)"
  ]
 }
