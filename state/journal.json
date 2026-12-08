@@ -2387,7 +2387,12 @@
   "reasons": [
    "stop-loss: down -15.0% from buy price (limit 15%)"
   ],
-  "check": null
+  "check": {
+   "time": "2026-12-08T14:30:31.449161+00:00",
+   "price": 0.10347999632358551,
+   "move": -0.07607148991517376,
+   "right": true
+  }
  },
  {
   "id": 104,
@@ -2412,6 +2417,11 @@
    "market mood: S&P 500 below its 50-day average",
    "size 15.99 EUR = 18% of portfolio (confidence x0.79, volatility x1.00)"
   ],
-  "check": null
+  "check": {
+   "time": "2026-12-08T14:30:31.449161+00:00",
+   "price": 184.27999877929688,
+   "move": 0.011860332308484267,
+   "right": true
+  }
  }
 ]
