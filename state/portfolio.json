@@ -12094,6 +12094,15 @@
     "DAX": 98.37,
     "BTC": 63.34
    }
+  },
+  {
+   "t": "2026-12-08T01:30:31.633378+00:00",
+   "v": 88.05,
+   "b": {
+    "S&P 500": 95.82,
+    "DAX": 98.37,
+    "BTC": 63.42
+   }
   }
  ],
  "fees_paid": 4.958782397826069,
@@ -12109,7 +12118,7 @@
   "PUBM": 22.280000686645508,
   "ABNB": 184.25
  },
- "fx": 1.0874292850494385,
+ "fx": 1.0875475406646729,
  "mood": {
   "stocks": [
    "risk-off",
@@ -12129,8 +12138,8 @@
   "PEPE: confidence 44% below 50%",
   "XLM: confidence 40% below 50%",
   "NEAR: confidence 49% below 50%",
-  "INJ: confidence 49% below 50%",
   "BCH: confidence 35% below 50%",
-  "JUP: confidence 40% below 50%"
+  "JUP: confidence 40% below 50%",
+  "INJ: good setup, but no cash left (fully invested)"
  ]
 }
