@@ -6,7 +6,7 @@
    "entry_price": 125.62000274658203,
    "cost_eur": 27.835863034685445,
    "peak": 133.67999267578125,
-   "last_price": 132.57000732421875,
+   "last_price": 132.67999267578125,
    "opened": "2026-11-26T15:00:31.267570+00:00",
    "reasons": [
     "daily scan score 0.79 (charts 0.74, company health 0.86)",
@@ -28,7 +28,7 @@
    "entry_price": 20.25,
    "cost_eur": 8.999989629093733,
    "peak": 23.3799991607666,
-   "last_price": 22.690000534057617,
+   "last_price": 22.770000457763672,
    "opened": "2026-11-27T15:30:31.058258+00:00",
    "reasons": [
     "daily scan score 0.76 (charts 0.76, company health 0.75)",
@@ -50,7 +50,7 @@
    "entry_price": 182.1199951171875,
    "cost_eur": 16.034914425094307,
    "peak": 189.0800018310547,
-   "last_price": 188.64999389648438,
+   "last_price": 188.68499755859375,
    "opened": "2026-12-07T14:30:31.125977+00:00",
    "reasons": [
     "daily scan score 0.79 (charts 0.74, company health 0.86)",
@@ -72,7 +72,7 @@
    "entry_price": 35.17499923706055,
    "cost_eur": 28.023542921452638,
    "peak": 35.17499923706055,
-   "last_price": 34.915000915527344,
+   "last_price": 34.9900016784668,
    "opened": "2026-12-09T14:30:31.260720+00:00",
    "reasons": [
     "daily scan score 0.79 (charts 0.81, company health 0.78)",
@@ -12912,6 +12912,15 @@
     "DAX": 98.59,
     "BTC": 68.72
    }
+  },
+  {
+   "t": "2026-12-09T19:00:30.935601+00:00",
+   "v": 89.03,
+   "b": {
+    "S&P 500": 94.89,
+    "DAX": 98.59,
+    "BTC": 68.34
+   }
   }
  ],
  "fees_paid": 5.1107177902989465,
@@ -12922,12 +12931,12 @@
  },
  "trades_today": 2,
  "live_prices": {
-  "DIS": 132.57000732421875,
-  "PUBM": 22.690000534057617,
-  "ABNB": 188.64999389648438,
-  "CELH": 34.915000915527344
+  "DIS": 132.67999267578125,
+  "PUBM": 22.770000457763672,
+  "ABNB": 188.68499755859375,
+  "CELH": 34.9900016784668
  },
- "fx": 1.0874292850494385,
+ "fx": 1.0856584310531616,
  "mood": {
   "stocks": [
    "cautious",
@@ -12945,18 +12954,18 @@
  "last_skipped": [
   "PEPE: confidence 43% below 50%",
   "NEAR: confidence 36% below 50%",
-  "INJ: confidence 48% below 50%",
-  "XLM: confidence 47% below 50%",
+  "INJ: confidence 35% below 50%",
+  "XLM: confidence 35% below 50%",
   "BCH: confidence 35% below 50%",
-  "XTZ: confidence 47% below 50%",
-  "LSCC: good setup, but no cash left (fully invested)",
+  "XTZ: confidence 34% below 50%",
   "APP: good setup, but no cash left (fully invested)",
-  "MGNI: good setup, but no cash left (fully invested)",
+  "KAS: good setup, but no cash left (fully invested)",
   "V: good setup, but no cash left (fully invested)",
-  "CVNA: good setup, but no cash left (fully invested)",
   "ALGO: good setup, but no cash left (fully invested)",
-  "CROX: good setup, but no cash left (fully invested)",
-  "LLY: good setup, but no cash left (fully invested)",
-  "ELF: good setup, but no cash left (fully invested)"
+  "ELF: good setup, but no cash left (fully invested)",
+  "LSCC: good setup, but no cash left (fully invested)",
+  "LNG: good setup, but no cash left (fully invested)",
+  "MGNI: good setup, but no cash left (fully invested)",
+  "CROX: good setup, but no cash left (fully invested)"
  ]
 }
