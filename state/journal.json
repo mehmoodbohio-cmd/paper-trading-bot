@@ -2423,5 +2423,43 @@
    "move": 0.011860332308484267,
    "right": true
   }
+ },
+ {
+  "id": 105,
+  "time": "2026-12-09T14:30:31.260720+00:00",
+  "ticker": "REGN",
+  "side": "SELL",
+  "price": 1054.489990234375,
+  "eur": 32.82,
+  "fee": 0.082,
+  "confidence": null,
+  "reasons": [
+   "dropped out of today's scan (score 0.00)"
+  ],
+  "check": null
+ },
+ {
+  "id": 106,
+  "time": "2026-12-09T14:30:31.260720+00:00",
+  "ticker": "CELH",
+  "side": "BUY",
+  "price": 35.17499923706055,
+  "eur": 27.95,
+  "fee": 0.07,
+  "confidence": 0.7855904840740495,
+  "reasons": [
+   "daily scan score 0.79 (charts 0.81, company health 0.78)",
+   "uptrend (price above 50-day average, 20-day above 50-day)",
+   "momentum stronger than 80% of the scan (3-month +23%)",
+   "RSI 63",
+   "sales growing +17% a year",
+   "generates cash",
+   "low debt",
+   "short-term: above its 10-hour average and up +2.2% in 2h",
+   "good news: \"LW or CELH: Which Is the Better Value Stock Right Now?\" (better)",
+   "market mood: S&P 500 below its 50-day average",
+   "size 27.95 EUR = 31% of portfolio (confidence x0.79, volatility x1.00)"
+  ],
+  "check": null
  }
 ]
