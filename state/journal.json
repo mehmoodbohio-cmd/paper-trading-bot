@@ -2505,5 +2505,19 @@
    "size 28.06 EUR = 31% of portfolio (confidence x0.78, volatility x1.00)"
   ],
   "check": null
+ },
+ {
+  "id": 109,
+  "time": "2026-12-10T15:30:30.784850+00:00",
+  "ticker": "CELH",
+  "side": "SELL",
+  "price": 34.810001373291016,
+  "eur": 27.87,
+  "fee": 0.07,
+  "confidence": null,
+  "reasons": [
+   "market mood risk-off (S&P 500 below 50-day average and down -1.5% today) and position losing"
+  ],
+  "check": null
  }
 ]
