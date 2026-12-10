@@ -13029,6 +13029,15 @@
     "DAX": 97.77,
     "BTC": 67.77
    }
+  },
+  {
+   "t": "2026-12-10T01:00:30.995304+00:00",
+   "v": 89.85,
+   "b": {
+    "S&P 500": 95.33,
+    "DAX": 97.77,
+    "BTC": 67.23
+   }
   }
  ],
  "fees_paid": 5.1107177902989465,
@@ -13044,7 +13053,7 @@
   "ABNB": 189.52000427246094,
   "CELH": 36.02000045776367
  },
- "fx": 1.0883761644363403,
+ "fx": 1.0884946584701538,
  "mood": {
   "stocks": [
    "cautious",
@@ -13060,13 +13069,13 @@
   ]
  },
  "last_skipped": [
-  "KAS: confidence 43% below 50%",
-  "PEPE: confidence 50% below 50%",
+  "PEPE: confidence 42% below 50%",
   "HBAR: negative news (-0.32)",
   "NEAR: confidence 44% below 50%",
-  "BCH: confidence 43% below 50%",
-  "ALGO: good setup, but no cash left (fully invested)",
+  "BCH: confidence 35% below 50%",
   "INJ: good setup, but no cash left (fully invested)",
-  "JUP: good setup, but no cash left (fully invested)"
+  "JUP: good setup, but no cash left (fully invested)",
+  "ALGO: good setup, but no cash left (fully invested)",
+  "KAS: good setup, but no cash left (fully invested)"
  ]
 }
