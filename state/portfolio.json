@@ -13173,6 +13173,15 @@
     "DAX": 98.59,
     "BTC": 65.46
    }
+  },
+  {
+   "t": "2026-12-10T08:30:31.469863+00:00",
+   "v": 90.09,
+   "b": {
+    "S&P 500": 95.39,
+    "DAX": 98.27,
+    "BTC": 65.21
+   }
   }
  ],
  "fees_paid": 5.1107177902989465,
@@ -13188,7 +13197,7 @@
   "ABNB": 189.52000427246094,
   "CELH": 36.02000045776367
  },
- "fx": 1.0868383646011353,
+ "fx": 1.0854227542877197,
  "mood": {
   "stocks": [
    "cautious",
@@ -13196,11 +13205,11 @@
   ],
   "eu_stocks": [
    "ok",
-   "DAX healthy (+0.8% today)"
+   "DAX healthy (-0.3% today)"
   ],
   "crypto": [
    "risk-off",
-   "BTC below 50-day average and down -4.0% today"
+   "BTC below 50-day average and down -4.4% today"
   ]
  },
  "last_skipped": [
