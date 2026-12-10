@@ -6,7 +6,7 @@
    "entry_price": 20.25,
    "cost_eur": 8.999989629093733,
    "peak": 23.3799991607666,
-   "last_price": 22.795000076293945,
+   "last_price": 22.84000015258789,
    "opened": "2026-11-27T15:30:31.058258+00:00",
    "reasons": [
     "daily scan score 0.76 (charts 0.76, company health 0.75)",
@@ -28,7 +28,7 @@
    "entry_price": 182.1199951171875,
    "cost_eur": 16.034914425094307,
    "peak": 189.52000427246094,
-   "last_price": 186.83999633789062,
+   "last_price": 186.61500549316406,
    "opened": "2026-12-07T14:30:31.125977+00:00",
    "reasons": [
     "daily scan score 0.79 (charts 0.74, company health 0.86)",
@@ -50,7 +50,7 @@
    "entry_price": 122.13500213623047,
    "cost_eur": 28.131148703338773,
    "peak": 122.13500213623047,
-   "last_price": 117.55000305175781,
+   "last_price": 116.36499786376953,
    "opened": "2026-12-10T14:30:31.287934+00:00",
    "reasons": [
     "daily scan score 0.76 (charts 0.77, company health 0.74)",
@@ -13306,6 +13306,15 @@
     "DAX": 97.84,
     "BTC": 64.32
    }
+  },
+  {
+   "t": "2026-12-10T16:00:32.481934+00:00",
+   "v": 87.64,
+   "b": {
+    "S&P 500": 93.66,
+    "DAX": 97.79,
+    "BTC": 63.85
+   }
   }
  ],
  "fees_paid": 5.324749514706965,
@@ -13316,15 +13325,15 @@
  },
  "trades_today": 3,
  "live_prices": {
-  "PUBM": 22.795000076293945,
-  "ABNB": 186.83999633789062,
-  "ELF": 117.55000305175781
+  "PUBM": 22.84000015258789,
+  "ABNB": 186.61500549316406,
+  "ELF": 116.36499786376953
  },
- "fx": 1.0806137323379517,
+ "fx": 1.078515887260437,
  "mood": {
   "stocks": [
    "risk-off",
-   "S&P 500 below 50-day average and down -1.5% today"
+   "S&P 500 below 50-day average and down -1.8% today"
   ],
   "eu_stocks": [
    "ok",
@@ -13332,7 +13341,7 @@
   ],
   "crypto": [
    "risk-off",
-   "BTC below 50-day average and down -5.7% today"
+   "BTC below 50-day average and down -6.4% today"
   ]
  },
  "last_skipped": [
