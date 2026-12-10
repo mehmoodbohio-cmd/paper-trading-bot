@@ -2519,5 +2519,19 @@
    "market mood risk-off (S&P 500 below 50-day average and down -1.5% today) and position losing"
   ],
   "check": null
+ },
+ {
+  "id": 110,
+  "time": "2026-12-10T20:31:00.956939+00:00",
+  "ticker": "ELF",
+  "side": "SELL",
+  "price": 113.25,
+  "eur": 26.18,
+  "fee": 0.065,
+  "confidence": null,
+  "reasons": [
+   "trend broke: short-term: falling (-0.7% in 2h), below 10-hour average, and below its 20-day average"
+  ],
+  "check": null
  }
 ]
