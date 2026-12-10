@@ -6,7 +6,7 @@
    "entry_price": 20.25,
    "cost_eur": 8.999989629093733,
    "peak": 23.3799991607666,
-   "last_price": 22.875,
+   "last_price": 22.8700008392334,
    "opened": "2026-11-27T15:30:31.058258+00:00",
    "reasons": [
     "daily scan score 0.76 (charts 0.76, company health 0.75)",
@@ -28,7 +28,7 @@
    "entry_price": 182.1199951171875,
    "cost_eur": 16.034914425094307,
    "peak": 189.52000427246094,
-   "last_price": 183.75999450683594,
+   "last_price": 184.1649932861328,
    "opened": "2026-12-07T14:30:31.125977+00:00",
    "reasons": [
     "daily scan score 0.79 (charts 0.74, company health 0.86)",
@@ -13383,6 +13383,15 @@
     "DAX": 97.18,
     "BTC": 64.19
    }
+  },
+  {
+   "t": "2026-12-10T21:00:31.307718+00:00",
+   "v": 86.76,
+   "b": {
+    "S&P 500": 92.57,
+    "DAX": 97.18,
+    "BTC": 63.9
+   }
   }
  ],
  "fees_paid": 5.390200305261457,
@@ -13393,14 +13402,14 @@
  },
  "trades_today": 4,
  "live_prices": {
-  "PUBM": 22.875,
-  "ABNB": 183.75999450683594
+  "PUBM": 22.8700008392334,
+  "ABNB": 184.1649932861328
  },
- "fx": 1.076774001121521,
+ "fx": 1.0759629011154175,
  "mood": {
   "stocks": [
    "risk-off",
-   "S&P 500 below 50-day average and down -2.6% today"
+   "S&P 500 below 50-day average and down -2.9% today"
   ],
   "eu_stocks": [
    "risk-off",
@@ -13408,24 +13417,17 @@
   ],
   "crypto": [
    "risk-off",
-   "BTC below 50-day average and down -5.9% today"
+   "BTC below 50-day average and down -6.3% today"
   ]
  },
  "last_skipped": [
-  "LSCC: market mood risk-off",
-  "APP: market mood risk-off",
-  "MGNI: market mood risk-off",
-  "CELH: market mood risk-off",
-  "TDG: market mood risk-off",
-  "CVNA: market mood risk-off",
-  "ELF: market mood risk-off",
-  "PANW: market mood risk-off",
-  "V: market mood risk-off",
-  "RTX: market mood risk-off",
-  "LLY: market mood risk-off",
   "ALGO: market mood risk-off",
   "KAS: market mood risk-off",
   "PEPE: market mood risk-off",
-  "HBAR: market mood risk-off"
+  "HBAR: market mood risk-off",
+  "NEAR: market mood risk-off",
+  "INJ: market mood risk-off",
+  "BCH: market mood risk-off",
+  "JUP: market mood risk-off"
  ]
 }
