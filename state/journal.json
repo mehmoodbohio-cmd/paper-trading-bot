@@ -2436,7 +2436,12 @@
   "reasons": [
    "dropped out of today's scan (score 0.00)"
   ],
-  "check": null
+  "check": {
+   "time": "2026-12-10T23:00:30.875431+00:00",
+   "price": 1035.6300048828125,
+   "move": -0.017885409559336485,
+   "right": true
+  }
  },
  {
   "id": 106,
