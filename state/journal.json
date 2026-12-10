@@ -2460,6 +2460,50 @@
    "market mood: S&P 500 below its 50-day average",
    "size 27.95 EUR = 31% of portfolio (confidence x0.79, volatility x1.00)"
   ],
+  "check": {
+   "time": "2026-12-10T14:30:31.287934+00:00",
+   "price": 35.90999984741211,
+   "move": 0.020895540193136997,
+   "right": true
+  }
+ },
+ {
+  "id": 107,
+  "time": "2026-12-10T14:30:31.287934+00:00",
+  "ticker": "DIS",
+  "side": "SELL",
+  "price": 132.4600067138672,
+  "eur": 29.68,
+  "fee": 0.074,
+  "confidence": null,
+  "reasons": [
+   "dropped out of today's scan (score 0.00)"
+  ],
+  "check": null
+ },
+ {
+  "id": 108,
+  "time": "2026-12-10T14:30:31.287934+00:00",
+  "ticker": "ELF",
+  "side": "BUY",
+  "price": 122.13500213623047,
+  "eur": 28.06,
+  "fee": 0.07,
+  "confidence": 0.7816726575162849,
+  "reasons": [
+   "daily scan score 0.76 (charts 0.77, company health 0.74)",
+   "uptrend (price above 50-day average, 20-day above 50-day)",
+   "momentum stronger than 93% of the scan (3-month +28%)",
+   "RSI 60",
+   "sales growing +51% a year",
+   "profits growing +900%",
+   "generates cash",
+   "short-term: above its 10-hour average and up +1.4% in 2h",
+   "good news: \"The Best Stocks to Invest $500 In Right Now\" (best)",
+   "risks: expensive for its growth (PEG 2.6); trades above analyst targets (+7%)",
+   "market mood: S&P 500 below its 50-day average",
+   "size 28.06 EUR = 31% of portfolio (confidence x0.78, volatility x1.00)"
+  ],
   "check": null
  }
 ]
