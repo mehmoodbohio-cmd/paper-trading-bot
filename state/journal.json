@@ -2649,5 +2649,58 @@
    "size 25.80 EUR = 30% of portfolio (confidence x0.80, volatility x1.00)"
   ],
   "check": null
+ },
+ {
+  "id": 116,
+  "time": "2026-12-11T15:00:31.193827+00:00",
+  "ticker": "ALGO-USD",
+  "side": "SELL",
+  "price": 0.09811999648809433,
+  "eur": 14.48,
+  "fee": 0.036,
+  "confidence": null,
+  "reasons": [
+   "market mood risk-off (BTC below 50-day average and down -2.6% today) and position losing"
+  ],
+  "check": null
+ },
+ {
+  "id": 117,
+  "time": "2026-12-11T15:00:31.193827+00:00",
+  "ticker": "XTZ-USD",
+  "side": "SELL",
+  "price": 0.18619999289512634,
+  "eur": 18.6,
+  "fee": 0.047,
+  "confidence": null,
+  "reasons": [
+   "trend broke: short-term: falling (-2.3% in 2h), below 10-hour average, and below its 20-day average"
+  ],
+  "check": null
+ },
+ {
+  "id": 118,
+  "time": "2026-12-11T15:00:31.193827+00:00",
+  "ticker": "MGNI",
+  "side": "BUY",
+  "price": 31.2450008392334,
+  "eur": 26.69,
+  "fee": 0.067,
+  "confidence": 0.7828017857089079,
+  "reasons": [
+   "daily scan score 0.77 (charts 0.75, company health 0.81)",
+   "uptrend (price above 50-day average, 20-day above 50-day)",
+   "momentum stronger than 95% of the scan (3-month +30%)",
+   "RSI 70",
+   "sales growing +14% a year",
+   "profits growing +77%",
+   "keeps 24% of sales as profit",
+   "short-term: above its 10-hour average and up +0.5% in 2h",
+   "good news: \"Claude Predicted Magnite (MGNI) Would Gain 37%. It Returned Twice That\" (gain)",
+   "risks: trades above analyst targets (+6%)",
+   "market mood: S&P 500 below its 50-day average",
+   "size 26.69 EUR = 31% of portfolio (confidence x0.78, volatility x1.00)"
+  ],
+  "check": null
  }
 ]
