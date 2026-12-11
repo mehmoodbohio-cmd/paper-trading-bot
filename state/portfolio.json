@@ -50,7 +50,7 @@
    "entry_price": 0.1008400022983551,
    "cost_eur": 14.90805871776312,
    "peak": 0.1008400022983551,
-   "last_price": 0.0968099981546402,
+   "last_price": 0.0963200032711029,
    "opened": "2026-12-11T07:30:30.874452+00:00",
    "reasons": [
     "daily scan score 0.67 (charts 0.67)",
@@ -67,7 +67,7 @@
    "entry_price": 0.024654535576701164,
    "cost_eur": 19.52135807566763,
    "peak": 0.02465471625328064,
-   "last_price": 0.024214522913098335,
+   "last_price": 0.024454614147543907,
    "opened": "2026-12-11T07:30:30.874452+00:00",
    "reasons": [
     "daily scan score 0.41 (charts 0.41)",
@@ -84,8 +84,8 @@
    "units": 107.77319925488314,
    "entry_price": 0.19099999964237213,
    "cost_eur": 19.04303204773618,
-   "peak": 0.19099999964237213,
-   "last_price": 0.1906999945640564,
+   "peak": 0.19169999659061432,
+   "last_price": 0.19169999659061432,
    "opened": "2026-12-11T09:00:31.039835+00:00",
    "reasons": [
     "daily scan score 0.37 (charts 0.37)",
@@ -13688,6 +13688,15 @@
     "DAX": 94.66,
     "BTC": 62.99
    }
+  },
+  {
+   "t": "2026-12-11T10:00:31.109965+00:00",
+   "v": 85.51,
+   "b": {
+    "S&P 500": 92.59,
+    "DAX": 94.52,
+    "BTC": 63.32
+   }
   }
  ],
  "fees_paid": 5.5235480579825715,
@@ -13700,11 +13709,11 @@
  "live_prices": {
   "PUBM": 22.860000610351562,
   "ABNB": 184.07000732421875,
-  "ALGO-USD": 0.0968099981546402,
-  "KAS-USD": 0.024214522913098335,
-  "XTZ-USD": 0.1906999945640564
+  "ALGO-USD": 0.0963200032711029,
+  "KAS-USD": 0.024454614147543907,
+  "XTZ-USD": 0.19169999659061432
  },
- "fx": 1.0831888914108276,
+ "fx": 1.0840108394622803,
  "mood": {
   "stocks": [
    "risk-off",
@@ -13712,7 +13721,7 @@
   ],
   "eu_stocks": [
    "risk-off",
-   "DAX below 50-day average and down -2.6% today"
+   "DAX below 50-day average and down -2.7% today"
   ],
   "crypto": [
    "cautious",
@@ -13720,8 +13729,9 @@
   ]
  },
  "last_skipped": [
+  "PEPE: confidence 43% below 50%",
   "NEAR: confidence 42% below 50%",
-  "BCH: confidence 41% below 50%",
+  "BCH: confidence 33% below 50%",
   "JUP: confidence 42% below 50%",
   "AAVE: confidence 41% below 50%"
  ]
