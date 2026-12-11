@@ -2579,5 +2579,26 @@
    "size 19.47 EUR = 22% of portfolio (confidence x0.58, volatility x0.97)"
   ],
   "check": null
+ },
+ {
+  "id": 113,
+  "time": "2026-12-11T09:00:31.039835+00:00",
+  "ticker": "XTZ-USD",
+  "side": "BUY",
+  "price": 0.19099999964237213,
+  "eur": 19.0,
+  "fee": 0.047,
+  "confidence": 0.5542857142857143,
+  "reasons": [
+   "daily scan score 0.37 (charts 0.37)",
+   "downtrend (below its moving averages)",
+   "momentum stronger than 78% of the scan (3-month -41%)",
+   "RSI 36",
+   "short-term: above its 10-hour average and up +0.7% in 2h",
+   "news: nothing important (+0.00)",
+   "market mood: BTC below its 50-day average",
+   "size 19.00 EUR = 22% of portfolio (confidence x0.55, volatility x1.00)"
+  ],
+  "check": null
  }
 ]
