@@ -13941,6 +13941,15 @@
     "DAX": 97.18,
     "BTC": 63.27
    }
+  },
+  {
+   "t": "2026-12-11T23:30:30.974994+00:00",
+   "v": 85.54,
+   "b": {
+    "S&P 500": 92.82,
+    "DAX": 97.18,
+    "BTC": 63.38
+   }
   }
  ],
  "fees_paid": 5.785658698279953,
@@ -13973,10 +13982,10 @@
  },
  "last_skipped": [
   "LTC: negative news (-0.32)",
+  "PEPE: good setup, but no cash left (fully invested)",
   "XLM: good setup, but no cash left (fully invested)",
   "JUP: good setup, but no cash left (fully invested)",
   "BCH: good setup, but no cash left (fully invested)",
-  "INJ: good setup, but no cash left (fully invested)",
-  "PEPE: good setup, but no cash left (fully invested)"
+  "INJ: good setup, but no cash left (fully invested)"
  ]
 }
