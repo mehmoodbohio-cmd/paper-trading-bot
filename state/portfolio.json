@@ -1,5 +1,5 @@
 {
- "cash": 6.633986250906581,
+ "cash": 25.863738523379972,
  "positions": {
   "PUBM": {
    "units": 0.4853153423404534,
@@ -50,7 +50,7 @@
    "entry_price": 0.1008400022983551,
    "cost_eur": 14.90805871776312,
    "peak": 0.1008400022983551,
-   "last_price": 0.09737999737262726,
+   "last_price": 0.09672000259160995,
    "opened": "2026-12-11T07:30:30.874452+00:00",
    "reasons": [
     "daily scan score 0.67 (charts 0.67)",
@@ -62,30 +62,12 @@
     "size 14.87 EUR = 17% of portfolio (confidence x0.75, volatility x0.58)"
    ]
   },
-  "KAS-USD": {
-   "units": 852.6624864437096,
-   "entry_price": 0.024654535576701164,
-   "cost_eur": 19.52135807566763,
-   "peak": 0.024743577465415,
-   "last_price": 0.024603834375739098,
-   "opened": "2026-12-11T07:30:30.874452+00:00",
-   "reasons": [
-    "daily scan score 0.41 (charts 0.41)",
-    "downtrend (below its moving averages)",
-    "momentum stronger than 84% of the scan (3-month -41%)",
-    "RSI 42",
-    "short-term: above its 10-hour average and up +1.3% in 2h",
-    "news: nothing important (-0.00)",
-    "market mood: BTC below its 50-day average",
-    "size 19.47 EUR = 22% of portfolio (confidence x0.58, volatility x0.97)"
-   ]
-  },
   "XTZ-USD": {
    "units": 107.77319925488314,
    "entry_price": 0.19099999964237213,
    "cost_eur": 19.04303204773618,
    "peak": 0.19200000166893005,
-   "last_price": 0.19050000607967377,
+   "last_price": 0.18979999423027039,
    "opened": "2026-12-11T09:00:31.039835+00:00",
    "reasons": [
     "daily scan score 0.37 (charts 0.37)",
@@ -132,7 +114,8 @@
   "APP": "2026-12-03T15:30:31.150086+00:00",
   "JUP29210-USD": "2026-11-27T15:30:31.058258+00:00",
   "ALGO-USD": "2026-12-07T14:30:31.125977+00:00",
-  "CELH": "2026-12-10T15:30:30.784850+00:00"
+  "CELH": "2026-12-10T15:30:30.784850+00:00",
+  "KAS-USD": "2026-12-11T14:00:31.608869+00:00"
  },
  "history": [
   {
@@ -13769,23 +13752,31 @@
     "DAX": 95.59,
     "BTC": 63.23
    }
+  },
+  {
+   "t": "2026-12-11T14:00:31.608869+00:00",
+   "v": 85.55,
+   "b": {
+    "S&P 500": 92.59,
+    "DAX": 95.45,
+    "BTC": 62.89
+   }
   }
  ],
- "fees_paid": 5.5235480579825715,
+ "fees_paid": 5.571742925833382,
  "benchmarks_start": {
   "SPY": 759.8099975585938,
   "^GDAXI": 26347.44921875,
   "BTC-USD": 73947.7578125
  },
- "trades_today": 3,
+ "trades_today": 4,
  "live_prices": {
   "PUBM": 22.860000610351562,
   "ABNB": 184.07000732421875,
-  "ALGO-USD": 0.09737999737262726,
-  "KAS-USD": 0.024603834375739098,
-  "XTZ-USD": 0.19050000607967377
+  "ALGO-USD": 0.09672000259160995,
+  "XTZ-USD": 0.18979999423027039
  },
- "fx": 1.0818997621536255,
+ "fx": 1.080964207649231,
  "mood": {
   "stocks": [
    "risk-off",
@@ -13793,7 +13784,7 @@
   ],
   "eu_stocks": [
    "risk-off",
-   "DAX below 50-day average and down -1.6% today"
+   "DAX below 50-day average and down -1.8% today"
   ],
   "crypto": [
    "cautious",
@@ -13802,6 +13793,9 @@
  },
  "last_skipped": [
   "PEPE: confidence 43% below 50%",
-  "BCH: confidence 46% below 50%"
+  "NEAR: confidence 34% below 50%",
+  "BCH: confidence 33% below 50%",
+  "JUP: confidence 35% below 50%",
+  "AAVE: confidence 46% below 50%"
  ]
 }

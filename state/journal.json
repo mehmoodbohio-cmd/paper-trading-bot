@@ -2600,5 +2600,19 @@
    "size 19.00 EUR = 22% of portfolio (confidence x0.55, volatility x1.00)"
   ],
   "check": null
+ },
+ {
+  "id": 114,
+  "time": "2026-12-11T14:00:31.608869+00:00",
+  "ticker": "KAS-USD",
+  "side": "SELL",
+  "price": 0.024439647793769836,
+  "eur": 19.28,
+  "fee": 0.048,
+  "confidence": null,
+  "reasons": [
+   "trend broke: short-term: falling (-1.1% in 2h), below 10-hour average, and below its 20-day average"
+  ],
+  "check": null
  }
 ]
