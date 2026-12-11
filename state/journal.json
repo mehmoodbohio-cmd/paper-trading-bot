@@ -2484,7 +2484,12 @@
   "reasons": [
    "dropped out of today's scan (score 0.00)"
   ],
-  "check": null
+  "check": {
+   "time": "2026-12-11T14:30:31.494439+00:00",
+   "price": 132.44000244140625,
+   "move": -0.00015102122487542502,
+   "right": true
+  }
  },
  {
   "id": 108,
@@ -2509,7 +2514,12 @@
    "market mood: S&P 500 below its 50-day average",
    "size 28.06 EUR = 31% of portfolio (confidence x0.78, volatility x1.00)"
   ],
-  "check": null
+  "check": {
+   "time": "2026-12-11T14:30:31.494439+00:00",
+   "price": 115.59989929199219,
+   "move": -0.05350720702447742,
+   "right": false
+  }
  },
  {
   "id": 109,
@@ -2612,6 +2622,31 @@
   "confidence": null,
   "reasons": [
    "trend broke: short-term: falling (-1.1% in 2h), below 10-hour average, and below its 20-day average"
+  ],
+  "check": null
+ },
+ {
+  "id": 115,
+  "time": "2026-12-11T14:30:31.494439+00:00",
+  "ticker": "APP",
+  "side": "BUY",
+  "price": 451.0,
+  "eur": 25.8,
+  "fee": 0.064,
+  "confidence": 0.8042230112184757,
+  "reasons": [
+   "daily scan score 0.81 (charts 0.77, company health 0.88)",
+   "uptrend (price above 50-day average, 20-day above 50-day)",
+   "momentum stronger than 83% of the scan (3-month +34%)",
+   "RSI 65",
+   "sales growing +56% a year",
+   "profits growing +76%",
+   "keeps 66% of sales as profit",
+   "short-term: above its 10-hour average and up +2.8% in 2h",
+   "good news: \"AppLovin joins Wedbush's Best Ideas list on sustained consumer growth prospects\" (best)",
+   "risks: trades above analyst targets (+6%)",
+   "market mood: S&P 500 below its 50-day average",
+   "size 25.80 EUR = 30% of portfolio (confidence x0.80, volatility x1.00)"
   ],
   "check": null
  }
