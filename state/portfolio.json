@@ -91,8 +91,8 @@
   }
  },
  "started": "2026-11-12T00:54:13.766037+00:00",
- "day": "2026-12-11",
- "day_start_value": 86.72919812064808,
+ "day": "2026-12-12",
+ "day_start_value": 85.54048580155414,
  "last_scan": null,
  "last_summary": "2026-12-11",
  "last_gems": "2026-W50",
@@ -13932,6 +13932,15 @@
     "DAX": 96.08,
     "BTC": 63.28
    }
+  },
+  {
+   "t": "2026-12-11T23:00:31.343652+00:00",
+   "v": 85.54,
+   "b": {
+    "S&P 500": 92.82,
+    "DAX": 97.18,
+    "BTC": 63.27
+   }
   }
  ],
  "fees_paid": 5.785658698279953,
@@ -13940,7 +13949,7 @@
   "^GDAXI": 26347.44921875,
   "BTC-USD": 73947.7578125
  },
- "trades_today": 8,
+ "trades_today": 0,
  "live_prices": {
   "PUBM": 22.780000686645508,
   "ABNB": 189.58999633789062,
@@ -13955,7 +13964,7 @@
   ],
   "eu_stocks": [
    "risk-off",
-   "DAX below 50-day average and down -1.1% today"
+   "DAX below 50-day average and down -1.4% today"
   ],
   "crypto": [
    "cautious",
@@ -13963,10 +13972,11 @@
   ]
  },
  "last_skipped": [
-  "PEPE: confidence 43% below 50%",
-  "NEAR: good setup, but no cash left (fully invested)",
+  "LTC: negative news (-0.32)",
+  "XLM: good setup, but no cash left (fully invested)",
   "JUP: good setup, but no cash left (fully invested)",
-  "AAVE: good setup, but no cash left (fully invested)",
-  "BCH: good setup, but no cash left (fully invested)"
+  "BCH: good setup, but no cash left (fully invested)",
+  "INJ: good setup, but no cash left (fully invested)",
+  "PEPE: good setup, but no cash left (fully invested)"
  ]
 }
