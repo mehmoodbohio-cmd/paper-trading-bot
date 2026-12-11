@@ -2538,5 +2538,46 @@
    "trend broke: short-term: falling (-0.7% in 2h), below 10-hour average, and below its 20-day average"
   ],
   "check": null
+ },
+ {
+  "id": 111,
+  "time": "2026-12-11T07:30:30.874452+00:00",
+  "ticker": "ALGO-USD",
+  "side": "BUY",
+  "price": 0.1008400022983551,
+  "eur": 14.87,
+  "fee": 0.037,
+  "confidence": 0.7460261360402449,
+  "reasons": [
+   "daily scan score 0.67 (charts 0.67)",
+   "momentum stronger than 98% of the scan (3-month -24%)",
+   "RSI 52",
+   "short-term: above its 10-hour average and up +0.3% in 2h",
+   "good news: \"Quantum-Resistant Narrative Gains Ground as Bitcoin Price Nears a 3-Year Low\" (gains)",
+   "market mood: BTC below its 50-day average",
+   "size 14.87 EUR = 17% of portfolio (confidence x0.75, volatility x0.58)"
+  ],
+  "check": null
+ },
+ {
+  "id": 112,
+  "time": "2026-12-11T07:30:30.874452+00:00",
+  "ticker": "KAS-USD",
+  "side": "BUY",
+  "price": 0.024654535576701164,
+  "eur": 19.47,
+  "fee": 0.049,
+  "confidence": 0.5773078014884819,
+  "reasons": [
+   "daily scan score 0.41 (charts 0.41)",
+   "downtrend (below its moving averages)",
+   "momentum stronger than 84% of the scan (3-month -41%)",
+   "RSI 42",
+   "short-term: above its 10-hour average and up +1.3% in 2h",
+   "news: nothing important (-0.00)",
+   "market mood: BTC below its 50-day average",
+   "size 19.47 EUR = 22% of portfolio (confidence x0.58, volatility x0.97)"
+  ],
+  "check": null
  }
 ]
