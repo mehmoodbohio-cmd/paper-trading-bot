@@ -2673,7 +2673,12 @@
    "market mood: S&P 500 below its 50-day average",
    "size 25.80 EUR = 30% of portfolio (confidence x0.80, volatility x1.00)"
   ],
-  "check": null
+  "check": {
+   "time": "2026-12-12T15:00:31.182134+00:00",
+   "price": 448.3299865722656,
+   "move": -0.005920207156838941,
+   "right": false
+  }
  },
  {
   "id": 116,
