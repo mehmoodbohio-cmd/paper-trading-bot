@@ -94,7 +94,7 @@
  "day": "2026-12-12",
  "day_start_value": 85.54048580155414,
  "last_scan": null,
- "last_summary": "2026-12-11",
+ "last_summary": "2026-12-12",
  "last_gems": "2026-W50",
  "recent_sells": {
   "ADI": "2026-11-13T15:00:31.277926+00:00",
@@ -14346,6 +14346,15 @@
     "DAX": 96.08,
     "BTC": 64.55
    }
+  },
+  {
+   "t": "2026-12-12T20:00:30.883134+00:00",
+   "v": 85.75,
+   "b": {
+    "S&P 500": 92.82,
+    "DAX": 96.08,
+    "BTC": 64.59
+   }
   }
  ],
  "fees_paid": 5.785658698279953,
@@ -14377,13 +14386,13 @@
   ]
  },
  "last_skipped": [
-  "PEPE: confidence 42% below 50%",
+  "PEPE: confidence 50% below 50%",
   "XLM: confidence 37% below 50%",
-  "BCH: confidence 47% below 50%",
   "LTC: negative news (-0.32)",
-  "INJ: confidence 34% below 50%",
-  "KAS: confidence 42% below 50%",
+  "KAS: confidence 34% below 50%",
   "ALGO: good setup, but no cash left (fully invested)",
-  "JUP: good setup, but no cash left (fully invested)"
+  "JUP: good setup, but no cash left (fully invested)",
+  "BCH: good setup, but no cash left (fully invested)",
+  "INJ: good setup, but no cash left (fully invested)"
  ]
 }
