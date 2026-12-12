@@ -2692,7 +2692,12 @@
   "reasons": [
    "market mood risk-off (BTC below 50-day average and down -2.6% today) and position losing"
   ],
-  "check": null
+  "check": {
+   "time": "2026-12-12T15:30:31.293592+00:00",
+   "price": 0.09708999842405319,
+   "move": -0.010497330828646234,
+   "right": true
+  }
  },
  {
   "id": 117,
@@ -2731,6 +2736,11 @@
    "market mood: S&P 500 below its 50-day average",
    "size 26.69 EUR = 31% of portfolio (confidence x0.78, volatility x1.00)"
   ],
-  "check": null
+  "check": {
+   "time": "2026-12-12T15:30:31.293592+00:00",
+   "price": 31.149999618530273,
+   "move": -0.003040525464919619,
+   "right": false
+  }
  }
 ]
