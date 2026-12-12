@@ -2577,7 +2577,12 @@
    "market mood: BTC below its 50-day average",
    "size 14.87 EUR = 17% of portfolio (confidence x0.75, volatility x0.58)"
   ],
-  "check": null
+  "check": {
+   "time": "2026-12-12T07:30:30.944352+00:00",
+   "price": 0.09912999719381332,
+   "move": -0.016957606758897015,
+   "right": false
+  }
  },
  {
   "id": 112,
@@ -2598,7 +2603,12 @@
    "market mood: BTC below its 50-day average",
    "size 19.47 EUR = 22% of portfolio (confidence x0.58, volatility x0.97)"
   ],
-  "check": null
+  "check": {
+   "time": "2026-12-12T07:30:30.944352+00:00",
+   "price": 0.02358458749949932,
+   "move": -0.04339761638880579,
+   "right": false
+  }
  },
  {
   "id": 113,
