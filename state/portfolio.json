@@ -14004,6 +14004,15 @@
     "DAX": 97.18,
     "BTC": 64.27
    }
+  },
+  {
+   "t": "2026-12-12T02:30:31.205615+00:00",
+   "v": 85.75,
+   "b": {
+    "S&P 500": 92.82,
+    "DAX": 96.08,
+    "BTC": 64.08
+   }
   }
  ],
  "fees_paid": 5.785658698279953,
@@ -14022,12 +14031,12 @@
  "fx": 1.0761945247650146,
  "mood": {
   "stocks": [
-   "risk-off",
-   "S&P 500 below 50-day average and down -2.9% today"
+   "cautious",
+   "S&P 500 below its 50-day average"
   ],
   "eu_stocks": [
    "risk-off",
-   "DAX below 50-day average and down -1.4% today"
+   "DAX below 50-day average and down -1.1% today"
   ],
   "crypto": [
    "cautious",
@@ -14035,11 +14044,12 @@
   ]
  },
  "last_skipped": [
-  "PEPE: confidence 42% below 50%",
-  "XLM: confidence 50% below 50%",
+  "XLM: confidence 37% below 50%",
   "BCH: confidence 35% below 50%",
   "LTC: negative news (-0.32)",
   "JUP: confidence 47% below 50%",
-  "INJ: good setup, but no cash left (fully invested)"
+  "KAS: confidence 34% below 50%",
+  "INJ: good setup, but no cash left (fully invested)",
+  "PEPE: good setup, but no cash left (fully invested)"
  ]
 }
