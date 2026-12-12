@@ -2643,7 +2643,12 @@
   "reasons": [
    "trend broke: short-term: falling (-1.1% in 2h), below 10-hour average, and below its 20-day average"
   ],
-  "check": null
+  "check": {
+   "time": "2026-12-12T14:30:30.810897+00:00",
+   "price": 0.023253222927451134,
+   "move": -0.04854508855160944,
+   "right": true
+  }
  },
  {
   "id": 115,
