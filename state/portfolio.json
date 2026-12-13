@@ -14445,6 +14445,15 @@
     "DAX": 96.08,
     "BTC": 64.51
    }
+  },
+  {
+   "t": "2026-12-13T01:00:31.074882+00:00",
+   "v": 85.75,
+   "b": {
+    "S&P 500": 92.82,
+    "DAX": 96.08,
+    "BTC": 64.5
+   }
   }
  ],
  "fees_paid": 5.785658698279953,
@@ -14480,9 +14489,9 @@
   "QNT: confidence 49% below 50%",
   "JUP: confidence 49% below 50%",
   "BCH: confidence 47% below 50%",
-  "AAVE: confidence 46% below 50%",
   "XLM: good setup, but no cash left (fully invested)",
   "ALGO: good setup, but no cash left (fully invested)",
+  "AAVE: good setup, but no cash left (fully invested)",
   "PEPE: good setup, but no cash left (fully invested)"
  ]
 }
