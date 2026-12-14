@@ -95,7 +95,7 @@
  "day_start_value": 85.49769815243921,
  "last_scan": null,
  "last_summary": "2026-12-13",
- "last_gems": "2026-W50",
+ "last_gems": "2026-W51",
  "recent_sells": {
   "ADI": "2026-11-13T15:00:31.277926+00:00",
   "RRC": "2026-11-13T17:00:31.503713+00:00",
@@ -15030,6 +15030,15 @@
     "DAX": 96.08,
     "BTC": 64.19
    }
+  },
+  {
+   "t": "2026-12-14T07:00:31.282580+00:00",
+   "v": 85.58,
+   "b": {
+    "S&P 500": 92.82,
+    "DAX": 96.08,
+    "BTC": 64.08
+   }
   }
  ],
  "fees_paid": 5.785658698279953,
@@ -15045,7 +15054,7 @@
   "APP": 448.3299865722656,
   "MGNI": 31.149999618530273
  },
- "fx": 1.078283429145813,
+ "fx": 1.078515887260437,
  "mood": {
   "stocks": [
    "cautious",
@@ -15061,13 +15070,13 @@
   ]
  },
  "last_skipped": [
+  "PEPE: confidence 43% below 50%",
   "LTC: negative news (-0.32)",
   "XLM: confidence 38% below 50%",
   "QNT: confidence 36% below 50%",
   "JUP: confidence 49% below 50%",
-  "BCH: confidence 34% below 50%",
+  "BCH: confidence 47% below 50%",
   "KAS: confidence 34% below 50%",
-  "ALGO: good setup, but no cash left (fully invested)",
-  "PEPE: good setup, but no cash left (fully invested)"
+  "ALGO: good setup, but no cash left (fully invested)"
  ]
 }
