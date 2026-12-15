@@ -91,8 +91,8 @@
   }
  },
  "started": "2026-11-12T00:54:13.766037+00:00",
- "day": "2026-12-15",
- "day_start_value": 83.81831065972378,
+ "day": "2026-12-16",
+ "day_start_value": 82.93718888698893,
  "last_scan": null,
  "last_summary": "2026-12-15",
  "last_gems": "2026-W51",
@@ -15822,6 +15822,15 @@
     "DAX": 95.42,
     "BTC": 61.2
    }
+  },
+  {
+   "t": "2026-12-15T23:00:31.547908+00:00",
+   "v": 82.94,
+   "b": {
+    "S&P 500": 90.62,
+    "DAX": 96.25,
+    "BTC": 60.8
+   }
   }
  ],
  "fees_paid": 5.785658698279953,
@@ -15848,18 +15857,18 @@
    "DAX below its 50-day average"
   ],
   "crypto": [
-   "cautious",
-   "BTC below its 50-day average"
+   "risk-off",
+   "BTC below 50-day average and down -1.6% today"
   ]
  },
  "last_skipped": [
-  "JUP: confidence 36% below 50%",
-  "BCH: confidence 47% below 50%",
-  "KAS: confidence 34% below 50%",
-  "AAVE: confidence 34% below 50%",
-  "XLM: confidence 33% below 50%",
-  "ALGO: good setup, but no cash left (fully invested)",
-  "PEPE: good setup, but no cash left (fully invested)",
-  "LTC: good setup, but no cash left (fully invested)"
+  "ALGO: market mood risk-off",
+  "LTC: market mood risk-off",
+  "PEPE: market mood risk-off",
+  "QNT: market mood risk-off",
+  "TRX: market mood risk-off",
+  "JUP: market mood risk-off",
+  "BCH: market mood risk-off",
+  "AAVE: market mood risk-off"
  ]
 }
