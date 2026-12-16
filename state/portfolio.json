@@ -6,7 +6,7 @@
    "entry_price": 20.25,
    "cost_eur": 8.999989629093733,
    "peak": 23.3799991607666,
-   "last_price": 22.334999084472656,
+   "last_price": 22.325000762939453,
    "opened": "2026-11-27T15:30:31.058258+00:00",
    "reasons": [
     "daily scan score 0.76 (charts 0.76, company health 0.75)",
@@ -28,7 +28,7 @@
    "entry_price": 451.0,
    "cost_eur": 25.863738523379975,
    "peak": 453.9700012207031,
-   "last_price": 442.8999938964844,
+   "last_price": 444.92498779296875,
    "opened": "2026-12-11T14:30:31.494439+00:00",
    "reasons": [
     "daily scan score 0.81 (charts 0.77, company health 0.88)",
@@ -50,7 +50,7 @@
    "entry_price": 31.2450008392334,
    "cost_eur": 26.754208841792003,
    "peak": 31.56999969482422,
-   "last_price": 31.0,
+   "last_price": 30.989999771118164,
    "opened": "2026-12-11T15:00:31.193827+00:00",
    "reasons": [
     "daily scan score 0.77 (charts 0.75, company health 0.81)",
@@ -72,7 +72,7 @@
    "entry_price": 1004.27001953125,
    "cost_eur": 20.2120528587493,
    "peak": 1029.635009765625,
-   "last_price": 1029.3900146484375,
+   "last_price": 1026.5999755859375,
    "opened": "2026-12-16T14:30:31.617735+00:00",
    "reasons": [
     "daily scan score 0.82 (charts 0.80, company health 0.85)",
@@ -16218,6 +16218,15 @@
     "DAX": 94.22,
     "BTC": 58.61
    }
+  },
+  {
+   "t": "2026-12-16T19:30:30.762734+00:00",
+   "v": 85.28,
+   "b": {
+    "S&P 500": 91.77,
+    "DAX": 94.22,
+    "BTC": 58.84
+   }
   }
  ],
  "fees_paid": 5.875767541526667,
@@ -16228,12 +16237,12 @@
  },
  "trades_today": 2,
  "live_prices": {
-  "PUBM": 22.334999084472656,
-  "APP": 442.8999938964844,
-  "MGNI": 31.0,
-  "REGN": 1029.3900146484375
+  "PUBM": 22.325000762939453,
+  "APP": 444.92498779296875,
+  "MGNI": 30.989999771118164,
+  "REGN": 1026.5999755859375
  },
- "fx": 1.0665528774261475,
+ "fx": 1.0667804479599,
  "mood": {
   "stocks": [
    "cautious",
@@ -16245,7 +16254,7 @@
   ],
   "crypto": [
    "risk-off",
-   "BTC below 50-day average and down -2.0% today"
+   "BTC below 50-day average and down -1.6% today"
   ]
  },
  "last_skipped": [
@@ -16261,8 +16270,8 @@
   "CVNA: good setup, but no cash left (fully invested)",
   "SHOP: good setup, but no cash left (fully invested)",
   "DIS: good setup, but no cash left (fully invested)",
-  "HEI: good setup, but no cash left (fully invested)",
   "TDG: good setup, but no cash left (fully invested)",
-  "CELH: good setup, but no cash left (fully invested)"
+  "CELH: good setup, but no cash left (fully invested)",
+  "HEI: good setup, but no cash left (fully invested)"
  ]
 }
