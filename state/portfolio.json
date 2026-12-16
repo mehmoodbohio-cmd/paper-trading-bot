@@ -6,7 +6,7 @@
    "entry_price": 20.25,
    "cost_eur": 8.999989629093733,
    "peak": 23.3799991607666,
-   "last_price": 22.584999084472656,
+   "last_price": 22.639999389648438,
    "opened": "2026-11-27T15:30:31.058258+00:00",
    "reasons": [
     "daily scan score 0.76 (charts 0.76, company health 0.75)",
@@ -28,7 +28,7 @@
    "entry_price": 451.0,
    "cost_eur": 25.863738523379975,
    "peak": 453.9700012207031,
-   "last_price": 438.447509765625,
+   "last_price": 439.2799987792969,
    "opened": "2026-12-11T14:30:31.494439+00:00",
    "reasons": [
     "daily scan score 0.81 (charts 0.77, company health 0.88)",
@@ -50,7 +50,7 @@
    "entry_price": 31.2450008392334,
    "cost_eur": 26.754208841792003,
    "peak": 31.56999969482422,
-   "last_price": 31.479999542236328,
+   "last_price": 31.46500015258789,
    "opened": "2026-12-11T15:00:31.193827+00:00",
    "reasons": [
     "daily scan score 0.77 (charts 0.75, company health 0.81)",
@@ -72,7 +72,7 @@
    "entry_price": 1004.27001953125,
    "cost_eur": 20.2120528587493,
    "peak": 1029.635009765625,
-   "last_price": 1026.2650146484375,
+   "last_price": 1028.175048828125,
    "opened": "2026-12-16T14:30:31.617735+00:00",
    "reasons": [
     "daily scan score 0.82 (charts 0.80, company health 0.85)",
@@ -16182,6 +16182,15 @@
     "DAX": 94.22,
     "BTC": 57.98
    }
+  },
+  {
+   "t": "2026-12-16T17:30:30.779526+00:00",
+   "v": 85.48,
+   "b": {
+    "S&P 500": 91.09,
+    "DAX": 94.22,
+    "BTC": 57.98
+   }
   }
  ],
  "fees_paid": 5.875767541526667,
@@ -16192,12 +16201,12 @@
  },
  "trades_today": 2,
  "live_prices": {
-  "PUBM": 22.584999084472656,
-  "APP": 438.447509765625,
-  "MGNI": 31.479999542236328,
-  "REGN": 1026.2650146484375
+  "PUBM": 22.639999389648438,
+  "APP": 439.2799987792969,
+  "MGNI": 31.46500015258789,
+  "REGN": 1028.175048828125
  },
- "fx": 1.0676915645599365,
+ "fx": 1.0675777196884155,
  "mood": {
   "stocks": [
    "cautious",
@@ -16222,11 +16231,11 @@
   "BCH: market mood risk-off",
   "AAVE: market mood risk-off",
   "GKOS: good setup, but no cash left (fully invested)",
-  "CVNA: good setup, but no cash left (fully invested)",
-  "SHOP: good setup, but no cash left (fully invested)",
   "DIS: good setup, but no cash left (fully invested)",
+  "CVNA: good setup, but no cash left (fully invested)",
   "TDG: good setup, but no cash left (fully invested)",
   "HEI: good setup, but no cash left (fully invested)",
+  "SHOP: good setup, but no cash left (fully invested)",
   "CELH: good setup, but no cash left (fully invested)"
  ]
 }
