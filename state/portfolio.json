@@ -16479,6 +16479,15 @@
     "DAX": 94.22,
     "BTC": 61.0
    }
+  },
+  {
+   "t": "2026-12-17T08:30:30.657721+00:00",
+   "v": 85.52,
+   "b": {
+    "S&P 500": 91.62,
+    "DAX": 95.48,
+    "BTC": 60.98
+   }
   }
  ],
  "fees_paid": 5.875767541526667,
@@ -16494,15 +16503,15 @@
   "MGNI": 31.229999542236328,
   "REGN": 1022.6599731445312
  },
- "fx": 1.068261981010437,
+ "fx": 1.0691757202148438,
  "mood": {
   "stocks": [
    "cautious",
    "S&P 500 below its 50-day average"
   ],
   "eu_stocks": [
-   "risk-off",
-   "DAX below 50-day average and down -1.3% today"
+   "cautious",
+   "DAX below its 50-day average"
   ],
   "crypto": [
    "cautious",
