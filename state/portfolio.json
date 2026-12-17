@@ -6,7 +6,7 @@
    "entry_price": 20.25,
    "cost_eur": 8.999989629093733,
    "peak": 23.3799991607666,
-   "last_price": 22.6200008392334,
+   "last_price": 22.610000610351562,
    "opened": "2026-11-27T15:30:31.058258+00:00",
    "reasons": [
     "daily scan score 0.76 (charts 0.76, company health 0.75)",
@@ -28,7 +28,7 @@
    "entry_price": 451.0,
    "cost_eur": 25.863738523379975,
    "peak": 454.5400085449219,
-   "last_price": 454.5400085449219,
+   "last_price": 437.2049865722656,
    "opened": "2026-12-11T14:30:31.494439+00:00",
    "reasons": [
     "daily scan score 0.81 (charts 0.77, company health 0.88)",
@@ -50,7 +50,7 @@
    "entry_price": 31.2450008392334,
    "cost_eur": 26.754208841792003,
    "peak": 31.59000015258789,
-   "last_price": 31.59000015258789,
+   "last_price": 31.399999618530273,
    "opened": "2026-12-11T15:00:31.193827+00:00",
    "reasons": [
     "daily scan score 0.77 (charts 0.75, company health 0.81)",
@@ -71,8 +71,8 @@
    "units": 0.02150838398225548,
    "entry_price": 1004.27001953125,
    "cost_eur": 20.2120528587493,
-   "peak": 1029.635009765625,
-   "last_price": 1027.0,
+   "peak": 1029.719970703125,
+   "last_price": 1029.719970703125,
    "opened": "2026-12-16T14:30:31.617735+00:00",
    "reasons": [
     "daily scan score 0.82 (charts 0.80, company health 0.85)",
@@ -16605,6 +16605,15 @@
     "DAX": 95.04,
     "BTC": 61.1
    }
+  },
+  {
+   "t": "2026-12-17T15:00:31.420286+00:00",
+   "v": 85.18,
+   "b": {
+    "S&P 500": 93.49,
+    "DAX": 95.11,
+    "BTC": 62.07
+   }
   }
  ],
  "fees_paid": 5.875767541526667,
@@ -16615,12 +16624,12 @@
  },
  "trades_today": 0,
  "live_prices": {
-  "PUBM": 22.6200008392334,
-  "APP": 454.5400085449219,
-  "MGNI": 31.59000015258789,
-  "REGN": 1027.0
+  "PUBM": 22.610000610351562,
+  "APP": 437.2049865722656,
+  "MGNI": 31.399999618530273,
+  "REGN": 1029.719970703125
  },
- "fx": 1.0700910091400146,
+ "fx": 1.0694043636322021,
  "mood": {
   "stocks": [
    "cautious",
@@ -16636,20 +16645,20 @@
   ]
  },
  "last_skipped": [
-  "QNT: confidence 36% below 50%",
-  "JUP: confidence 49% below 50%",
   "ARB: negative news (-0.39)",
-  "BCH: confidence 46% below 50%",
   "GKOS: good setup, but no cash left (fully invested)",
-  "CVNA: good setup, but no cash left (fully invested)",
   "ALGO: good setup, but no cash left (fully invested)",
+  "CVNA: good setup, but no cash left (fully invested)",
+  "TDG: good setup, but no cash left (fully invested)",
   "CPNG: good setup, but no cash left (fully invested)",
-  "ABNB: good setup, but no cash left (fully invested)",
-  "TRX: good setup, but no cash left (fully invested)",
-  "SHOP: good setup, but no cash left (fully invested)",
   "LTC: good setup, but no cash left (fully invested)",
-  "DIS: good setup, but no cash left (fully invested)",
   "PEPE: good setup, but no cash left (fully invested)",
-  "V: good setup, but no cash left (fully invested)"
+  "DIS: good setup, but no cash left (fully invested)",
+  "V: good setup, but no cash left (fully invested)",
+  "TRX: good setup, but no cash left (fully invested)",
+  "JUP: good setup, but no cash left (fully invested)",
+  "QNT: good setup, but no cash left (fully invested)",
+  "SHOP: good setup, but no cash left (fully invested)",
+  "ABNB: good setup, but no cash left (fully invested)"
  ]
 }

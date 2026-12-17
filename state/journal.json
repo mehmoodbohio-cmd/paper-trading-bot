@@ -2755,7 +2755,12 @@
   "reasons": [
    "trend broke: short-term: falling (-1.6% in 2h), below 10-hour average, and below its 20-day average"
   ],
-  "check": null
+  "check": {
+   "time": "2026-12-17T15:00:31.420286+00:00",
+   "price": 181.72000122070312,
+   "move": 0.01920975398598901,
+   "right": false
+  }
  },
  {
   "id": 120,
@@ -2780,6 +2785,11 @@
    "market mood: S&P 500 below its 50-day average",
    "size 20.16 EUR = 24% of portfolio (confidence x0.60, volatility x1.00)"
   ],
-  "check": null
+  "check": {
+   "time": "2026-12-17T15:00:31.420286+00:00",
+   "price": 1029.719970703125,
+   "move": 0.025341741440966237,
+   "right": true
+  }
  }
 ]
