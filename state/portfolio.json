@@ -16785,6 +16785,15 @@
     "DAX": 94.22,
     "BTC": 60.97
    }
+  },
+  {
+   "t": "2026-12-18T00:00:31.163686+00:00",
+   "v": 86.99,
+   "b": {
+    "S&P 500": 94.65,
+    "DAX": 94.22,
+    "BTC": 60.54
+   }
   }
  ],
  "fees_paid": 5.875767541526667,
@@ -16800,7 +16809,7 @@
   "MGNI": 32.9900016784668,
   "REGN": 1023.489990234375
  },
- "fx": 1.0731916427612305,
+ "fx": 1.0759629011154175,
  "mood": {
   "stocks": [
    "cautious",
@@ -16819,7 +16828,7 @@
   "PEPE: confidence 42% below 50%",
   "LTC: confidence 45% below 50%",
   "AAVE: negative news (-0.39)",
-  "ARB: confidence 39% below 50%",
+  "ARB: confidence 40% below 50%",
   "XLM: confidence 40% below 50%",
   "QNT: confidence 36% below 50%",
   "JUP: confidence 36% below 50%",
