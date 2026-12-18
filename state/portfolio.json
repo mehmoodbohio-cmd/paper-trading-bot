@@ -6,7 +6,7 @@
    "entry_price": 20.25,
    "cost_eur": 8.999989629093733,
    "peak": 24.375,
-   "last_price": 24.21500015258789,
+   "last_price": 24.31450080871582,
    "opened": "2026-11-27T15:30:31.058258+00:00",
    "reasons": [
     "daily scan score 0.76 (charts 0.76, company health 0.75)",
@@ -27,8 +27,8 @@
    "units": 0.06182267734632179,
    "entry_price": 451.0,
    "cost_eur": 25.863738523379975,
-   "peak": 481.7250061035156,
-   "last_price": 480.2684020996094,
+   "peak": 482.32501220703125,
+   "last_price": 482.32501220703125,
    "opened": "2026-12-11T14:30:31.494439+00:00",
    "reasons": [
     "daily scan score 0.81 (charts 0.77, company health 0.88)",
@@ -50,7 +50,7 @@
    "entry_price": 31.2450008392334,
    "cost_eur": 26.754208841792003,
    "peak": 33.29999923706055,
-   "last_price": 32.959999084472656,
+   "last_price": 33.0099983215332,
    "opened": "2026-12-11T15:00:31.193827+00:00",
    "reasons": [
     "daily scan score 0.77 (charts 0.75, company health 0.81)",
@@ -71,8 +71,8 @@
    "units": 0.02150838398225548,
    "entry_price": 1004.27001953125,
    "cost_eur": 20.2120528587493,
-   "peak": 1030.989990234375,
-   "last_price": 1025.030029296875,
+   "peak": 1032.0799560546875,
+   "last_price": 1032.0799560546875,
    "opened": "2026-12-16T14:30:31.617735+00:00",
    "reasons": [
     "daily scan score 0.82 (charts 0.80, company health 0.85)",
@@ -17109,6 +17109,15 @@
     "DAX": 96.56,
     "BTC": 61.3
    }
+  },
+  {
+   "t": "2026-12-18T16:30:31.494322+00:00",
+   "v": 90.03,
+   "b": {
+    "S&P 500": 95.61,
+    "DAX": 96.62,
+    "BTC": 61.89
+   }
   }
  ],
  "fees_paid": 5.875767541526667,
@@ -17119,12 +17128,12 @@
  },
  "trades_today": 0,
  "live_prices": {
-  "PUBM": 24.21500015258789,
-  "APP": 480.2684020996094,
-  "MGNI": 32.959999084472656,
-  "REGN": 1025.030029296875
+  "PUBM": 24.31450080871582,
+  "APP": 482.32501220703125,
+  "MGNI": 33.0099983215332,
+  "REGN": 1032.0799560546875
  },
- "fx": 1.0680338144302368,
+ "fx": 1.0689470767974854,
  "mood": {
   "stocks": [
    "cautious",
@@ -17144,14 +17153,14 @@
   "GKOS: good setup, but no cash left (fully invested)",
   "ALGO: good setup, but no cash left (fully invested)",
   "DIS: good setup, but no cash left (fully invested)",
-  "SHOP: good setup, but no cash left (fully invested)",
   "ABNB: good setup, but no cash left (fully invested)",
   "CVNA: good setup, but no cash left (fully invested)",
   "ANET: good setup, but no cash left (fully invested)",
-  "NET: good setup, but no cash left (fully invested)",
   "TDG: good setup, but no cash left (fully invested)",
   "V: good setup, but no cash left (fully invested)",
+  "SHOP: good setup, but no cash left (fully invested)",
   "LTC: good setup, but no cash left (fully invested)",
+  "NET: good setup, but no cash left (fully invested)",
   "PEPE: good setup, but no cash left (fully invested)",
   "ARB: good setup, but no cash left (fully invested)",
   "XLM: good setup, but no cash left (fully invested)"
