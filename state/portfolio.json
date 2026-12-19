@@ -91,8 +91,8 @@
   }
  },
  "started": "2026-11-12T00:54:13.766037+00:00",
- "day": "2026-12-19",
- "day_start_value": 90.53874210201289,
+ "day": "2026-12-20",
+ "day_start_value": 90.55766461883344,
  "last_scan": null,
  "last_summary": "2026-12-19",
  "last_gems": "2026-W51",
@@ -17703,6 +17703,15 @@
     "DAX": 96.65,
     "BTC": 63.7
    }
+  },
+  {
+   "t": "2026-12-19T23:00:30.955876+00:00",
+   "v": 90.56,
+   "b": {
+    "S&P 500": 95.73,
+    "DAX": 96.65,
+    "BTC": 63.79
+   }
   }
  ],
  "fees_paid": 5.875767541526667,
@@ -17735,12 +17744,12 @@
  },
  "last_skipped": [
   "AAVE: negative news (-0.39)",
-  "ALGO: good setup, but no cash left (fully invested)",
   "PEPE: good setup, but no cash left (fully invested)",
-  "UNI: good setup, but no cash left (fully invested)",
   "LTC: good setup, but no cash left (fully invested)",
+  "ALGO: good setup, but no cash left (fully invested)",
+  "UNI: good setup, but no cash left (fully invested)",
+  "QNT: good setup, but no cash left (fully invested)",
   "ARB: good setup, but no cash left (fully invested)",
-  "TAO: good setup, but no cash left (fully invested)",
-  "QNT: good setup, but no cash left (fully invested)"
+  "TAO: good setup, but no cash left (fully invested)"
  ]
 }
