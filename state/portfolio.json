@@ -17712,6 +17712,15 @@
     "DAX": 96.65,
     "BTC": 63.79
    }
+  },
+  {
+   "t": "2026-12-19T23:30:30.836189+00:00",
+   "v": 90.56,
+   "b": {
+    "S&P 500": 95.73,
+    "DAX": 96.65,
+    "BTC": 63.66
+   }
   }
  ],
  "fees_paid": 5.875767541526667,
@@ -17743,13 +17752,13 @@
   ]
  },
  "last_skipped": [
+  "PEPE: confidence 49% below 50%",
   "AAVE: negative news (-0.39)",
-  "PEPE: good setup, but no cash left (fully invested)",
   "LTC: good setup, but no cash left (fully invested)",
-  "ALGO: good setup, but no cash left (fully invested)",
   "UNI: good setup, but no cash left (fully invested)",
-  "QNT: good setup, but no cash left (fully invested)",
   "ARB: good setup, but no cash left (fully invested)",
-  "TAO: good setup, but no cash left (fully invested)"
+  "TAO: good setup, but no cash left (fully invested)",
+  "ALGO: good setup, but no cash left (fully invested)",
+  "QNT: good setup, but no cash left (fully invested)"
  ]
 }
