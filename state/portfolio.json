@@ -18000,6 +18000,15 @@
     "DAX": 96.65,
     "BTC": 63.93
    }
+  },
+  {
+   "t": "2026-12-20T14:00:31.245052+00:00",
+   "v": 90.56,
+   "b": {
+    "S&P 500": 95.73,
+    "DAX": 96.65,
+    "BTC": 62.36
+   }
   }
  ],
  "fees_paid": 5.875767541526667,
@@ -18026,18 +18035,18 @@
    "DAX below its 50-day average"
   ],
   "crypto": [
-   "cautious",
-   "BTC below its 50-day average"
+   "risk-off",
+   "BTC below 50-day average and down -2.0% today"
   ]
  },
  "last_skipped": [
-  "ALGO: good setup, but no cash left (fully invested)",
-  "PEPE: good setup, but no cash left (fully invested)",
-  "LTC: good setup, but no cash left (fully invested)",
-  "UNI: good setup, but no cash left (fully invested)",
-  "QNT: good setup, but no cash left (fully invested)",
-  "AAVE: good setup, but no cash left (fully invested)",
-  "ARB: good setup, but no cash left (fully invested)",
-  "TAO: good setup, but no cash left (fully invested)"
+  "ALGO: market mood risk-off",
+  "PEPE: market mood risk-off",
+  "LTC: market mood risk-off",
+  "QNT: market mood risk-off",
+  "UNI: market mood risk-off",
+  "AAVE: market mood risk-off",
+  "ARB: market mood risk-off",
+  "TAO: market mood risk-off"
  ]
 }
