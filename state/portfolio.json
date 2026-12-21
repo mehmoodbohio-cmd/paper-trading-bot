@@ -18351,6 +18351,15 @@
     "DAX": 96.65,
     "BTC": 62.16
    }
+  },
+  {
+   "t": "2026-12-21T08:00:31.601237+00:00",
+   "v": 90.48,
+   "b": {
+    "S&P 500": 95.73,
+    "DAX": 96.65,
+    "BTC": 62.02
+   }
   }
  ],
  "fees_paid": 5.875767541526667,
@@ -18366,7 +18375,7 @@
   "MGNI": 32.880001068115234,
   "REGN": 1029.699951171875
  },
- "fx": 1.068376064300537,
+ "fx": 1.0678056478500366,
  "mood": {
   "stocks": [
    "cautious",
@@ -18377,18 +18386,18 @@
    "DAX below its 50-day average"
   ],
   "crypto": [
-   "cautious",
-   "BTC below its 50-day average"
+   "risk-off",
+   "BTC below 50-day average and down -1.2% today"
   ]
  },
  "last_skipped": [
-  "PEPE: confidence 49% below 50%",
-  "VET: confidence 44% below 50%",
-  "LTC: confidence 40% below 50%",
-  "UNI: negative news (-0.30)",
-  "ARB: confidence 40% below 50%",
-  "AAVE: confidence 39% below 50%",
-  "TAO: confidence 40% below 50%",
-  "ALGO: good setup, but no cash left (fully invested)"
+  "ALGO: market mood risk-off",
+  "PEPE: market mood risk-off",
+  "VET: market mood risk-off",
+  "LTC: market mood risk-off",
+  "UNI: market mood risk-off",
+  "ARB: market mood risk-off",
+  "AAVE: market mood risk-off",
+  "TAO: market mood risk-off"
  ]
 }
