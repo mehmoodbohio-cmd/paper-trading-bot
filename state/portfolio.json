@@ -6,7 +6,7 @@
    "entry_price": 20.25,
    "cost_eur": 8.999989629093733,
    "peak": 24.844999313354492,
-   "last_price": 24.44499969482422,
+   "last_price": 24.415000915527344,
    "opened": "2026-11-27T15:30:31.058258+00:00",
    "reasons": [
     "daily scan score 0.76 (charts 0.76, company health 0.75)",
@@ -28,7 +28,7 @@
    "entry_price": 451.0,
    "cost_eur": 25.863738523379975,
    "peak": 502.6000061035156,
-   "last_price": 494.28656005859375,
+   "last_price": 494.3599853515625,
    "opened": "2026-12-11T14:30:31.494439+00:00",
    "reasons": [
     "daily scan score 0.81 (charts 0.77, company health 0.88)",
@@ -50,7 +50,7 @@
    "entry_price": 31.2450008392334,
    "cost_eur": 26.754208841792003,
    "peak": 33.83000183105469,
-   "last_price": 32.000099182128906,
+   "last_price": 32.189998626708984,
    "opened": "2026-12-11T15:00:31.193827+00:00",
    "reasons": [
     "daily scan score 0.77 (charts 0.75, company health 0.81)",
@@ -72,7 +72,7 @@
    "entry_price": 1004.27001953125,
    "cost_eur": 20.2120528587493,
    "peak": 1044.5,
-   "last_price": 1035.02001953125,
+   "last_price": 1035.81005859375,
    "opened": "2026-12-16T14:30:31.617735+00:00",
    "reasons": [
     "daily scan score 0.82 (charts 0.80, company health 0.85)",
@@ -94,7 +94,7 @@
  "day": "2026-12-22",
  "day_start_value": 90.92606628984373,
  "last_scan": null,
- "last_summary": "2026-12-21",
+ "last_summary": "2026-12-22",
  "last_gems": "2026-W52",
  "recent_sells": {
   "ADI": "2026-11-13T15:00:31.277926+00:00",
@@ -19062,6 +19062,15 @@
     "DAX": 98.45,
     "BTC": 61.16
    }
+  },
+  {
+   "t": "2026-12-22T20:00:30.891287+00:00",
+   "v": 90.0,
+   "b": {
+    "S&P 500": 95.72,
+    "DAX": 98.45,
+    "BTC": 61.42
+   }
   }
  ],
  "fees_paid": 5.875767541526667,
@@ -19072,12 +19081,12 @@
  },
  "trades_today": 0,
  "live_prices": {
-  "PUBM": 24.44499969482422,
-  "APP": 494.28656005859375,
-  "MGNI": 32.000099182128906,
-  "REGN": 1035.02001953125
+  "PUBM": 24.415000915527344,
+  "APP": 494.3599853515625,
+  "MGNI": 32.189998626708984,
+  "REGN": 1035.81005859375
  },
- "fx": 1.0705492496490479,
+ "fx": 1.0706638097763062,
  "mood": {
   "stocks": [
    "cautious",
@@ -19093,20 +19102,20 @@
   ]
  },
  "last_skipped": [
-  "VET: confidence 45% below 50%",
-  "LTC: confidence 47% below 50%",
   "UNI: negative news (-0.30)",
-  "TAO: confidence 48% below 50%",
   "AAVE: confidence 46% below 50%",
-  "QNT: confidence 43% below 50%",
   "ALGO: good setup, but no cash left (fully invested)",
-  "ABNB: good setup, but no cash left (fully invested)",
-  "DIS: good setup, but no cash left (fully invested)",
-  "CVNA: good setup, but no cash left (fully invested)",
-  "GKOS: good setup, but no cash left (fully invested)",
   "PEPE: good setup, but no cash left (fully invested)",
+  "ABNB: good setup, but no cash left (fully invested)",
+  "LNG: good setup, but no cash left (fully invested)",
+  "DIS: good setup, but no cash left (fully invested)",
   "V: good setup, but no cash left (fully invested)",
+  "CVNA: good setup, but no cash left (fully invested)",
   "META: good setup, but no cash left (fully invested)",
-  "LNG: good setup, but no cash left (fully invested)"
+  "GKOS: good setup, but no cash left (fully invested)",
+  "U: good setup, but no cash left (fully invested)",
+  "TAO: good setup, but no cash left (fully invested)",
+  "LTC: good setup, but no cash left (fully invested)",
+  "QNT: good setup, but no cash left (fully invested)"
  ]
 }
