@@ -6,7 +6,7 @@
    "entry_price": 20.25,
    "cost_eur": 8.999989629093733,
    "peak": 24.844999313354492,
-   "last_price": 24.139999389648438,
+   "last_price": 24.165000915527344,
    "opened": "2026-11-27T15:30:31.058258+00:00",
    "reasons": [
     "daily scan score 0.76 (charts 0.76, company health 0.75)",
@@ -28,7 +28,7 @@
    "entry_price": 451.0,
    "cost_eur": 25.863738523379975,
    "peak": 502.6000061035156,
-   "last_price": 495.6499938964844,
+   "last_price": 497.19000244140625,
    "opened": "2026-12-11T14:30:31.494439+00:00",
    "reasons": [
     "daily scan score 0.81 (charts 0.77, company health 0.88)",
@@ -50,7 +50,7 @@
    "entry_price": 31.2450008392334,
    "cost_eur": 26.754208841792003,
    "peak": 33.83000183105469,
-   "last_price": 31.559999465942383,
+   "last_price": 31.649999618530273,
    "opened": "2026-12-11T15:00:31.193827+00:00",
    "reasons": [
     "daily scan score 0.77 (charts 0.75, company health 0.81)",
@@ -72,7 +72,7 @@
    "entry_price": 1004.27001953125,
    "cost_eur": 20.2120528587493,
    "peak": 1045.050048828125,
-   "last_price": 1043.3299560546875,
+   "last_price": 1042.1800537109375,
    "opened": "2026-12-16T14:30:31.617735+00:00",
    "reasons": [
     "daily scan score 0.82 (charts 0.80, company health 0.85)",
@@ -19494,6 +19494,15 @@
     "DAX": 99.84,
     "BTC": 63.38
    }
+  },
+  {
+   "t": "2026-12-23T18:00:31.704021+00:00",
+   "v": 89.94,
+   "b": {
+    "S&P 500": 96.26,
+    "DAX": 99.84,
+    "BTC": 63.41
+   }
   }
  ],
  "fees_paid": 5.875767541526667,
@@ -19504,12 +19513,12 @@
  },
  "trades_today": 0,
  "live_prices": {
-  "PUBM": 24.139999389648438,
-  "APP": 495.6499938964844,
-  "MGNI": 31.559999465942383,
-  "REGN": 1043.3299560546875
+  "PUBM": 24.165000915527344,
+  "APP": 497.19000244140625,
+  "MGNI": 31.649999618530273,
+  "REGN": 1042.1800537109375
  },
- "fx": 1.0676915645599365,
+ "fx": 1.0679197311401367,
  "mood": {
   "stocks": [
    "cautious",
@@ -19534,7 +19543,7 @@
   "ARB: market mood risk-off",
   "JUP: market mood risk-off",
   "DIS: good setup, but no cash left (fully invested)",
-  "PLTR: good setup, but no cash left (fully invested)",
+  "ANET: good setup, but no cash left (fully invested)",
   "AVGO: good setup, but no cash left (fully invested)",
   "TDG: good setup, but no cash left (fully invested)",
   "GKOS: good setup, but no cash left (fully invested)",
