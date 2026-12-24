@@ -19800,6 +19800,15 @@
     "DAX": 99.84,
     "BTC": 64.98
    }
+  },
+  {
+   "t": "2026-12-24T09:30:30.805039+00:00",
+   "v": 89.69,
+   "b": {
+    "S&P 500": 96.66,
+    "DAX": 99.84,
+    "BTC": 65.09
+   }
   }
  ],
  "fees_paid": 5.875767541526667,
@@ -19815,7 +19824,7 @@
   "MGNI": 31.469999313354492,
   "REGN": 1043.3399658203125
  },
- "fx": 1.0679197311401367,
+ "fx": 1.0678056478500366,
  "mood": {
   "stocks": [
    "cautious",
@@ -19838,7 +19847,7 @@
   "UNI: good setup, but no cash left (fully invested)",
   "VET: good setup, but no cash left (fully invested)",
   "LTC: good setup, but no cash left (fully invested)",
-  "ARB: good setup, but no cash left (fully invested)",
-  "AAVE: good setup, but no cash left (fully invested)"
+  "AAVE: good setup, but no cash left (fully invested)",
+  "ARB: good setup, but no cash left (fully invested)"
  ]
 }
