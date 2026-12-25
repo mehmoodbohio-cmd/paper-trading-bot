@@ -94,7 +94,7 @@
  "day": "2026-12-25",
  "day_start_value": 92.11691037202343,
  "last_scan": null,
- "last_summary": "2026-12-24",
+ "last_summary": "2026-12-25",
  "last_gems": "2026-W52",
  "recent_sells": {
   "ADI": "2026-11-13T15:00:31.277926+00:00",
@@ -20475,6 +20475,15 @@
     "DAX": 99.84,
     "BTC": 66.79
    }
+  },
+  {
+   "t": "2026-12-25T20:00:31.378652+00:00",
+   "v": 91.98,
+   "b": {
+    "S&P 500": 97.42,
+    "DAX": 99.84,
+    "BTC": 66.83
+   }
   }
  ],
  "fees_paid": 5.875767541526667,
@@ -20506,17 +20515,17 @@
   ]
  },
  "last_skipped": [
-  "LTC: confidence 41% below 50%",
+  "LTC: confidence 42% below 50%",
   "KAS: confidence 41% below 50%",
-  "UNI: confidence 43% below 50%",
-  "ARB: negative news (-0.59)",
-  "AAVE: confidence 46% below 50%",
+  "UNI: confidence 41% below 50%",
+  "ARB: confidence 48% below 50%",
+  "AAVE: confidence 40% below 50%",
   "TDG: good setup, but no cash left (fully invested)",
   "V: good setup, but no cash left (fully invested)",
   "LNG: good setup, but no cash left (fully invested)",
+  "ABNB: good setup, but no cash left (fully invested)",
   "AVGO: good setup, but no cash left (fully invested)",
   "DIS: good setup, but no cash left (fully invested)",
-  "ABNB: good setup, but no cash left (fully invested)",
   "ALGO: good setup, but no cash left (fully invested)",
   "PEPE: good setup, but no cash left (fully invested)",
   "CVNA: good setup, but no cash left (fully invested)",
