@@ -20376,6 +20376,15 @@
     "DAX": 99.84,
     "BTC": 67.1
    }
+  },
+  {
+   "t": "2026-12-25T15:00:31.586645+00:00",
+   "v": 91.98,
+   "b": {
+    "S&P 500": 97.42,
+    "DAX": 99.84,
+    "BTC": 66.74
+   }
   }
  ],
  "fees_paid": 5.875767541526667,
@@ -20416,11 +20425,11 @@
   "TKMS: good setup, but no cash left (fully invested)",
   "V: good setup, but no cash left (fully invested)",
   "LNG: good setup, but no cash left (fully invested)",
-  "PEPE: good setup, but no cash left (fully invested)",
   "DIS: good setup, but no cash left (fully invested)",
   "ABNB: good setup, but no cash left (fully invested)",
   "AVGO: good setup, but no cash left (fully invested)",
-  "VET: good setup, but no cash left (fully invested)",
-  "ALGO: good setup, but no cash left (fully invested)"
+  "ALGO: good setup, but no cash left (fully invested)",
+  "PEPE: good setup, but no cash left (fully invested)",
+  "CVNA: good setup, but no cash left (fully invested)"
  ]
 }
