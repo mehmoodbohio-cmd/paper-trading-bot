@@ -80,8 +80,8 @@
   "sector": "Technology",
   "industry": "Semiconductors",
   "marketCap": 67429212160,
-  "trailingPE": 21.047993,
-  "forwardPE": 14.57398,
+  "trailingPE": 20.949099,
+  "forwardPE": 14.580089,
   "pegRatio": 1.2,
   "priceToSalesTrailing12Months": 4.8868833,
   "revenueGrowth": 0.193,
@@ -110,8 +110,8 @@
   ],
   "insider_net_shares": 9203.0,
   "upgrades_90d": 0,
-  "downgrades_90d": 2,
-  "_date": "2026-12-27"
+  "downgrades_90d": 1,
+  "_date": "2026-12-28"
  },
  "HNR1.DE": {
   "shortName": "HANNOVER RUECK SE NA O.N.",
@@ -140,15 +140,15 @@
   "shortPercentOfFloat": null,
   "longBusinessSummary": "Hannover R\u00fcck SE, together with its subsidiaries, provides reinsurance products and services in Germany, the United Kingdom, France, Europe, the United States, Asia, Australia, Africa, and internationally. It operates through Property & Casualty Reinsurance; and Life & Health Reinsurance segments. The company provides property and casualty reinsurance solutions for agricultural, livestock, and bloodstock; aviation and space; natural catastrophe; credit, surety, and political risks; cyber; digital; marine and upstream energy; natural catastrophes; advanced and facultative business, insurance-linked securities and structured reinsurance; and parametric solutions. It also offers risk solutions in the areas of critical illness, disability, health, longevity, long term care, and mortality. In addition, the company offers group life, retirement, lifestyle, credit life, and Takaful reinsurance products. Further, the company provides various financial solutions, including new-business financing; monetization of embedded value; reserve and solvency relief; and reinsurance and solvency II businesses. The company was formerly known as Hannover R\u00fcckversicherung AG and changed its name to Hannover R\u00fcck SE in March 2013. Hannover R\u00fcck SE was founded in 1966 and is based in Hanover, Germany. Hannover R\u00fcck SE operates as a subsidiary of Talanx AG.",
   "insider_net_shares": 0.0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "MUV2.DE": {
   "shortName": "MUENCHENER RUECKVERS.-GES. AG N",
   "sector": "Financial Services",
   "industry": "Insurance - Reinsurance",
   "marketCap": 74960257024,
-  "trailingPE": 11.180333,
-  "forwardPE": 11.378789,
+  "trailingPE": 10.966316,
+  "forwardPE": 11.49064,
   "pegRatio": 0.39,
   "priceToSalesTrailing12Months": 1.1835519,
   "revenueGrowth": 0.117,
@@ -169,14 +169,14 @@
   "shortPercentOfFloat": null,
   "longBusinessSummary": "M\u00fcnchener R\u00fcckversicherungs-Gesellschaft Aktiengesellschaft in M\u00fcnchen engages in the insurance and reinsurance businesses worldwide. The company operates through six segments: Life and Health Reinsurance, Property-Casualty Reinsurance, Global Specialty Insurance, ERGO Life and Health Germany, ERGO Property-Casualty Germany, and ERGO International. The company offers life and health reinsurance solutions, such as digital underwriting and advanced analytics solutions, health insurance management system, financial market risks, financing, portfolio risk management, digitalized investment-linked solution, data analytics, underwriting and claims, medical research, capital management, and health market, as well as MIRA digital suite that includes MIRA PoS, MIRApply insured and physician, claims risk assessment, and CLARA plus. It also provides property and casualty reinsurance solutions, including agricultural reinsurance; business advisory, personal lines, portfolio management, insurance consulting, commercial motor consulting; infrastructure risk; property insurance, location risk, insurance linked securities, and NatCatSERVICE for natural catastrophe loss database; prospective structured and retroactive reinsurance; risk transfer; cyber; and data analytics, REALYTIX ZERO, and cert2go. In addition, the company offers solutions for industry clients, such as corporate risk, new tech, green tech, parametric, and aviation and space solutions, as well as risk services. Further, it provides specialty property casualty insurance, such as professional liability, marine, cyber, aviation, and space for commercial and private customers. Additionally, the company offers life, property-casualty, health, legal protection, and travel insurance products under the ERGO brand; and insurance solutions for agriculture, captive, epidemic, cyber, and renewable energy sectors. The company was founded in 1880 and is based in Munich, Germany.",
   "insider_net_shares": 0.0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "ABNB": {
   "shortName": "Airbnb, Inc.",
   "sector": "Consumer Cyclical",
   "industry": "Travel Services",
   "marketCap": 110170546176,
-  "trailingPE": 34.637897,
+  "trailingPE": 34.76836,
   "forwardPE": 29.120655,
   "pegRatio": 3.99,
   "priceToSalesTrailing12Months": 7.9071665,
@@ -207,7 +207,7 @@
   "insider_net_shares": 11087328.0,
   "upgrades_90d": 2,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "DV": {
   "shortName": "DoubleVerify Holdings, Inc.",
@@ -276,7 +276,7 @@
   "insider_net_shares": 30794.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "MRNA": {
   "shortName": "Moderna, Inc.",
@@ -284,7 +284,7 @@
   "industry": "Biotechnology",
   "marketCap": 101503213568,
   "trailingPE": null,
-  "forwardPE": -61.90971,
+  "forwardPE": -59.88928,
   "pegRatio": null,
   "priceToSalesTrailing12Months": 40.199295,
   "revenueGrowth": 0.292,
@@ -313,8 +313,8 @@
   ],
   "insider_net_shares": 1080543.0,
   "upgrades_90d": 0,
-  "downgrades_90d": 3,
-  "_date": "2026-12-27"
+  "downgrades_90d": 2,
+  "_date": "2026-12-28"
  },
  "ZAL.DE": {
   "shortName": "Zalando SE                    I",
@@ -410,7 +410,7 @@
   "shortPercentOfFloat": null,
   "longBusinessSummary": "Allianz SE, together with its subsidiaries, provides property-casualty insurance, life/health insurance, and asset management products and services worldwide. The company's Property-Casualty segment offers various insurance products, including motor liability, accident, fire and property, general liability, credit, and travel, and assistance services to private and corporate customers. Its Life/Health segment provides a range of life and health insurance products on an individual and a group basis, such as annuities, endowment and term insurance, and unit-linked and investment-oriented products, as well as private and supplemental health, and long-term care insurance products. The company's Asset Management segment offers institutional and retail asset management products and services to third-party investors comprising equity and fixed income funds, cash, and multi-assets; and alternative investment products that include real estate, infrastructure debt/equity, real assets, liquid alternatives, and solutions business. In addition, it provides banking services for retail clients; and digital investment services. Allianz SE was founded in 1890 and is headquartered in Munich, Germany.",
   "insider_net_shares": 0.0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "SRT3.DE": {
   "shortName": "SARTORIUS AG                  V",
@@ -446,7 +446,7 @@
    926300000.0
   ],
   "insider_net_shares": 0.0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "DOCS": {
   "shortName": "Doximity, Inc.",
@@ -529,8 +529,8 @@
   "sector": "Financial Services",
   "industry": "Credit Services",
   "marketCap": 834106097664,
-  "trailingPE": 36.315746,
-  "forwardPE": 26.114573,
+  "trailingPE": 35.936546,
+  "forwardPE": 26.087059,
   "pegRatio": 2.14,
   "priceToSalesTrailing12Months": 18.171059,
   "revenueGrowth": 0.132,
@@ -560,7 +560,7 @@
   "insider_net_shares": 221998.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "SAP.DE": {
   "shortName": "SAP SE                        I",
@@ -597,7 +597,7 @@
   "industry": "Credit Services",
   "marketCap": 597182513152,
   "trailingPE": 35.870747,
-  "forwardPE": 29.568394,
+  "forwardPE": 29.562632,
   "pegRatio": 1.92,
   "priceToSalesTrailing12Months": 16.456749,
   "revenueGrowth": 0.14,
@@ -627,7 +627,7 @@
   "insider_net_shares": -29190.0,
   "upgrades_90d": 0,
   "downgrades_90d": 1,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "TEM": {
   "shortName": "Tempus AI, Inc.",
@@ -732,7 +732,7 @@
   "insider_net_shares": 0.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "U": {
   "shortName": "Unity Software Inc.",
@@ -770,7 +770,7 @@
   "insider_net_shares": -4414251.0,
   "upgrades_90d": 1,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "AAPL": {
   "shortName": "Apple Inc.",
@@ -875,9 +875,9 @@
    176018000.0
   ],
   "insider_net_shares": 0.0,
-  "upgrades_90d": 1,
+  "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "AI": {
   "shortName": "C3.ai, Inc.",
@@ -975,7 +975,7 @@
    17469000000.0
   ],
   "insider_net_shares": 0.0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "DHL.DE": {
   "shortName": "DHL AG                        N",
@@ -1034,7 +1034,7 @@
   "returnOnEquity": 0.35811,
   "recommendationMean": 1.72093,
   "numberOfAnalystOpinions": 39,
-  "targetMeanPrice": 642.184,
+  "targetMeanPrice": 641.9779,
   "currentPrice": 621.6,
   "heldPercentInsiders": 0.2346,
   "shortPercentOfFloat": 0.0257,
@@ -1049,7 +1049,7 @@
   "insider_net_shares": -1233.0,
   "upgrades_90d": 0,
   "downgrades_90d": 1,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "VRTX": {
   "shortName": "Vertex Pharmaceuticals Incorpor",
@@ -1087,8 +1087,8 @@
   "sector": "Consumer Defensive",
   "industry": "Discount Stores",
   "marketCap": 987512373248,
-  "trailingPE": 47.59924,
-  "forwardPE": 38.644005,
+  "trailingPE": 45.184784,
+  "forwardPE": 38.630238,
   "pegRatio": 2.12,
   "priceToSalesTrailing12Months": 1.3252016,
   "revenueGrowth": 0.052,
@@ -1118,7 +1118,7 @@
   "insider_net_shares": -312943.0,
   "upgrades_90d": 1,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "TDG": {
   "shortName": "Transdigm Group Incorporated",
@@ -1126,7 +1126,7 @@
   "industry": "Aerospace & Defense",
   "marketCap": 70873440256,
   "trailingPE": 36.561253,
-  "forwardPE": 23.064114,
+  "forwardPE": 23.068531,
   "pegRatio": 1.31,
   "priceToSalesTrailing12Months": 6.7134075,
   "revenueGrowth": 0.226,
@@ -1156,7 +1156,7 @@
   "insider_net_shares": 19726.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "PYPL": {
   "shortName": "PayPal Holdings, Inc.",
@@ -1230,9 +1230,9 @@
    1572000000.0
   ],
   "insider_net_shares": -294382.0,
-  "upgrades_90d": 2,
-  "downgrades_90d": 2,
-  "_date": "2026-12-27"
+  "upgrades_90d": 0,
+  "downgrades_90d": 0,
+  "_date": "2026-12-28"
  },
  "TLN": {
   "shortName": "Talen Energy Corporation",
@@ -1270,7 +1270,7 @@
   "insider_net_shares": -94088.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "LNG": {
   "shortName": "Cheniere Energy, Inc.",
@@ -1308,14 +1308,14 @@
   "insider_net_shares": 0.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "TOST": {
   "shortName": "Toast, Inc.",
   "sector": "Technology",
   "industry": "Software - Infrastructure",
   "marketCap": 19968968704,
-  "trailingPE": 36.95699,
+  "trailingPE": 38.18889,
   "forwardPE": 19.558079,
   "pegRatio": 0.35,
   "priceToSalesTrailing12Months": 2.7920818,
@@ -1346,7 +1346,7 @@
   "insider_net_shares": 346884.0,
   "upgrades_90d": 0,
   "downgrades_90d": 1,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "HD": {
   "shortName": "Home Depot, Inc. (The)",
@@ -1580,14 +1580,14 @@
   "insider_net_shares": -1287.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "TMDX": {
   "shortName": "TransMedics Group, Inc.",
   "sector": "Healthcare",
   "industry": "Medical Devices",
   "marketCap": 3431707904,
-  "trailingPE": 26.702703,
+  "trailingPE": 26.92098,
   "forwardPE": 41.26795,
   "pegRatio": 0.56,
   "priceToSalesTrailing12Months": 4.716152,
@@ -1618,7 +1618,7 @@
   "insider_net_shares": 126045.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "TXN": {
   "shortName": "Texas Instruments Incorporated",
@@ -1718,7 +1718,7 @@
   "insider_net_shares": -7249.0,
   "upgrades_90d": 1,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "SHAK": {
   "shortName": "Shake Shack, Inc.",
@@ -1792,7 +1792,7 @@
    1461231000.0
   ],
   "insider_net_shares": 0.0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "NDX1.DE": {
   "shortName": "Nordex SE                     I",
@@ -1857,15 +1857,15 @@
   "shortPercentOfFloat": null,
   "longBusinessSummary": "Symrise AG operates as a supplier of fragrances, flavorings, cosmetic base materials and active ingredients, and functional ingredients and solutions in Europe, Africa, the Middle East, North America, the Asia Pacific, and Latin America. It operates in two segments, Taste, Nutrition & Health; and Scent & Care. The Taste, Nutrition & Health segment provides functional ingredients and product solutions used in the production of food and beverages; savory flavors; sweets, chocolate, chewing gum, baked goods, cereals, ice cream, milk, yogurt and milk alternatives; natural and sustainable ingredients for food and beverage manufacturers, baby food, and dietary supplements; product solutions and services for pet food manufacturers; sustainable ingredients and services for fish feed manufacturers to develop solutions for fish and shrimp farms; and probiotics for food supplements and functional foods. The Scent & Care segment develops, produces, and sells fragrance ingredients and compositions, aroma molecules, cosmetic ingredients, and mint flavors, as well as specific application processes for such substances. This segment's products are used by manufacturers of perfumes, personal care and cosmetic products, cleaning products, detergents, air fresheners, and oral care products. The company was founded in 1874 and is headquartered in Holzminden, Germany.",
   "insider_net_shares": 0.0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "TSLA": {
   "shortName": "Tesla, Inc.",
   "sector": "Consumer Cyclical",
   "industry": "Auto Manufacturers",
   "marketCap": 1555489226752,
-  "trailingPE": 437.24445,
-  "forwardPE": 181.76527,
+  "trailingPE": 432.43954,
+  "forwardPE": 182.15903,
   "pegRatio": 38.79,
   "priceToSalesTrailing12Months": 15.018724,
   "revenueGrowth": -0.002,
@@ -1893,9 +1893,9 @@
    28046000000.0
   ],
   "insider_net_shares": 304032771.0,
-  "upgrades_90d": 5,
-  "downgrades_90d": 1,
-  "_date": "2026-12-27"
+  "upgrades_90d": 3,
+  "downgrades_90d": 0,
+  "_date": "2026-12-28"
  },
  "CARG": {
   "shortName": "CarGurus, Inc.",
@@ -2002,7 +2002,7 @@
   "insider_net_shares": 489269.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "REGN": {
   "shortName": "Regeneron Pharmaceuticals, Inc.",
@@ -2010,7 +2010,7 @@
   "industry": "Biotechnology",
   "marketCap": 108569559040,
   "trailingPE": 23.198717,
-  "forwardPE": 14.438192,
+  "forwardPE": 14.400211,
   "pegRatio": 7.5,
   "priceToSalesTrailing12Months": 6.425679,
   "revenueGrowth": 0.363,
@@ -2040,7 +2040,7 @@
   "insider_net_shares": 354476.0,
   "upgrades_90d": 2,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "LYFT": {
   "shortName": "Lyft, Inc.",
@@ -2152,9 +2152,9 @@
    1185598000.0
   ],
   "insider_net_shares": -11713.0,
-  "upgrades_90d": 1,
+  "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "INTU": {
   "shortName": "Intuit Inc.",
@@ -2223,7 +2223,7 @@
   "sector": "Consumer Defensive",
   "industry": "Discount Stores",
   "marketCap": 466765152256,
-  "trailingPE": 46.99777,
+  "trailingPE": 47.984035,
   "forwardPE": 41.96449,
   "pegRatio": 3.55,
   "priceToSalesTrailing12Months": 1.4978952,
@@ -2254,7 +2254,7 @@
   "insider_net_shares": 54821.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "ADS.DE": {
   "shortName": "adidas AG                     N",
@@ -2328,7 +2328,7 @@
   "insider_net_shares": 1866852.0,
   "upgrades_90d": 1,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "SHLS": {
   "shortName": "Shoals Technologies Group, Inc.",
@@ -2395,7 +2395,7 @@
    696000000.0
   ],
   "insider_net_shares": 0.0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "DIS": {
   "shortName": "Walt Disney Company (The)",
@@ -2433,7 +2433,7 @@
   "insider_net_shares": 43157.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "BILL": {
   "shortName": "BILL Holdings, Inc.",
@@ -2469,9 +2469,9 @@
    353774000.0
   ],
   "insider_net_shares": 3233.0,
-  "upgrades_90d": 1,
-  "downgrades_90d": 11,
-  "_date": "2026-12-27"
+  "upgrades_90d": 0,
+  "downgrades_90d": 0,
+  "_date": "2026-12-28"
  },
  "AR": {
   "shortName": "Antero Resources Corporation",
@@ -2509,7 +2509,7 @@
   "sector": "Consumer Defensive",
   "industry": "Beverages - Non-Alcoholic",
   "marketCap": 8614125568,
-  "trailingPE": 37.369564,
+  "trailingPE": 38.629215,
   "forwardPE": 20.643442,
   "pegRatio": 0.82,
   "priceToSalesTrailing12Months": 2.7179077,
@@ -2540,7 +2540,7 @@
   "insider_net_shares": 0.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "PODD": {
   "shortName": "Insulet Corporation",
@@ -2599,7 +2599,7 @@
   "totalDebt": 1275670016,
   "debtToEquity": null,
   "returnOnEquity": null,
-  "recommendationMean": 1.57143,
+  "recommendationMean": 1.60714,
   "numberOfAnalystOpinions": 26,
   "targetMeanPrice": 188.65385,
   "currentPrice": 163.83,
@@ -2616,7 +2616,7 @@
   "insider_net_shares": -2651.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "GD": {
   "shortName": "General Dynamics Corporation",
@@ -2654,7 +2654,7 @@
   "insider_net_shares": 176841.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "DE": {
   "shortName": "Deere & Company",
@@ -2765,14 +2765,14 @@
    345900000.0
   ],
   "insider_net_shares": 0.0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "MPWR": {
   "shortName": "Monolithic Power Systems, Inc.",
   "sector": "Technology",
   "industry": "Semiconductors",
   "marketCap": 69995249664,
-  "trailingPE": 78.68805,
+  "trailingPE": 79.165474,
   "forwardPE": 30.767862,
   "pegRatio": 2.42,
   "priceToSalesTrailing12Months": 18.723362,
@@ -2803,15 +2803,15 @@
   "insider_net_shares": -6641.0,
   "upgrades_90d": 1,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "FOUR": {
   "shortName": "Shift4 Payments, Inc.",
   "sector": "Technology",
   "industry": "Software - Infrastructure",
   "marketCap": 3222589696,
-  "trailingPE": 52.439026,
-  "forwardPE": 7.6190877,
+  "trailingPE": 51.807228,
+  "forwardPE": 7.636258,
   "pegRatio": 0.83,
   "priceToSalesTrailing12Months": 0.6544658,
   "revenueGrowth": 0.121,
@@ -2841,7 +2841,7 @@
   "insider_net_shares": 5796.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "TTD": {
   "shortName": "The Trade Desk, Inc.",
@@ -2879,7 +2879,7 @@
   "insider_net_shares": 2079041.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "TDOC": {
   "shortName": "Teladoc Health, Inc.",
@@ -2917,7 +2917,7 @@
   "insider_net_shares": 43593.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "LOW": {
   "shortName": "Lowe's Companies, Inc.",
@@ -3038,8 +3038,8 @@
   "sector": "Consumer Cyclical",
   "industry": "Auto & Truck Dealerships",
   "marketCap": 88978006016,
-  "trailingPE": 38.77404,
-  "forwardPE": 37.51355,
+  "trailingPE": 37.86385,
+  "forwardPE": 37.64979,
   "pegRatio": 0.28,
   "priceToSalesTrailing12Months": 3.2413392,
   "revenueGrowth": 0.424,
@@ -3069,7 +3069,7 @@
   "insider_net_shares": 354195.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "HEI": {
   "shortName": "Heico Corporation",
@@ -3107,7 +3107,7 @@
   "insider_net_shares": 0.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "PUBM": {
   "shortName": "PubMatic, Inc.",
@@ -3145,15 +3145,15 @@
   "insider_net_shares": 39591.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "HEN3.DE": {
   "shortName": "Henkel AG & Co. KGaA          I",
   "sector": "Consumer Defensive",
   "industry": "Household & Personal Products",
   "marketCap": 35043893248,
-  "trailingPE": 18.535332,
-  "forwardPE": 14.529121,
+  "trailingPE": 18.45629,
+  "forwardPE": 14.550369,
   "pegRatio": 3.55,
   "priceToSalesTrailing12Months": 1.7143923,
   "revenueGrowth": -0.005,
@@ -3174,15 +3174,15 @@
   "shortPercentOfFloat": null,
   "longBusinessSummary": "Henkel AG & Co. KGaA, together with its subsidiaries, engages in the adhesive technologies and consumer brands businesses in Europe, India, the Middle East, Africa, North America, Latin America, the Asia Pacific. It offers adhesives, sealants, and functional coatings for various business areas, including packaging and consumer goods; mobility and electronics; and craftsmen, construction, and professional industries. The company also provides hair styling, hair colorants, and hair care products; and body care products, as well as distributes its products through brick-and-mortar stores, hair salons, and digital channels. In addition, it offers laundry and home care products, such as heavy-duty and specialty detergents, fabric softeners and laundry additives, and other fabric cleaning and fabric care products; dishwashing products; and hard surface and toilet cleaners. Further, the company provides household cleaners products. The company was founded in 1876 and is headquartered in D\u00fcsseldorf, Germany.",
   "insider_net_shares": 0.0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "NOC": {
   "shortName": "Northrop Grumman Corporation",
   "sector": "Industrials",
   "industry": "Aerospace & Defense",
   "marketCap": 82715631616,
-  "trailingPE": 18.378788,
-  "forwardPE": 19.438168,
+  "trailingPE": 17.92059,
+  "forwardPE": 19.453482,
   "pegRatio": 8.68,
   "priceToSalesTrailing12Months": 1.8975393,
   "revenueGrowth": 0.067,
@@ -3212,7 +3212,7 @@
   "insider_net_shares": 781.0,
   "upgrades_90d": 1,
   "downgrades_90d": 1,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "ANET": {
   "shortName": "Arista Networks, Inc.",
@@ -3350,7 +3350,7 @@
   "insider_net_shares": 25772.0,
   "upgrades_90d": 1,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "TGT": {
   "shortName": "Target Corporation",
@@ -3395,7 +3395,7 @@
   "sector": "Communication Services",
   "industry": "Advertising Agencies",
   "marketCap": 4776223744,
-  "trailingPE": 27.04878,
+  "trailingPE": 27.724998,
   "forwardPE": 24.365593,
   "pegRatio": 0.42,
   "priceToSalesTrailing12Months": 6.2292128,
@@ -3426,7 +3426,7 @@
   "insider_net_shares": -440065.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "BAYN.DE": {
   "shortName": "Bayer AG                      N",
@@ -3462,7 +3462,7 @@
    10053000000.0
   ],
   "insider_net_shares": 0.0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "ROKU": {
   "shortName": "Roku, Inc.",
@@ -3635,10 +3635,10 @@
    29591000000.0,
    35442000000.0
   ],
-  "insider_net_shares": -1080960.0,
+  "insider_net_shares": -763612.0,
   "upgrades_90d": 1,
-  "downgrades_90d": 1,
-  "_date": "2026-12-27"
+  "downgrades_90d": 0,
+  "_date": "2026-12-28"
  },
  "ORCL": {
   "shortName": "Oracle Corporation",
@@ -4241,7 +4241,7 @@
   "insider_net_shares": -33611.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "SITM": {
   "shortName": "SiTime Corporation",
@@ -4826,7 +4826,7 @@
   "sector": "Technology",
   "industry": "Computer Hardware",
   "marketCap": 29178697728,
-  "trailingPE": 12.199999,
+  "trailingPE": 12.291044,
   "forwardPE": 9.345688,
   "pegRatio": 5.52,
   "priceToSalesTrailing12Months": 0.48207736,
@@ -4857,7 +4857,7 @@
   "insider_net_shares": 699886.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "VRT": {
   "shortName": "Vertiv Holdings, LLC",
@@ -4957,7 +4957,7 @@
   "insider_net_shares": 0.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "PLTR": {
   "shortName": "Palantir Technologies Inc.",
@@ -5065,7 +5065,7 @@
   "industry": "Software - Infrastructure",
   "marketCap": 142253064192,
   "trailingPE": null,
-  "forwardPE": 204.46725,
+  "forwardPE": 212.36343,
   "pegRatio": null,
   "priceToSalesTrailing12Months": 52.053272,
   "revenueGrowth": 0.392,
@@ -5095,7 +5095,7 @@
   "insider_net_shares": 5168.0,
   "upgrades_90d": 2,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "CRWD": {
   "shortName": "CrowdStrike Holdings, Inc.",
@@ -5131,9 +5131,9 @@
    1583419000.0
   ],
   "insider_net_shares": -1789563.0,
-  "upgrades_90d": 3,
+  "upgrades_90d": 1,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "ZS": {
   "shortName": "Zscaler, Inc.",
@@ -5141,7 +5141,7 @@
   "industry": "Software - Infrastructure",
   "marketCap": 47502131200,
   "trailingPE": null,
-  "forwardPE": 50.86736,
+  "forwardPE": 50.87827,
   "pegRatio": null,
   "priceToSalesTrailing12Months": 13.518977,
   "revenueGrowth": 0.205,
@@ -5168,10 +5168,10 @@
    898185000.0,
    949326000.0
   ],
-  "insider_net_shares": -2286.0,
-  "upgrades_90d": 1,
-  "downgrades_90d": 10,
-  "_date": "2026-12-27"
+  "insider_net_shares": 714.0,
+  "upgrades_90d": 0,
+  "downgrades_90d": 0,
+  "_date": "2026-12-28"
  },
  "PANW": {
   "shortName": "Palo Alto Networks, Inc.",
@@ -5254,8 +5254,8 @@
   "sector": "Technology",
   "industry": "Software - Infrastructure",
   "marketCap": 40324124672,
-  "trailingPE": 102.88839,
-  "forwardPE": 52.603107,
+  "trailingPE": 125.25543,
+  "forwardPE": 51.738457,
   "pegRatio": 1.23,
   "priceToSalesTrailing12Months": 12.74064,
   "revenueGrowth": 0.124,
@@ -5285,7 +5285,7 @@
   "insider_net_shares": -158941.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "MDB": {
   "shortName": "MongoDB, Inc.",
@@ -5355,7 +5355,7 @@
   "industry": "Software - Infrastructure",
   "marketCap": 8815562752,
   "trailingPE": null,
-  "forwardPE": 53.602303,
+  "forwardPE": 51.05215,
   "pegRatio": null,
   "priceToSalesTrailing12Months": 7.98206,
   "revenueGrowth": 0.202,
@@ -5385,7 +5385,7 @@
   "insider_net_shares": -2227187.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "DOCN": {
   "shortName": "DigitalOcean Holdings, Inc.",
@@ -5563,7 +5563,7 @@
   "returnOnEquity": 0.16833,
   "recommendationMean": 1.71429,
   "numberOfAnalystOpinions": 50,
-  "targetMeanPrice": 176.87274,
+  "targetMeanPrice": 177.7204,
   "currentPrice": 179.99,
   "heldPercentInsiders": 0.00233,
   "shortPercentOfFloat": 0.0297,
@@ -5578,7 +5578,7 @@
   "insider_net_shares": 0.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "MELI": {
   "shortName": "MercadoLibre, Inc.",
@@ -5926,7 +5926,7 @@
   "insider_net_shares": 917800.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "IAS": {
   "shortName": "Integral Ad Science Holding Cor",
@@ -6026,7 +6026,7 @@
   "insider_net_shares": 3034648.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "SNAP": {
   "shortName": "Snap Inc.",
@@ -7312,7 +7312,7 @@
   "industry": "Utilities - Independent Power Producers",
   "marketCap": 22986827776,
   "trailingPE": 19.134615,
-  "forwardPE": 11.316755,
+  "forwardPE": 11.654416,
   "pegRatio": 1.35,
   "priceToSalesTrailing12Months": 0.6575932,
   "revenueGrowth": 0.24,
@@ -7342,7 +7342,7 @@
   "insider_net_shares": -10508.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "OKLO": {
   "shortName": "Oklo Inc.",
@@ -7659,7 +7659,7 @@
   "insider_net_shares": -4928.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "GEV": {
   "shortName": "GE Vernova Inc.",
@@ -7859,7 +7859,7 @@
   "insider_net_shares": 154999.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "AXSM": {
   "shortName": "Axsome Therapeutics, Inc.",
@@ -8190,7 +8190,7 @@
   "insider_net_shares": 105293.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "TWST": {
   "shortName": "Twist Bioscience Corporation",
@@ -8615,7 +8615,7 @@
   "industry": "Restaurants",
   "marketCap": 47019118592,
   "trailingPE": 34.738316,
-  "forwardPE": 28.01287,
+  "forwardPE": 28.099272,
   "pegRatio": 2.11,
   "priceToSalesTrailing12Months": 3.698368,
   "revenueGrowth": 0.096,
@@ -8645,7 +8645,7 @@
   "insider_net_shares": 79793.0,
   "upgrades_90d": 0,
   "downgrades_90d": 1,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "UBER": {
   "shortName": "Uber Technologies, Inc.",
@@ -8776,7 +8776,7 @@
   "sector": "Consumer Cyclical",
   "industry": "Auto & Truck Dealerships",
   "marketCap": 8540262912,
-  "trailingPE": 28.72038,
+  "trailingPE": 28.055553,
   "forwardPE": 16.736864,
   "pegRatio": 7.17,
   "priceToSalesTrailing12Months": 0.28139168,
@@ -8807,7 +8807,7 @@
   "insider_net_shares": 0.0,
   "upgrades_90d": 1,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "RIVN": {
   "shortName": "Rivian Automotive, Inc.",
@@ -8939,7 +8939,7 @@
   "industry": "Auto Manufacturers",
   "marketCap": 12176840704,
   "trailingPE": null,
-  "forwardPE": 44.640743,
+  "forwardPE": 32.189686,
   "pegRatio": null,
   "priceToSalesTrailing12Months": 0.11459515,
   "revenueGrowth": 0.054,
@@ -8969,7 +8969,7 @@
   "insider_net_shares": 0.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "JPM": {
   "shortName": "JP Morgan Chase & Co.",
@@ -9417,7 +9417,7 @@
   "sector": "Industrials",
   "industry": "Specialty Industrial Machinery",
   "marketCap": 14130810880,
-  "trailingPE": 47.24852,
+  "trailingPE": 46.245174,
   "forwardPE": 16.971716,
   "pegRatio": 18.53,
   "priceToSalesTrailing12Months": 3.0591745,
@@ -9448,7 +9448,7 @@
   "insider_net_shares": -27090.0,
   "upgrades_90d": 1,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "AXON": {
   "shortName": "Axon Enterprise, Inc.",
@@ -9486,7 +9486,7 @@
   "insider_net_shares": 336823.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "KTOS": {
   "shortName": "Kratos Defense & Security Solut",
@@ -9563,7 +9563,7 @@
   "industry": "Aerospace & Defense",
   "marketCap": 285244751872,
   "trailingPE": 34.37073,
-  "forwardPE": 26.113155,
+  "forwardPE": 26.152088,
   "pegRatio": 1.53,
   "priceToSalesTrailing12Months": 2.9717019,
   "revenueGrowth": 0.111,
@@ -9593,7 +9593,7 @@
   "insider_net_shares": 10308.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "BA": {
   "shortName": "Boeing Company (The)",
@@ -9724,7 +9724,7 @@
   "insider_net_shares": 188329.0,
   "upgrades_90d": 0,
   "downgrades_90d": 0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "FLEX": {
   "shortName": "Flex Ltd.",
@@ -10044,7 +10044,7 @@
    31102000000.0
   ],
   "insider_net_shares": 0.0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "IFX.DE": {
   "shortName": "INFINEON TECHNOLOGIES AG      N",
@@ -10108,11 +10108,11 @@
   "shortName": "BAYERISCHE MOTOREN WERKE AG   S",
   "sector": "Consumer Cyclical",
   "industry": "Auto Manufacturers",
-  "marketCap": 35812917248,
+  "marketCap": 34265688064,
   "trailingPE": 6.201781,
   "forwardPE": 8.170126,
   "pegRatio": 1.51,
-  "priceToSalesTrailing12Months": 0.28384206,
+  "priceToSalesTrailing12Months": 0.27157918,
   "revenueGrowth": -0.058,
   "earningsGrowth": null,
   "profitMargins": 0.048270002,
@@ -10138,7 +10138,7 @@
    30452000000.0
   ],
   "insider_net_shares": 0.0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "MBG.DE": {
   "shortName": "Mercedes-Benz Group AG        N",
@@ -10419,14 +10419,14 @@
   "insider_net_shares": 0.0,
   "upgrades_90d": 1,
   "downgrades_90d": 2,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "R3NK.DE": {
   "shortName": "RENK Group AG                 I",
   "sector": "Industrials",
   "industry": "Aerospace & Defense",
   "marketCap": 3881499904,
-  "trailingPE": 55.45,
+  "trailingPE": 56.25362,
   "forwardPE": 19.113533,
   "pegRatio": 0.6,
   "priceToSalesTrailing12Months": 2.7326596,
@@ -10455,7 +10455,7 @@
    344775000.0
   ],
   "insider_net_shares": 0.0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "TKMS.DE": {
   "shortName": "TKMS AG & Co. KGaA            I",
@@ -10491,17 +10491,17 @@
    722000000.0
   ],
   "insider_net_shares": 0.0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "S92.DE": {
   "shortName": "SMA Solar Technology AG       I",
   "sector": "Technology",
   "industry": "Solar",
-  "marketCap": 1899825024,
+  "marketCap": null,
   "trailingPE": 30.586594,
-  "forwardPE": 13.564403,
+  "forwardPE": 12.951223,
   "pegRatio": 2.39,
-  "priceToSalesTrailing12Months": 1.2320662,
+  "priceToSalesTrailing12Months": null,
   "revenueGrowth": 0.054,
   "earningsGrowth": null,
   "profitMargins": 0.0404,
@@ -10527,7 +10527,7 @@
    474086000.0
   ],
   "insider_net_shares": 0.0,
-  "_date": "2026-12-27"
+  "_date": "2026-12-28"
  },
  "EVT.DE": {
   "shortName": "Evotec SE                     I",

@@ -91,8 +91,8 @@
   }
  },
  "started": "2026-11-12T00:54:13.766037+00:00",
- "day": "2026-12-27",
- "day_start_value": 92.32933517398018,
+ "day": "2026-12-28",
+ "day_start_value": 92.09760006555322,
  "last_scan": null,
  "last_summary": "2026-12-27",
  "last_gems": "2026-W52",
@@ -21474,6 +21474,15 @@
     "DAX": 99.84,
     "BTC": 67.02
    }
+  },
+  {
+   "t": "2026-12-27T23:00:30.864694+00:00",
+   "v": 92.1,
+   "b": {
+    "S&P 500": 97.42,
+    "DAX": 99.84,
+    "BTC": 67.01
+   }
   }
  ],
  "fees_paid": 5.875767541526667,
@@ -21489,7 +21498,7 @@
   "MGNI": 33.25,
   "REGN": 1050.02001953125
  },
- "fx": 1.0698620080947876,
+ "fx": 1.0702054500579834,
  "mood": {
   "stocks": [
    "ok",
@@ -21505,13 +21514,13 @@
   ]
  },
  "last_skipped": [
+  "PEPE: confidence 49% below 50%",
   "TAO: negative news (-0.32)",
+  "UNI: confidence 44% below 50%",
   "LTC: confidence 40% below 50%",
-  "UNI: confidence 43% below 50%",
-  "KAS: confidence 40% below 50%",
   "VET: confidence 40% below 50%",
-  "ARB: negative news (-0.58)",
-  "ALGO: good setup, but no cash left (fully invested)",
-  "PEPE: good setup, but no cash left (fully invested)"
+  "JUP: confidence 48% below 50%",
+  "KAS: confidence 40% below 50%",
+  "ALGO: good setup, but no cash left (fully invested)"
  ]
 }
