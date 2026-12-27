@@ -21186,6 +21186,15 @@
     "DAX": 99.84,
     "BTC": 67.02
    }
+  },
+  {
+   "t": "2026-12-27T08:30:31.739405+00:00",
+   "v": 92.33,
+   "b": {
+    "S&P 500": 97.42,
+    "DAX": 99.84,
+    "BTC": 67.18
+   }
   }
  ],
  "fees_paid": 5.875767541526667,
@@ -21218,7 +21227,7 @@
  },
  "last_skipped": [
   "TAO: negative news (-0.32)",
-  "VET: confidence 48% below 50%",
+  "VET: confidence 40% below 50%",
   "ARB: negative news (-0.59)",
   "PEPE: good setup, but no cash left (fully invested)",
   "ALGO: good setup, but no cash left (fully invested)",
