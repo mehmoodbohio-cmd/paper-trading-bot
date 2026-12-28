@@ -91,8 +91,8 @@
   }
  },
  "started": "2026-11-12T00:54:13.766037+00:00",
- "day": "2026-12-28",
- "day_start_value": 92.09760006555322,
+ "day": "2026-12-29",
+ "day_start_value": 91.45697931428059,
  "last_scan": null,
  "last_summary": "2026-12-28",
  "last_gems": "2026-W53",
@@ -21942,6 +21942,15 @@
     "DAX": 100.41,
     "BTC": 65.62
    }
+  },
+  {
+   "t": "2026-12-28T23:00:31.088696+00:00",
+   "v": 91.46,
+   "b": {
+    "S&P 500": 97.21,
+    "DAX": 99.84,
+    "BTC": 65.62
+   }
   }
  ],
  "fees_paid": 5.875767541526667,
@@ -21957,7 +21966,7 @@
   "MGNI": 33.185001373291016,
   "REGN": 1039.5400390625
  },
- "fx": 1.0673497915267944,
+ "fx": 1.0675777196884155,
  "mood": {
   "stocks": [
    "ok",
@@ -21965,7 +21974,7 @@
   ],
   "eu_stocks": [
    "ok",
-   "DAX healthy (+0.6% today)"
+   "DAX healthy (+1.4% today)"
   ],
   "crypto": [
    "risk-off",
@@ -21977,9 +21986,9 @@
   "PEPE: market mood risk-off",
   "TAO: market mood risk-off",
   "UNI: market mood risk-off",
-  "LTC: market mood risk-off",
-  "VET: market mood risk-off",
-  "JUP: market mood risk-off",
-  "KAS: market mood risk-off"
+  "AAVE: market mood risk-off",
+  "ETH: market mood risk-off",
+  "QNT: market mood risk-off",
+  "BTC: market mood risk-off"
  ]
 }
