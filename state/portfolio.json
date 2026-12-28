@@ -6,7 +6,7 @@
    "entry_price": 20.25,
    "cost_eur": 8.999989629093733,
    "peak": 24.920000076293945,
-   "last_price": 24.795000076293945,
+   "last_price": 24.649999618530273,
    "opened": "2026-11-27T15:30:31.058258+00:00",
    "reasons": [
     "daily scan score 0.76 (charts 0.76, company health 0.75)",
@@ -28,7 +28,7 @@
    "entry_price": 451.0,
    "cost_eur": 25.863738523379975,
    "peak": 508.2699890136719,
-   "last_price": 501.82000732421875,
+   "last_price": 498.0799865722656,
    "opened": "2026-12-11T14:30:31.494439+00:00",
    "reasons": [
     "daily scan score 0.81 (charts 0.77, company health 0.88)",
@@ -50,7 +50,7 @@
    "entry_price": 31.2450008392334,
    "cost_eur": 26.754208841792003,
    "peak": 33.83000183105469,
-   "last_price": 33.349998474121094,
+   "last_price": 33.16999816894531,
    "opened": "2026-12-11T15:00:31.193827+00:00",
    "reasons": [
     "daily scan score 0.77 (charts 0.75, company health 0.81)",
@@ -72,7 +72,7 @@
    "entry_price": 1004.27001953125,
    "cost_eur": 20.2120528587493,
    "peak": 1053.6199951171875,
-   "last_price": 1047.1300048828125,
+   "last_price": 1048.0999755859375,
    "opened": "2026-12-16T14:30:31.617735+00:00",
    "reasons": [
     "daily scan score 0.82 (charts 0.80, company health 0.85)",
@@ -21816,6 +21816,15 @@
     "DAX": 100.39,
     "BTC": 65.54
    }
+  },
+  {
+   "t": "2026-12-28T16:30:31.440500+00:00",
+   "v": 91.65,
+   "b": {
+    "S&P 500": 96.91,
+    "DAX": 100.42,
+    "BTC": 65.27
+   }
   }
  ],
  "fees_paid": 5.875767541526667,
@@ -21826,16 +21835,16 @@
  },
  "trades_today": 0,
  "live_prices": {
-  "PUBM": 24.795000076293945,
-  "APP": 501.82000732421875,
-  "MGNI": 33.349998474121094,
-  "REGN": 1047.1300048828125
+  "PUBM": 24.649999618530273,
+  "APP": 498.0799865722656,
+  "MGNI": 33.16999816894531,
+  "REGN": 1048.0999755859375
  },
  "fx": 1.0678056478500366,
  "mood": {
   "stocks": [
    "ok",
-   "S&P 500 healthy (-0.6% today)"
+   "S&P 500 healthy (-0.5% today)"
   ],
   "eu_stocks": [
    "ok",
@@ -21843,7 +21852,7 @@
   ],
   "crypto": [
    "risk-off",
-   "BTC below 50-day average and down -1.6% today"
+   "BTC below 50-day average and down -2.0% today"
   ]
  },
  "last_skipped": [
@@ -21855,12 +21864,12 @@
   "VET: market mood risk-off",
   "JUP: market mood risk-off",
   "KAS: market mood risk-off",
-  "LNG: good setup, but no cash left (fully invested)",
   "V: good setup, but no cash left (fully invested)",
   "TDG: good setup, but no cash left (fully invested)",
-  "TKMS: good setup, but no cash left (fully invested)",
-  "DIS: good setup, but no cash left (fully invested)",
+  "LNG: good setup, but no cash left (fully invested)",
   "ABNB: good setup, but no cash left (fully invested)",
-  "AVGO: good setup, but no cash left (fully invested)"
+  "CVNA: good setup, but no cash left (fully invested)",
+  "AVGO: good setup, but no cash left (fully invested)",
+  "DIS: good setup, but no cash left (fully invested)"
  ]
 }
