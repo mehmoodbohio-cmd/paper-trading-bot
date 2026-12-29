@@ -22113,6 +22113,15 @@
     "DAX": 100.41,
     "BTC": 66.07
    }
+  },
+  {
+   "t": "2026-12-29T07:30:31.094928+00:00",
+   "v": 91.52,
+   "b": {
+    "S&P 500": 97.21,
+    "DAX": 100.41,
+    "BTC": 66.0
+   }
   }
  ],
  "fees_paid": 5.875767541526667,
@@ -22128,7 +22137,7 @@
   "MGNI": 33.185001373291016,
   "REGN": 1039.5400390625
  },
- "fx": 1.066894292831421,
+ "fx": 1.0667804479599,
  "mood": {
   "stocks": [
    "ok",
@@ -22144,13 +22153,13 @@
   ]
  },
  "last_skipped": [
+  "PEPE: confidence 49% below 50%",
   "TAO: negative news (-0.32)",
   "AAVE: negative news (-0.58)",
   "ETH: confidence 36% below 50%",
   "QNT: confidence 49% below 50%",
   "BTC: confidence 35% below 50%",
   "ALGO: good setup, but no cash left (fully invested)",
-  "PEPE: good setup, but no cash left (fully invested)",
   "UNI: good setup, but no cash left (fully invested)"
  ]
 }
