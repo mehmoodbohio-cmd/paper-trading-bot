@@ -22545,6 +22545,15 @@
     "DAX": 100.55,
     "BTC": 64.82
    }
+  },
+  {
+   "t": "2026-12-30T05:30:30.780236+00:00",
+   "v": 91.81,
+   "b": {
+    "S&P 500": 96.9,
+    "DAX": 100.55,
+    "BTC": 65.82
+   }
   }
  ],
  "fees_paid": 5.875767541526667,
@@ -22560,7 +22569,7 @@
   "MGNI": 33.25,
   "REGN": 1048.260009765625
  },
- "fx": 1.062925100326538,
+ "fx": 1.0628122091293335,
  "mood": {
   "stocks": [
    "ok",
@@ -22571,18 +22580,18 @@
    "DAX healthy (+0.1% today)"
   ],
   "crypto": [
-   "risk-off",
-   "BTC below 50-day average and down -2.1% today"
+   "cautious",
+   "BTC below its 50-day average"
   ]
  },
  "last_skipped": [
-  "ALGO: market mood risk-off",
-  "PEPE: market mood risk-off",
-  "TAO: market mood risk-off",
-  "UNI: market mood risk-off",
-  "WIF: market mood risk-off",
-  "ETH: market mood risk-off",
-  "QNT: market mood risk-off",
-  "VET: market mood risk-off"
+  "TAO: negative news (-0.32)",
+  "PEPE: good setup, but no cash left (fully invested)",
+  "ALGO: good setup, but no cash left (fully invested)",
+  "UNI: good setup, but no cash left (fully invested)",
+  "WIF: good setup, but no cash left (fully invested)",
+  "QNT: good setup, but no cash left (fully invested)",
+  "VET: good setup, but no cash left (fully invested)",
+  "ETH: good setup, but no cash left (fully invested)"
  ]
 }
