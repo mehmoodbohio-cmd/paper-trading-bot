@@ -2811,5 +2811,44 @@
    "move": 0.025341741440966237,
    "right": true
   }
+ },
+ {
+  "id": 121,
+  "time": "2026-12-31T14:30:30.726524+00:00",
+  "ticker": "APP",
+  "side": "SELL",
+  "price": 486.9200134277344,
+  "eur": 28.46,
+  "fee": 0.071,
+  "confidence": null,
+  "reasons": [
+   "dropped out of today's scan (score 0.00)"
+  ],
+  "check": null
+ },
+ {
+  "id": 122,
+  "time": "2026-12-31T14:30:30.726524+00:00",
+  "ticker": "ABNB",
+  "side": "BUY",
+  "price": 180.77999877929688,
+  "eur": 23.0,
+  "fee": 0.058,
+  "confidence": 0.6355459588410852,
+  "reasons": [
+   "daily scan score 0.79 (charts 0.74, company health 0.86)",
+   "uptrend (price above 50-day average, 20-day above 50-day)",
+   "momentum stronger than 83% of the scan (3-month +11%)",
+   "RSI 49",
+   "sales growing +19% a year",
+   "profits growing +43%",
+   "keeps 23% of sales as profit",
+   "short-term: bouncing +0.3% but still below 10-hour average",
+   "good news: \"Is Booking Stock About To Rebound Again?\" (rebound)",
+   "risks: expensive for its growth (PEG 3.9)",
+   "market mood: S&P 500 below its 50-day average",
+   "size 23.00 EUR = 25% of portfolio (confidence x0.64, volatility x1.00)"
+  ],
+  "check": null
  }
 ]
