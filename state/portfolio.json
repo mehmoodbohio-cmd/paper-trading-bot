@@ -1,5 +1,5 @@
 {
- "cash": 18.63243789245215,
+ "cash": 3.964711789455949,
  "positions": {
   "PUBM": {
    "units": 0.4853153423404534,
@@ -87,6 +87,24 @@
     "risks: trades above analyst targets (+4%)",
     "market mood: S&P 500 below its 50-day average",
     "size 9.36 EUR = 10% of portfolio (confidence x0.59, volatility x1.00)"
+   ]
+  },
+  "PEPE24478-USD": {
+   "units": 4127964.360449719,
+   "entry_price": 3.7400000110210385e-06,
+   "cost_eur": 14.6677261029962,
+   "peak": 3.7400000110210385e-06,
+   "last_price": 3.7400000110210385e-06,
+   "opened": "2027-01-01T07:30:30.729993+00:00",
+   "reasons": [
+    "daily scan score 0.79 (charts 0.79)",
+    "uptrend (price above 50-day average, 20-day above 50-day)",
+    "momentum stronger than 98% of the scan (3-month -25%)",
+    "RSI 45",
+    "short-term: above its 10-hour average and up +0.5% in 2h",
+    "good news: \"Better Buy in 2026: Pepe, Dogecoin or XRP? One Is Up 21% This Month.\" (better)",
+    "market mood: BTC below its 50-day average",
+    "size 14.63 EUR = 16% of portfolio (confidence x0.79, volatility x0.52)"
    ]
   }
  },
@@ -23526,20 +23544,30 @@
     "DAX": 100.9,
     "BTC": 66.69
    }
+  },
+  {
+   "t": "2027-01-01T07:30:30.729993+00:00",
+   "v": 90.08,
+   "b": {
+    "S&P 500": 95.21,
+    "DAX": 100.9,
+    "BTC": 66.61
+   }
   }
  ],
- "fees_paid": 6.1738754226857955,
+ "fees_paid": 6.210453293266833,
  "benchmarks_start": {
   "SPY": 759.8099975585938,
   "^GDAXI": 26347.44921875,
   "BTC-USD": 73947.7578125
  },
- "trades_today": 1,
+ "trades_today": 2,
  "live_prices": {
   "PUBM": 24.260000228881836,
   "MGNI": 32.279998779296875,
   "ABNB": 178.10000610351562,
-  "DIS": 133.07000732421875
+  "DIS": 133.07000732421875,
+  "PEPE24478-USD": 3.7400000110210385e-06
  },
  "fx": 1.0551862716674805,
  "mood": {
@@ -23552,18 +23580,13 @@
    "DAX healthy (+0.3% today)"
   ],
   "crypto": [
-   "risk-off",
-   "BTC below 50-day average and down -1.2% today"
+   "cautious",
+   "BTC below its 50-day average"
   ]
  },
  "last_skipped": [
-  "ALGO: market mood risk-off",
-  "PEPE: market mood risk-off",
-  "UNI: market mood risk-off",
-  "ETH: market mood risk-off",
-  "NEAR: market mood risk-off",
-  "XTZ: market mood risk-off",
-  "AAVE: market mood risk-off",
-  "TRX: market mood risk-off"
+  "XTZ: negative news (-0.32)",
+  "AAVE: confidence 44% below 50%",
+  "TRX: confidence 46% below 50%"
  ]
 }

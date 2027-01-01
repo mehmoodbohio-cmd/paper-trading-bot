@@ -2924,5 +2924,26 @@
    "market mood risk-off (BTC below 50-day average and down -1.6% today) and position losing"
   ],
   "check": null
+ },
+ {
+  "id": 127,
+  "time": "2027-01-01T07:30:30.729993+00:00",
+  "ticker": "PEPE24478-USD",
+  "side": "BUY",
+  "price": 3.7400000110210385e-06,
+  "eur": 14.63,
+  "fee": 0.037,
+  "confidence": 0.7860714285714284,
+  "reasons": [
+   "daily scan score 0.79 (charts 0.79)",
+   "uptrend (price above 50-day average, 20-day above 50-day)",
+   "momentum stronger than 98% of the scan (3-month -25%)",
+   "RSI 45",
+   "short-term: above its 10-hour average and up +0.5% in 2h",
+   "good news: \"Better Buy in 2026: Pepe, Dogecoin or XRP? One Is Up 21% This Month.\" (better)",
+   "market mood: BTC below its 50-day average",
+   "size 14.63 EUR = 16% of portfolio (confidence x0.79, volatility x0.52)"
+  ],
+  "check": null
  }
 ]
