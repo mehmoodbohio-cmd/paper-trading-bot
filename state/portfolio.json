@@ -1,5 +1,5 @@
 {
- "cash": 0.0,
+ "cash": 18.63243789245215,
  "positions": {
   "PUBM": {
    "units": 0.4853153423404534,
@@ -67,24 +67,6 @@
     "size 23.00 EUR = 25% of portfolio (confidence x0.64, volatility x1.00)"
    ]
   },
-  "ALGO-USD": {
-   "units": 179.12006936614156,
-   "entry_price": 0.1105400025844574,
-   "cost_eur": 18.775577982274157,
-   "peak": 0.11298000067472458,
-   "last_price": 0.11113999783992767,
-   "opened": "2026-12-31T16:00:31.554931+00:00",
-   "reasons": [
-    "daily scan score 0.80 (charts 0.80)",
-    "uptrend (price above 50-day average, 20-day above 50-day)",
-    "momentum stronger than 100% of the scan (3-month +22%)",
-    "RSI 61",
-    "short-term: falling (-3.5% in 2h), below 10-hour average",
-    "good news: \"Quantum-Resistant Narrative Gains Ground as Bitcoin Price Nears a 3-Year Low\" (gains)",
-    "market mood: BTC below its 50-day average",
-    "size 18.73 EUR = 21% of portfolio (confidence x0.59, volatility x0.88)"
-   ]
-  },
   "DIS": {
    "units": 0.07471644133063163,
    "entry_price": 132.4600067138672,
@@ -140,7 +122,7 @@
   "COST": "2026-11-24T14:30:31.371012+00:00",
   "APP": "2026-12-31T14:30:30.726524+00:00",
   "JUP29210-USD": "2026-11-27T15:30:31.058258+00:00",
-  "ALGO-USD": "2026-12-11T15:00:31.193827+00:00",
+  "ALGO-USD": "2027-01-01T01:30:31.538183+00:00",
   "CELH": "2026-12-10T15:30:30.784850+00:00",
   "KAS-USD": "2026-12-11T14:00:31.608869+00:00"
  },
@@ -23427,20 +23409,28 @@
     "DAX": 100.9,
     "BTC": 66.58
    }
+  },
+  {
+   "t": "2027-01-01T01:30:31.538183+00:00",
+   "v": 89.81,
+   "b": {
+    "S&P 500": 96.03,
+    "DAX": 100.9,
+    "BTC": 66.46
+   }
   }
  ],
- "fees_paid": 6.1271775833563416,
+ "fees_paid": 6.1738754226857955,
  "benchmarks_start": {
   "SPY": 759.8099975585938,
   "^GDAXI": 26347.44921875,
   "BTC-USD": 73947.7578125
  },
- "trades_today": 0,
+ "trades_today": 1,
  "live_prices": {
   "PUBM": 24.260000228881836,
   "MGNI": 32.279998779296875,
   "ABNB": 178.10000610351562,
-  "ALGO-USD": 0.11113999783992767,
   "DIS": 133.07000732421875
  },
  "fx": 1.059714913368225,
@@ -23455,10 +23445,11 @@
   ],
   "crypto": [
    "risk-off",
-   "BTC below 50-day average and down -1.4% today"
+   "BTC below 50-day average and down -1.6% today"
   ]
  },
  "last_skipped": [
+  "ALGO: market mood risk-off",
   "PEPE: market mood risk-off",
   "UNI: market mood risk-off",
   "ETH: market mood risk-off",
