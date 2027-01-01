@@ -3034,5 +3034,33 @@
    "size 22.60 EUR = 25% of portfolio (confidence x0.82, volatility x0.88)"
   ],
   "check": null
+ },
+ {
+  "id": 132,
+  "time": "2027-01-01T21:00:30.789128+00:00",
+  "ticker": "UNI7083-USD",
+  "side": "SELL",
+  "price": 4.778200149536133,
+  "eur": 17.85,
+  "fee": 0.045,
+  "confidence": null,
+  "reasons": [
+   "market mood risk-off (BTC below 50-day average and down -1.1% today) and position losing"
+  ],
+  "check": null
+ },
+ {
+  "id": 133,
+  "time": "2027-01-01T21:00:30.789128+00:00",
+  "ticker": "ALGO-USD",
+  "side": "SELL",
+  "price": 0.11049000173807144,
+  "eur": 22.41,
+  "fee": 0.056,
+  "confidence": null,
+  "reasons": [
+   "market mood risk-off (BTC below 50-day average and down -1.1% today) and position losing"
+  ],
+  "check": null
  }
 ]
