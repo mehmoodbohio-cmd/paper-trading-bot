@@ -23571,6 +23571,15 @@
     "DAX": 100.9,
     "BTC": 66.75
    }
+  },
+  {
+   "t": "2027-01-01T09:00:31.466661+00:00",
+   "v": 90.12,
+   "b": {
+    "S&P 500": 95.21,
+    "DAX": 100.9,
+    "BTC": 66.71
+   }
   }
  ],
  "fees_paid": 6.210453293266833,
@@ -23603,8 +23612,6 @@
   ]
  },
  "last_skipped": [
-  "XTZ: negative news (-0.32)",
-  "AAVE: confidence 49% below 50%",
-  "TRX: confidence 38% below 50%"
+  "XTZ: negative news (-0.32)"
  ]
 }
