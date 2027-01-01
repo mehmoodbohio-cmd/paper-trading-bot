@@ -1,5 +1,5 @@
 {
- "cash": 3.964711789455949,
+ "cash": 0.0,
  "positions": {
   "PUBM": {
    "units": 0.4853153423404534,
@@ -89,22 +89,21 @@
     "size 9.36 EUR = 10% of portfolio (confidence x0.59, volatility x1.00)"
    ]
   },
-  "PEPE24478-USD": {
-   "units": 4127964.360449719,
-   "entry_price": 3.7400000110210385e-06,
-   "cost_eur": 14.6677261029962,
-   "peak": 3.769999921132694e-06,
-   "last_price": 3.6999999792897142e-06,
-   "opened": "2027-01-01T07:30:30.729993+00:00",
+  "UNI7083-USD": {
+   "units": 3.9419054291044358,
+   "entry_price": 4.934800148010254,
+   "cost_eur": 18.481236258795672,
+   "peak": 4.934800148010254,
+   "last_price": 4.934800148010254,
+   "opened": "2027-01-01T13:30:31.026968+00:00",
    "reasons": [
-    "daily scan score 0.79 (charts 0.79)",
-    "uptrend (price above 50-day average, 20-day above 50-day)",
-    "momentum stronger than 98% of the scan (3-month -25%)",
-    "RSI 45",
-    "short-term: above its 10-hour average and up +0.5% in 2h",
-    "good news: \"Better Buy in 2026: Pepe, Dogecoin or XRP? One Is Up 21% This Month.\" (better)",
+    "daily scan score 0.65 (charts 0.65)",
+    "momentum stronger than 92% of the scan (3-month -33%)",
+    "RSI 60",
+    "short-term: above its 10-hour average and up +2.0% in 2h",
+    "good news: \"Arthur Hayes' Last 3 Altcoin Buys Are Winning. Now He Is Adding a Fourth\" (winning)",
     "market mood: BTC below its 50-day average",
-    "size 14.63 EUR = 16% of portfolio (confidence x0.79, volatility x0.52)"
+    "size 18.44 EUR = 20% of portfolio (confidence x0.73, volatility x1.00)"
    ]
   }
  },
@@ -121,7 +120,7 @@
   "ELF": "2026-12-10T20:31:00.956939+00:00",
   "ABNB": "2026-12-16T14:30:31.617735+00:00",
   "QNT-USD": "2026-11-26T15:00:31.267570+00:00",
-  "PEPE24478-USD": "2026-11-23T20:30:31.160508+00:00",
+  "PEPE24478-USD": "2027-01-01T13:30:31.026968+00:00",
   "SAP.DE": "2026-11-17T08:30:30.917433+00:00",
   "NEAR-USD": "2026-12-06T21:30:31.397215+00:00",
   "U": "2026-11-17T16:00:31.733475+00:00",
@@ -23661,21 +23660,30 @@
     "DAX": 100.9,
     "BTC": 66.71
    }
+  },
+  {
+   "t": "2027-01-01T13:30:31.026968+00:00",
+   "v": 89.92,
+   "b": {
+    "S&P 500": 95.21,
+    "DAX": 100.9,
+    "BTC": 66.89
+   }
   }
  ],
- "fees_paid": 6.210453293266833,
+ "fees_paid": 6.292923431076849,
  "benchmarks_start": {
   "SPY": 759.8099975585938,
   "^GDAXI": 26347.44921875,
   "BTC-USD": 73947.7578125
  },
- "trades_today": 2,
+ "trades_today": 4,
  "live_prices": {
   "PUBM": 24.260000228881836,
   "MGNI": 32.279998779296875,
   "ABNB": 178.10000610351562,
   "DIS": 133.07000732421875,
-  "PEPE24478-USD": 3.6999999792897142e-06
+  "UNI7083-USD": 4.934800148010254
  },
  "fx": 1.0551862716674805,
  "mood": {

@@ -2945,5 +2945,39 @@
    "size 14.63 EUR = 16% of portfolio (confidence x0.79, volatility x0.52)"
   ],
   "check": null
+ },
+ {
+  "id": 128,
+  "time": "2027-01-01T13:30:31.026968+00:00",
+  "ticker": "PEPE24478-USD",
+  "side": "SELL",
+  "price": 3.7199999951553764e-06,
+  "eur": 14.55,
+  "fee": 0.036,
+  "confidence": null,
+  "reasons": [
+   "trend broke: short-term: falling (-0.3% in 2h), below 10-hour average, and below its 20-day average"
+  ],
+  "check": null
+ },
+ {
+  "id": 129,
+  "time": "2027-01-01T13:30:31.026968+00:00",
+  "ticker": "UNI7083-USD",
+  "side": "BUY",
+  "price": 4.934800148010254,
+  "eur": 18.44,
+  "fee": 0.046,
+  "confidence": 0.7310670266957603,
+  "reasons": [
+   "daily scan score 0.65 (charts 0.65)",
+   "momentum stronger than 92% of the scan (3-month -33%)",
+   "RSI 60",
+   "short-term: above its 10-hour average and up +2.0% in 2h",
+   "good news: \"Arthur Hayes' Last 3 Altcoin Buys Are Winning. Now He Is Adding a Fourth\" (winning)",
+   "market mood: BTC below its 50-day average",
+   "size 18.44 EUR = 20% of portfolio (confidence x0.73, volatility x1.00)"
+  ],
+  "check": null
  }
 ]
