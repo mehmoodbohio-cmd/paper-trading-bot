@@ -2969,7 +2969,12 @@
    "market mood: BTC below its 50-day average",
    "size 14.63 EUR = 16% of portfolio (confidence x0.79, volatility x0.52)"
   ],
-  "check": null
+  "check": {
+   "time": "2027-01-02T07:30:31.002140+00:00",
+   "price": 3.41999998454412e-06,
+   "move": -0.08556150415346042,
+   "right": false
+  }
  },
  {
   "id": 128,
