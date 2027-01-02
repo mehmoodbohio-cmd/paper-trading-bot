@@ -72,7 +72,7 @@
    "entry_price": 0.10429000109434128,
    "cost_eur": 19.561362649505607,
    "peak": 0.10875000059604645,
-   "last_price": 0.10745999962091446,
+   "last_price": 0.10628999769687653,
    "opened": "2027-01-02T09:00:31.132454+00:00",
    "reasons": [
     "daily scan score 0.80 (charts 0.80)",
@@ -90,7 +90,7 @@
    "entry_price": 4.479100227355957,
    "cost_eur": 18.004206702372755,
    "peak": 4.479100227355957,
-   "last_price": 4.4390997886657715,
+   "last_price": 4.44290018081665,
    "opened": "2027-01-02T09:00:31.132454+00:00",
    "reasons": [
     "daily scan score 0.65 (charts 0.65)",
@@ -24134,6 +24134,15 @@
     "DAX": 100.9,
     "BTC": 63.49
    }
+  },
+  {
+   "t": "2027-01-02T13:30:31.235253+00:00",
+   "v": 88.86,
+   "b": {
+    "S&P 500": 95.21,
+    "DAX": 100.9,
+    "BTC": 63.63
+   }
   }
  ],
  "fees_paid": 6.600536554026229,
@@ -24147,8 +24156,8 @@
   "PUBM": 24.260000228881836,
   "MGNI": 32.279998779296875,
   "DIS": 133.07000732421875,
-  "ALGO-USD": 0.10745999962091446,
-  "UNI7083-USD": 4.4390997886657715
+  "ALGO-USD": 0.10628999769687653,
+  "UNI7083-USD": 4.44290018081665
  },
  "fx": 1.059714913368225,
  "mood": {
@@ -24166,10 +24175,10 @@
   ]
  },
  "last_skipped": [
-  "QNT: confidence 42% below 50%",
+  "PEPE: confidence 45% below 50%",
+  "QNT: confidence 49% below 50%",
   "NEAR: confidence 42% below 50%",
   "XTZ: negative news (-0.32)",
-  "AAVE: confidence 37% below 50%",
-  "WIF: confidence 38% below 50%"
+  "AAVE: confidence 37% below 50%"
  ]
 }
