@@ -3156,5 +3156,46 @@
    "trend broke: short-term: falling (-1.9% in 2h), below 10-hour average, and below its 20-day average"
   ],
   "check": null
+ },
+ {
+  "id": 138,
+  "time": "2027-01-02T16:00:30.811809+00:00",
+  "ticker": "NEAR-USD",
+  "side": "BUY",
+  "price": 2.5204999446868896,
+  "eur": 22.63,
+  "fee": 0.057,
+  "confidence": 0.6446713959397885,
+  "reasons": [
+   "daily scan score 0.54 (charts 0.54)",
+   "downtrend (below its moving averages)",
+   "momentum stronger than 96% of the scan (3-month -33%)",
+   "RSI 53",
+   "short-term: above its 10-hour average and up +3.2% in 2h",
+   "good news: \"Privacy Coins Had Their Moment In 2026 As Bitcoin Sank \u2014 But Did The Whole Sector Win?\" (win)",
+   "market mood: BTC below its 50-day average",
+   "size 22.63 EUR = 26% of portfolio (confidence x0.64, volatility x1.00)"
+  ],
+  "check": null
+ },
+ {
+  "id": 139,
+  "time": "2027-01-02T16:00:30.811809+00:00",
+  "ticker": "PEPE24478-USD",
+  "side": "BUY",
+  "price": 3.41999998454412e-06,
+  "eur": 9.29,
+  "fee": 0.023,
+  "confidence": 0.5278628307654504,
+  "reasons": [
+   "daily scan score 0.55 (charts 0.55)",
+   "momentum stronger than 94% of the scan (3-month -30%)",
+   "RSI 38",
+   "short-term: bouncing +0.3% but still below 10-hour average",
+   "good news: \"Could Pepe Outperform Dogecoin for a Second Straight Year?\" (outperform)",
+   "market mood: BTC below its 50-day average",
+   "size 9.29 EUR = 11% of portfolio (confidence x0.53, volatility x0.50)"
+  ],
+  "check": null
  }
 ]

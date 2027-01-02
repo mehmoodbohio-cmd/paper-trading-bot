@@ -1,5 +1,5 @@
 {
- "cash": 39.19962570720051,
+ "cash": 7.2027190739168905,
  "positions": {
   "PUBM": {
    "units": 0.4853153423404534,
@@ -65,6 +65,41 @@
     "risks: trades above analyst targets (+4%)",
     "market mood: S&P 500 below its 50-day average",
     "size 9.36 EUR = 10% of portfolio (confidence x0.59, volatility x1.00)"
+   ]
+  },
+  "NEAR-USD": {
+   "units": 9.514960669491362,
+   "entry_price": 2.5204999446868896,
+   "cost_eur": 22.687624456785983,
+   "peak": 2.5204999446868896,
+   "last_price": 2.5204999446868896,
+   "opened": "2027-01-02T16:00:30.811809+00:00",
+   "reasons": [
+    "daily scan score 0.54 (charts 0.54)",
+    "downtrend (below its moving averages)",
+    "momentum stronger than 96% of the scan (3-month -33%)",
+    "RSI 53",
+    "short-term: above its 10-hour average and up +3.2% in 2h",
+    "good news: \"Privacy Coins Had Their Moment In 2026 As Bitcoin Sank \u2014 But Did The Whole Sector Win?\" (win)",
+    "market mood: BTC below its 50-day average",
+    "size 22.63 EUR = 26% of portfolio (confidence x0.64, volatility x1.00)"
+   ]
+  },
+  "PEPE24478-USD": {
+   "units": 2877363.666789437,
+   "entry_price": 3.41999998454412e-06,
+   "cost_eur": 9.309282176497637,
+   "peak": 3.41999998454412e-06,
+   "last_price": 3.41999998454412e-06,
+   "opened": "2027-01-02T16:00:30.811809+00:00",
+   "reasons": [
+    "daily scan score 0.55 (charts 0.55)",
+    "momentum stronger than 94% of the scan (3-month -30%)",
+    "RSI 38",
+    "short-term: bouncing +0.3% but still below 10-hour average",
+    "good news: \"Could Pepe Outperform Dogecoin for a Second Straight Year?\" (outperform)",
+    "market mood: BTC below its 50-day average",
+    "size 9.29 EUR = 11% of portfolio (confidence x0.53, volatility x0.50)"
    ]
   }
  },
@@ -24144,19 +24179,30 @@
     "DAX": 100.9,
     "BTC": 62.81
    }
+  },
+  {
+   "t": "2027-01-02T16:00:30.811809+00:00",
+   "v": 87.68,
+   "b": {
+    "S&P 500": 95.21,
+    "DAX": 100.9,
+    "BTC": 63.39
+   }
   }
  ],
- "fees_paid": 6.692284694013812,
+ "fees_paid": 6.772077478635467,
  "benchmarks_start": {
   "SPY": 759.8099975585938,
   "^GDAXI": 26347.44921875,
   "BTC-USD": 73947.7578125
  },
- "trades_today": 4,
+ "trades_today": 6,
  "live_prices": {
   "PUBM": 24.260000228881836,
   "MGNI": 32.279998779296875,
-  "DIS": 133.07000732421875
+  "DIS": 133.07000732421875,
+  "NEAR-USD": 2.5204999446868896,
+  "PEPE24478-USD": 3.41999998454412e-06
  },
  "fx": 1.059714913368225,
  "mood": {
@@ -24169,18 +24215,14 @@
    "DAX healthy (+0.3% today)"
   ],
   "crypto": [
-   "risk-off",
-   "BTC below 50-day average and down -1.9% today"
+   "cautious",
+   "BTC below its 50-day average"
   ]
  },
  "last_skipped": [
-  "ALGO: market mood risk-off",
-  "UNI: market mood risk-off",
-  "PEPE: market mood risk-off",
-  "QNT: market mood risk-off",
-  "NEAR: market mood risk-off",
-  "XTZ: market mood risk-off",
-  "AAVE: market mood risk-off",
-  "WIF: market mood risk-off"
+  "QNT: confidence 49% below 50%",
+  "XTZ: negative news (-0.32)",
+  "AAVE: confidence 37% below 50%",
+  "WIF: confidence 38% below 50%"
  ]
 }
