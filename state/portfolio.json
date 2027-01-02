@@ -1,5 +1,5 @@
 {
- "cash": 2.5921178521549315,
+ "cash": 39.19962570720051,
  "positions": {
   "PUBM": {
    "units": 0.4853153423404534,
@@ -66,41 +66,6 @@
     "market mood: S&P 500 below its 50-day average",
     "size 9.36 EUR = 10% of portfolio (confidence x0.59, volatility x1.00)"
    ]
-  },
-  "ALGO-USD": {
-   "units": 198.27186763138886,
-   "entry_price": 0.10429000109434128,
-   "cost_eur": 19.561362649505607,
-   "peak": 0.10875000059604645,
-   "last_price": 0.10480000078678131,
-   "opened": "2027-01-02T09:00:31.132454+00:00",
-   "reasons": [
-    "daily scan score 0.80 (charts 0.80)",
-    "uptrend (price above 50-day average, 20-day above 50-day)",
-    "momentum stronger than 100% of the scan (3-month +16%)",
-    "RSI 52",
-    "short-term: falling (-0.5% in 2h), below 10-hour average",
-    "good news: \"Quantum-Resistant Narrative Gains Ground as Bitcoin Price Nears a 3-Year Low\" (gains)",
-    "market mood: BTC below its 50-day average",
-    "size 19.51 EUR = 22% of portfolio (confidence x0.59, volatility x0.93)"
-   ]
-  },
-  "UNI7083-USD": {
-   "units": 4.249011188047711,
-   "entry_price": 4.479100227355957,
-   "cost_eur": 18.004206702372755,
-   "peak": 4.479100227355957,
-   "last_price": 4.3709001541137695,
-   "opened": "2027-01-02T09:00:31.132454+00:00",
-   "reasons": [
-    "daily scan score 0.65 (charts 0.65)",
-    "momentum stronger than 92% of the scan (3-month -34%)",
-    "RSI 55",
-    "short-term: falling (-0.7% in 2h), below 10-hour average",
-    "good news: \"Arthur Hayes' Last 3 Altcoin Buys Are Winning. Now He Is Adding a Fourth\" (winning)",
-    "market mood: BTC below its 50-day average",
-    "size 17.96 EUR = 20% of portfolio (confidence x0.51, volatility x1.00)"
-   ]
   }
  },
  "started": "2026-11-12T00:54:13.766037+00:00",
@@ -135,10 +100,10 @@
   "COST": "2026-11-24T14:30:31.371012+00:00",
   "APP": "2026-12-31T14:30:30.726524+00:00",
   "JUP29210-USD": "2026-11-27T15:30:31.058258+00:00",
-  "ALGO-USD": "2027-01-01T21:00:30.789128+00:00",
+  "ALGO-USD": "2027-01-02T15:30:31.547949+00:00",
   "CELH": "2026-12-10T15:30:30.784850+00:00",
   "KAS-USD": "2026-12-11T14:00:31.608869+00:00",
-  "UNI7083-USD": "2027-01-01T21:00:30.789128+00:00"
+  "UNI7083-USD": "2027-01-02T15:30:31.547949+00:00"
  },
  "history": [
   {
@@ -24170,21 +24135,28 @@
     "DAX": 100.9,
     "BTC": 63.04
    }
+  },
+  {
+   "t": "2027-01-02T15:30:31.547949+00:00",
+   "v": 87.76,
+   "b": {
+    "S&P 500": 95.21,
+    "DAX": 100.9,
+    "BTC": 62.81
+   }
   }
  ],
- "fees_paid": 6.600536554026229,
+ "fees_paid": 6.692284694013812,
  "benchmarks_start": {
   "SPY": 759.8099975585938,
   "^GDAXI": 26347.44921875,
   "BTC-USD": 73947.7578125
  },
- "trades_today": 2,
+ "trades_today": 4,
  "live_prices": {
   "PUBM": 24.260000228881836,
   "MGNI": 32.279998779296875,
-  "DIS": 133.07000732421875,
-  "ALGO-USD": 0.10480000078678131,
-  "UNI7083-USD": 4.3709001541137695
+  "DIS": 133.07000732421875
  },
  "fx": 1.059714913368225,
  "mood": {
@@ -24198,10 +24170,12 @@
   ],
   "crypto": [
    "risk-off",
-   "BTC below 50-day average and down -1.5% today"
+   "BTC below 50-day average and down -1.9% today"
   ]
  },
  "last_skipped": [
+  "ALGO: market mood risk-off",
+  "UNI: market mood risk-off",
   "PEPE: market mood risk-off",
   "QNT: market mood risk-off",
   "NEAR: market mood risk-off",

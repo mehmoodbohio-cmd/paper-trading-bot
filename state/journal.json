@@ -3128,5 +3128,33 @@
    "size 17.96 EUR = 20% of portfolio (confidence x0.51, volatility x1.00)"
   ],
   "check": null
+ },
+ {
+  "id": 136,
+  "time": "2027-01-02T15:30:31.547949+00:00",
+  "ticker": "ALGO-USD",
+  "side": "SELL",
+  "price": 0.10335999727249146,
+  "eur": 19.34,
+  "fee": 0.048,
+  "confidence": null,
+  "reasons": [
+   "trend broke: short-term: falling (-2.1% in 2h), below 10-hour average, and below its 20-day average"
+  ],
+  "check": null
+ },
+ {
+  "id": 137,
+  "time": "2027-01-02T15:30:31.547949+00:00",
+  "ticker": "UNI7083-USD",
+  "side": "SELL",
+  "price": 4.329800128936768,
+  "eur": 17.36,
+  "fee": 0.043,
+  "confidence": null,
+  "reasons": [
+   "trend broke: short-term: falling (-1.9% in 2h), below 10-hour average, and below its 20-day average"
+  ],
+  "check": null
  }
 ]
