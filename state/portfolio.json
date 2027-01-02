@@ -72,7 +72,7 @@
    "entry_price": 0.10429000109434128,
    "cost_eur": 19.561362649505607,
    "peak": 0.10875000059604645,
-   "last_price": 0.10628999769687653,
+   "last_price": 0.10547000169754028,
    "opened": "2027-01-02T09:00:31.132454+00:00",
    "reasons": [
     "daily scan score 0.80 (charts 0.80)",
@@ -90,7 +90,7 @@
    "entry_price": 4.479100227355957,
    "cost_eur": 18.004206702372755,
    "peak": 4.479100227355957,
-   "last_price": 4.44290018081665,
+   "last_price": 4.413899898529053,
    "opened": "2027-01-02T09:00:31.132454+00:00",
    "reasons": [
     "daily scan score 0.65 (charts 0.65)",
@@ -24143,6 +24143,15 @@
     "DAX": 100.9,
     "BTC": 63.63
    }
+  },
+  {
+   "t": "2027-01-02T14:00:31.251859+00:00",
+   "v": 88.59,
+   "b": {
+    "S&P 500": 95.21,
+    "DAX": 100.9,
+    "BTC": 63.36
+   }
   }
  ],
  "fees_paid": 6.600536554026229,
@@ -24156,8 +24165,8 @@
   "PUBM": 24.260000228881836,
   "MGNI": 32.279998779296875,
   "DIS": 133.07000732421875,
-  "ALGO-USD": 0.10628999769687653,
-  "UNI7083-USD": 4.44290018081665
+  "ALGO-USD": 0.10547000169754028,
+  "UNI7083-USD": 4.413899898529053
  },
  "fx": 1.059714913368225,
  "mood": {
@@ -24170,15 +24179,16 @@
    "DAX healthy (+0.3% today)"
   ],
   "crypto": [
-   "cautious",
-   "BTC below its 50-day average"
+   "risk-off",
+   "BTC below 50-day average and down -1.0% today"
   ]
  },
  "last_skipped": [
-  "PEPE: confidence 45% below 50%",
-  "QNT: confidence 49% below 50%",
-  "NEAR: confidence 42% below 50%",
-  "XTZ: negative news (-0.32)",
-  "AAVE: confidence 37% below 50%"
+  "PEPE: market mood risk-off",
+  "QNT: market mood risk-off",
+  "NEAR: market mood risk-off",
+  "XTZ: market mood risk-off",
+  "AAVE: market mood risk-off",
+  "WIF: market mood risk-off"
  ]
 }
